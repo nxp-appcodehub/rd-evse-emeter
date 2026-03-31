@@ -1,0 +1,122 @@
+/*
+ * Copyright 2025-2026 NXP
+ *
+ * SPDX-License-Identifier: BSD-3-Clause
+ */
+syntax = "proto3";
+
+//import "nanopb.proto";
+import "evse_defines.proto";
+import "metrology_defines.proto";
+import "types.proto";
+
+message Respond {
+
+    CommandID command_id = 0x1;
+    oneof respond
+    {
+        // optional is present only if emeter_respond_status is 0 
+        MetrologySchema metrology = 0x30;
+        PresentVoltage present_voltage = 0x31;
+        PresentCurrent present_current = 0x32;
+        PresentPower present_power = 0x33;
+        PresentActivePower present_active_power = 0x34;
+        PresentReactivePower present_reactive_power = 0x35;
+        PresentApparentPower present_apparent_power = 0x36;
+        PowerDirection power_direction = 0x37;
+        EnergyMeterIndex energy_meter_index = 0x38;
+        
+        ProximityPilotState pp_state = 0x50;
+        ControlPilotState cp_state = 0x51;
+        GFCIState gfci_state = 0x52;
+        ControlPilotValue cp_value = 0x53;
+        PWMValue pwm_value = 0x60;
+        PWMMsValue pwm_ms_value = 0x62;
+        RelayState relay_state = 0x64;
+        SWVersion sw_version = 0x70;
+        HWVersion hw_version = 0x71;
+        EmeterTimestamp timestamp = 0x72;
+        AllowCharge allow_charge = 0x80;
+        ChargingProcess charge_state = 0x82;
+        
+        // Faults and Limits Commands
+        FaultValue fault_value = 0x90;
+        PowerHighLimit power_high_limit = 0x91;
+        CurrentHighLimit current_high_limit = 0x93;
+        VoltageHighLimit voltage_high_limit = 0x95;
+        VoltageLowLimit voltage_low_limit = 0x97;
+        NominalCurrent nominal_current = 0x99;
+        ClassBDetailedFaults classB_detailed_faults = 0x9B;
+        AppDetailedFaults  app_detailed_faults = 0x9C;
+
+        // Control Mode and Advertise Commands
+        ControlMode control_mode = 0xA0;
+        AdvertiseFreq advertise_freq = 0xA5;
+
+        Temperature temperature = 0xB0;
+
+        Empty no_data = 0xFF;   
+    }
+}
+
+message Request {
+    CommandID command_id = 0x1;
+    oneof request {
+
+        MetrologySchema metrology = 0xD0;
+        ControlPilotState cp_state = 0xD1;
+        ProximityPilotState pp_state = 0xD2;
+        Heartbeat heartbeat = 0xD6;
+        LPMState lpm_state = 0xD7;
+        GFCIState gfci_state = 0xD8;
+        FaultValue fault_value = 0xD9;
+        
+        // Changed to match Respond values
+        PWMValue pwm_value = 0x60; // was 0x61
+        PWMMsValue pwm_ms_value = 0x62; // was 0x63
+        RelayState relay_state = 0x64; // was 0x65
+        uint32 unix_time = 0x73;
+        AllowCharge allow_charge = 0x80; // was 0x81
+        ChargingProcess charge_state = 0x82; // was 0x83
+        PowerHighLimit power_high_limit = 0x91; // was 0x92
+        CurrentHighLimit current_high_limit = 0x93; // was 0x94
+        VoltageHighLimit voltage_high_limit = 0x95; // was 0x96
+        VoltageLowLimit voltage_low_limit = 0x97; // was 0x98
+        NominalCurrent nominal_current = 0x99; // was 0x9A
+        ControlMode control_mode = 0xA0; // was 0xA1
+        AdvertiseFreq advertise_freq = 0xA5;            
+        FirmwareUpdate firmware_update = 0xC1;
+        
+        Empty no_data = 0xFF;
+    }
+}
+
+message MessageMetadata {
+
+    optional SWVersion sw_version = 1;
+    optional DeviceType device_type = 6;
+    optional StatusCode status = 2;
+//    optional uint32 correlation_id = 3 [(nanopb).int_size = IS_16];
+//    optional uint32 payload_size = 5 [(nanopb).int_size = IS_8];
+    optional uint32 correlation_id = 3;
+    optional uint32 payload_size = 5;
+} 
+
+message EMeterMessage {
+     //   uint32 msg_id = 1 [(nanopb).int_size = IS_16];
+    uint32 msg_id = 1;
+    MessageMetadata metadata = 2;
+    oneof message_payload {
+        // Message request done by the host controller
+        Request request = 4;
+        // Message respond to a host request
+        Respond respond = 5;   
+    }
+}
+
+message EMeterMessageCRC {
+
+    EMeterMessage message = 1;
+ //   uint32 crc  = 2 [(nanopb).int_size = IS_16];
+    uint32 crc  = 2;
+}

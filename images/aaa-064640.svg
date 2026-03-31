@@ -1,0 +1,157 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg id="Layer_1" xmlns="http://www.w3.org/2000/svg" width="230.323mm" height="105.002mm" version="1.1" viewBox="0 0 652.884 297.643">
+  <!-- Generator: Adobe Illustrator 29.3.0, SVG Export Plug-In . SVG Version: 2.1.0 Build 146)  -->
+  <rect x="4.5" y="24.5" width="423.997" height="243.998" fill="none" stroke="#000"/>
+  <rect x="432.497" y="24.5" width="215.998" height="243.998" transform="translate(1080.992 292.998) rotate(-180)" fill="none" stroke="#000"/>
+  <rect x="324.606" y="140.307" width="211.976" height="12.195" transform="translate(284.19 576.999) rotate(-90)" fill="#d6e9f6" stroke="#000"/>
+  <rect x="80.36" y="104.36" width="140.082" height="12.195" transform="translate(39.943 260.859) rotate(-90)" fill="#fad5e5" stroke="#000"/>
+  <rect x="164.562" y="44.369" width="248.13" height="20" fill="#e6e7e8" stroke="#000"/>
+  <rect x="449.015" y="44.369" width="191.48" height="20" transform="translate(1089.51 108.738) rotate(-180)" fill="#e6e7e8" stroke="#000"/>
+  <rect x="12.5" y="44.369" width="124.195" height="20" fill="#e6e7e8" stroke="#000"/>
+  <rect x="8.5" y="228.498" width="408.049" height="16" fill="#fad5e5" stroke="#000"/>
+  <rect x="444.635" y="228.498" width="199.774" height="16" transform="translate(1089.045 472.997) rotate(-180)" fill="#fad5e5" stroke="#000"/>
+  <rect x="8.5" y="188.499" width="407.997" height="35.762" fill="#e6e7e8" stroke="#000"/>
+  <rect x="8.5" y="248.498" width="408.049" height="16" fill="#e6e7e8" stroke="#000"/>
+  <rect x="444.688" y="188.499" width="199.807" height="35.762" transform="translate(1089.183 412.759) rotate(-180)" fill="#e6e7e8" stroke="#000"/>
+  <rect x="444.635" y="248.498" width="199.774" height="16" transform="translate(1089.045 512.996) rotate(-180)" fill="#e6e7e8" stroke="#000"/>
+  <rect x="80.173" y="132.499" width="56" height="20" fill="#d6e9f6" stroke="#000"/>
+  <rect x="80.173" y="108.499" width="40.108" height="20" fill="#d6e9f6" stroke="#000"/>
+  <rect x="20.5" y="204.499" width="383.997" height="16" fill="#d6e9f6" stroke="#000"/>
+  <rect x="512.496" y="108.499" width="63.931" height="27.938" transform="translate(1088.923 244.937) rotate(-180)" fill="#d6e9f6" stroke="#000"/>
+  <rect x="456.524" y="204.499" width="175.971" height="16" transform="translate(1089.019 424.997) rotate(-180)" fill="#d6e9f6" stroke="#000"/>
+  <rect x="356.497" y="108.499" width="56" height="20" fill="#ffedce" stroke="#000"/>
+  <rect x="12.5" y="132.499" width="59.782" height="20" fill="#ffedce" stroke="#000"/>
+  <rect x="12.5" y="156.238" width="59.782" height="20" fill="#ffedce" stroke="#000"/>
+  <rect x="448.496" y="108.499" width="56" height="20" transform="translate(952.993 236.999) rotate(-180)" fill="#ffedce" stroke="#000"/>
+  <rect x="240.498" y="272.498" width="16" height="8" fill="#ffedce" stroke="#000" stroke-width=".7"/>
+  <rect x="292.519" y="108.499" width="56" height="20" fill="#d6ebd4" stroke="#000"/>
+  <rect x="584.495" y="108.499" width="56" height="20" transform="translate(1224.99 236.999) rotate(-180)" fill="#d6ebd4" stroke="#000"/>
+  <rect x="12.5" y="108.499" width="59.695" height="20" fill="#d6ebd4" stroke="#000"/>
+  <rect x="80.499" y="272.498" width="16" height="8" fill="#d6ebd4" stroke="#000" stroke-width=".7"/>
+  <rect x="356.497" y="68.499" width="56" height="20" fill="#ccc3df" stroke="#000"/>
+  <rect x="292.519" y="68.499" width="56" height="20" fill="#ccc3df" stroke="#000"/>
+  <rect x="228.541" y="68.499" width="56" height="20" fill="#ccc3df" stroke="#000"/>
+  <rect x="164.562" y="68.499" width="56" height="20" fill="#ccc3df" stroke="#000"/>
+  <rect x="80.173" y="68.499" width="56" height="20" fill="#ccc3df" stroke="#000"/>
+  <rect x="448.496" y="68.499" width="56" height="20" transform="translate(952.993 156.999) rotate(-180)" fill="#ccc3df" stroke="#000"/>
+  <rect x="512.517" y="68.499" width="63.978" height="20" transform="translate(1089.013 156.999) rotate(-180)" fill="#ccc3df" stroke="#000"/>
+  <rect x="584.474" y="68.499" width="56" height="20" transform="translate(1224.948 156.999) rotate(-180)" fill="#ccc3df" stroke="#000"/>
+  <rect x="12.5" y="68.499" width="59.695" height="27.938" fill="#ccc3df" stroke="#000"/>
+  <rect x="4.5" y="272.498" width="16" height="8" fill="#ccc3df" stroke="#000" stroke-width=".7"/>
+  <polygon points="384.493 89.299 382.896 92.499 386.097 92.499 384.493 89.299"/>
+  <polygon points="384.493 107.699 382.896 104.499 386.097 104.499 384.493 107.699"/>
+  <line x1="384.493" y1="90.899" x2="384.493" y2="104.499" fill="none" stroke="#000" stroke-linecap="square" stroke-width=".5"/>
+  <text transform="translate(370.299 76.499)" font-family="ArialMT, Arial" font-size="7"><tspan x="0" y="0">Multicore</tspan><tspan x="-9.34" y="8.4">communication</tspan></text>
+  <text transform="translate(619.664 295.695)" font-family="Arial-ItalicMT, Arial" font-size="6" font-style="italic"><tspan x="0" y="0">aaa-064640</tspan></text>
+  <text transform="translate(371.663 121.008)" font-family="ArialMT, Arial" font-size="7"><tspan x="0" y="0">RPMSG</tspan></text>
+  <polygon points="320.515 89.299 318.918 92.499 322.119 92.499 320.515 89.299"/>
+  <polygon points="320.515 107.699 318.918 104.499 322.119 104.499 320.515 107.699"/>
+  <line x1="320.515" y1="90.899" x2="320.515" y2="104.499" fill="none" stroke="#000" stroke-linecap="square" stroke-width=".5"/>
+  <polygon points="340.341 89.299 338.744 92.499 341.945 92.499 340.341 89.299"/>
+  <polygon points="340.341 187.699 338.744 184.499 341.945 184.499 340.341 187.699"/>
+  <line x1="340.341" y1="90.899" x2="340.341" y2="184.499" fill="none" stroke="#000" stroke-linecap="square" stroke-width=".5"/>
+  <text transform="translate(306.901 76.499)" font-family="ArialMT, Arial" font-size="7"><tspan x="0" y="0">Metering</tspan><tspan x="2.531" y="8.4">service</tspan></text>
+  <text transform="translate(306.901 116.987)" font-family="ArialMT, Arial" font-size="7"><tspan x="0" y="0">Metering</tspan><tspan x="4.088" y="8.4">library</tspan></text>
+  <polygon points="256.537 89.299 254.939 92.499 258.14 92.499 256.537 89.299"/>
+  <polygon points="256.537 187.5 254.939 184.3 258.14 184.3 256.537 187.5"/>
+  <line x1="256.537" y1="90.899" x2="256.537" y2="184.3" fill="none" stroke="#000" stroke-linecap="square" stroke-width=".5"/>
+  <text transform="translate(239.419 76.499)" font-family="ArialMT, Arial" font-size="7"><tspan x="0" y="0">Application</tspan><tspan x="6.036" y="8.4">service</tspan></text>
+  <polygon points="235.673 72.499 232.473 70.901 232.473 74.102 235.673 72.499"/>
+  <polygon points="213.252 72.499 216.452 70.901 216.452 74.102 213.252 72.499"/>
+  <line x1="234.073" y1="72.499" x2="216.452" y2="72.499" fill="none" stroke="#000" stroke-linecap="square" stroke-width=".5"/>
+  <polygon points="299.603 72.499 296.402 70.901 296.402 74.102 299.603 72.499"/>
+  <polygon points="277.181 72.499 280.381 70.901 280.381 74.102 277.181 72.499"/>
+  <line x1="298.002" y1="72.499" x2="280.381" y2="72.499" fill="none" stroke="#000" stroke-linecap="square" stroke-width=".5"/>
+  <polygon points="363.728 72.499 360.527 70.901 360.527 74.102 363.728 72.499"/>
+  <polygon points="341.306 72.499 344.506 70.901 344.506 74.102 341.306 72.499"/>
+  <line x1="362.127" y1="72.499" x2="344.506" y2="72.499" fill="none" stroke="#000" stroke-linecap="square" stroke-width=".5"/>
+  <text transform="translate(181.276 76.499)" font-family="ArialMT, Arial" font-size="7"><tspan x="0" y="0">Veener</tspan><tspan x="-.972" y="8.4">function</tspan></text>
+  <text transform="translate(259.636 57.065)" font-family="ArialMT, Arial" font-size="7"><tspan x="0" y="0">Secure application</tspan></text>
+  <text transform="translate(241.247 14.9)" font-family="ArialMT, Arial" font-size="7"><tspan x="0" y="0">Simplified software block diagram for EVSE-EMETER</tspan></text>
+  <rect x="160.649" y="40.561" width="255.847" height="139.938" fill="none" stroke="#000"/>
+  <rect x=".5" y=".5" width="651.884" height="287.997" fill="none" stroke="#000"/>
+  <polygon points="128.278 89.299 126.68 92.499 129.881 92.499 128.278 89.299"/>
+  <polygon points="128.278 131.699 126.68 128.499 129.881 128.499 128.278 131.699"/>
+  <line x1="128.278" y1="90.899" x2="128.278" y2="128.499" fill="none" stroke="#000" stroke-linecap="square" stroke-width=".5"/>
+  <polygon points="96.278 89.299 94.68 92.499 97.881 92.499 96.278 89.299"/>
+  <polygon points="96.278 107.7 94.68 104.499 97.881 104.499 96.278 107.7"/>
+  <line x1="96.278" y1="90.899" x2="96.278" y2="104.5" fill="none" stroke="#000" stroke-linecap="square" stroke-width=".5"/>
+  <polygon points="84.278 121.299 82.68 124.499 85.882 124.499 84.278 121.299"/>
+  <polygon points="84.278 139.699 82.68 136.499 85.882 136.499 84.278 139.699"/>
+  <line x1="84.278" y1="122.899" x2="84.278" y2="137.299" fill="none" stroke="#000" stroke-linecap="square" stroke-width=".5"/>
+  <text transform="translate(91.051 76.499)" font-family="ArialMT, Arial" font-size="7"><tspan x="0" y="0">Application</tspan><tspan x="6.036" y="8.4">service</tspan></text>
+  <text transform="translate(91.244 140.498)" font-family="ArialMT, Arial" font-size="7"><tspan x="0" y="0">PCA85176</tspan><tspan x="8.177" y="8.4">driver</tspan></text>
+  <text transform="translate(84.135 116.498)" font-family="ArialMT, Arial" font-size="7"><tspan x="0" y="0">LCD glass</tspan><tspan x="7.393" y="8.4">driver</tspan></text>
+  <polygon points="16.279 121.299 14.681 124.499 17.882 124.499 16.279 121.299"/>
+  <polygon points="16.279 139.699 14.681 136.499 17.882 136.499 16.279 139.699"/>
+  <line x1="16.279" y1="122.899" x2="16.279" y2="137.299" fill="none" stroke="#000" stroke-linecap="square" stroke-width=".5"/>
+  <polygon points="16.279 97.072 14.681 100.272 17.882 100.272 16.279 97.072"/>
+  <polygon points="16.279 108.148 14.681 104.948 17.882 104.948 16.279 108.148"/>
+  <line x1="16.279" y1="98.672" x2="16.279" y2="105.748" fill="none" stroke="#000" stroke-linecap="square" stroke-width=".5"/>
+  <polygon points="16.279 145.169 14.681 148.369 17.882 148.369 16.279 145.169"/>
+  <polygon points="16.279 163.569 14.681 160.368 17.882 160.368 16.279 163.569"/>
+  <line x1="16.279" y1="146.769" x2="16.279" y2="161.169" fill="none" stroke="#000" stroke-linecap="square" stroke-width=".5"/>
+  <polygon points="16.279 169.038 14.681 172.239 17.882 172.239 16.279 169.038"/>
+  <polygon points="16.279 187.438 14.681 184.238 17.882 184.238 16.279 187.438"/>
+  <line x1="16.279" y1="170.639" x2="16.279" y2="185.038" fill="none" stroke="#000" stroke-linecap="square" stroke-width=".5"/>
+  <text transform="translate(29.288 144.895)" font-family="ArialMT, Arial" font-size="7"><tspan x="0" y="0">Protobuf</tspan></text>
+  <text transform="translate(34.348 168.633)" font-family="ArialMT, Arial" font-size="7"><tspan x="0" y="0">Cobs</tspan></text>
+  <text transform="translate(170.674 198.899)" font-family="ArialMT, Arial" font-size="7"><tspan x="0" y="0">Hardware abstraction layer</tspan></text>
+  <text transform="translate(138.603 214.898)" font-family="ArialMT, Arial" font-size="7"><tspan x="0" y="0">Drivers (SPI, UART, GPIO, I2C, memory, DMA)</tspan></text>
+  <text transform="translate(22.899 278.897)" font-family="ArialMT, Arial" font-size="7"><tspan x="0" y="0">NXP services</tspan></text>
+  <text transform="translate(189.352 238.9)" font-family="ArialMT, Arial" font-size="7"><tspan x="0" y="0">ARM trustzone</tspan></text>
+  <text transform="translate(202.965 258.9)" font-family="ArialMT, Arial" font-size="7"><tspan x="0" y="0">Core0</tspan></text>
+  <polygon points="477.214 89.299 478.812 92.499 475.611 92.499 477.214 89.299"/>
+  <polygon points="477.214 107.699 478.812 104.499 475.611 104.499 477.214 107.699"/>
+  <line x1="477.214" y1="90.899" x2="477.214" y2="104.499" fill="none" stroke="#000" stroke-linecap="square" stroke-width=".5"/>
+  <text transform="translate(462.298 76.499)" font-family="ArialMT, Arial" font-size="7"><tspan x="0" y="0">Multicore</tspan><tspan x="-9.34" y="8.4">communication</tspan></text>
+  <text transform="translate(463.662 121.008)" font-family="ArialMT, Arial" font-size="7"><tspan x="0" y="0">RPMSG</tspan></text>
+  <polygon points="544.498 89.299 546.096 92.499 542.895 92.499 544.498 89.299"/>
+  <polygon points="544.498 107.699 546.096 104.499 542.895 104.499 544.498 107.699"/>
+  <line x1="544.498" y1="90.899" x2="544.498" y2="104.499" fill="none" stroke="#000" stroke-linecap="square" stroke-width=".5"/>
+  <polygon points="520.5 89.299 522.097 92.499 518.896 92.499 520.5 89.299"/>
+  <polygon points="520.5 115.7 522.097 112.499 518.896 112.499 520.5 115.7"/>
+  <line x1="520.5" y1="90.899" x2="520.5" y2="112.5" fill="none" stroke="#000" stroke-linecap="square" stroke-width=".5"/>
+  <polygon points="520.5 187.699 522.097 184.499 518.896 184.499 520.5 187.699"/>
+  <polygon points="636.499 187.699 638.096 184.499 634.895 184.499 636.499 187.699"/>
+  <polygon points="520.5 129.299 522.097 132.499 518.896 132.499 520.5 129.299"/>
+  <line x1="520.5" y1="186.099" x2="520.5" y2="132.499" fill="none" stroke="#000" stroke-linecap="square" stroke-width=".5"/>
+  <text transform="translate(520.759 80.499)" font-family="ArialMT, Arial" font-size="7"><tspan x="0" y="0">EVSE charging</tspan></text>
+  <text transform="translate(524.847 116.987)" font-family="ArialMT, Arial" font-size="7"><tspan x="0" y="0">Control pilot,</tspan><tspan x="-3.885" y="8.4">relay, proximity</tspan><tspan x="13.228" y="16.8">pilot</tspan></text>
+  <polygon points="612.498 89.299 614.095 92.499 610.894 92.499 612.498 89.299"/>
+  <polygon points="612.498 107.699 614.095 104.499 610.894 104.499 612.498 107.699"/>
+  <line x1="612.498" y1="90.899" x2="612.498" y2="104.499" fill="none" stroke="#000" stroke-linecap="square" stroke-width=".5"/>
+  <polygon points="636.497 89.299 638.095 92.499 634.894 92.499 636.497 89.299"/>
+  <line x1="636.497" y1="90.899" x2="636.497" y2="184.499" fill="none" stroke="#000" stroke-linecap="square" stroke-width=".5"/>
+  <text transform="translate(592.071 116.987)" font-family="ArialMT, Arial" font-size="7"><tspan x="0" y="0">Safety library</tspan><tspan x="2.522" y="8.4">IEC60730B</tspan></text>
+  <text transform="translate(602.55 76.499)" font-family="ArialMT, Arial" font-size="7"><tspan x="0" y="0">Safety</tspan><tspan x="-6.812" y="8.4">application</tspan></text>
+  <polygon points="569.412 72.499 572.612 70.901 572.612 74.102 569.412 72.499"/>
+  <polygon points="591.834 72.499 588.633 70.901 588.633 74.102 591.834 72.499"/>
+  <line x1="571.012" y1="72.499" x2="588.634" y2="72.499" fill="none" stroke="#000" stroke-linecap="square" stroke-width=".5"/>
+  <polygon points="497.98 72.499 501.18 70.901 501.18 74.102 497.98 72.499"/>
+  <polygon points="520.402 72.499 517.202 70.901 517.202 74.102 520.402 72.499"/>
+  <line x1="499.58" y1="72.499" x2="517.202" y2="72.499" fill="none" stroke="#000" stroke-linecap="square" stroke-width=".5"/>
+  <text transform="translate(515.699 57.065)" font-family="ArialMT, Arial" font-size="7"><tspan x="0" y="0">Secure application</tspan></text>
+  <rect x="444.635" y="40.561" width="199.859" height="139.938" transform="translate(1089.13 221.06) rotate(-180)" fill="none" stroke="#000"/>
+  <text transform="translate(502.671 198.899)" font-family="ArialMT, Arial" font-size="7"><tspan x="0" y="0">Hardware abstraction layer</tspan></text>
+  <text transform="translate(458.747 214.898)" font-family="ArialMT, Arial" font-size="7"><tspan x="0" y="0">Drivers (freqme, PWM, SPI, DMA, ITRC, WWDT, ADC)</tspan></text>
+  <text transform="translate(521.349 238.9)" font-family="ArialMT, Arial" font-size="7"><tspan x="0" y="0">ARM trustzone</tspan></text>
+  <text transform="translate(534.962 258.9)" font-family="ArialMT, Arial" font-size="7"><tspan x="0" y="0">Core1</tspan></text>
+  <text transform="translate(153.064 135.645) rotate(-90)" font-family="ArialMT, Arial" font-size="7"><tspan x="0" y="0">ARM trustzone</tspan></text>
+  <polygon points="422.096 120.206 422.096 122.607 417.297 118.606 422.096 114.607 422.096 117.006 439.122 117.006 439.122 114.607 443.921 118.606 439.122 122.607 439.122 120.206 422.096 120.206" fill="#a7bae0" stroke="#000" stroke-width=".5"/>
+  <text transform="translate(433.006 194.8) rotate(-90)" font-family="ArialMT, Arial" font-size="7"><tspan x="0" y="0">IPC (message unit)</tspan></text>
+  <text transform="translate(33.18 116.498)" font-family="ArialMT, Arial" font-size="7"><tspan x="0" y="0">EVSE</tspan><tspan x="-14.2" y="8.4">communication</tspan></text>
+  <polygon points="87.306 72.499 84.106 70.901 84.106 74.102 87.306 72.499"/>
+  <polygon points="64.884 72.499 68.085 70.901 68.085 74.102 64.884 72.499"/>
+  <line x1="85.706" y1="72.499" x2="68.084" y2="72.499" fill="none" stroke="#000" stroke-linecap="square" stroke-width=".5"/>
+  <text transform="translate(35.235 76.499)" font-family="ArialMT, Arial" font-size="7"><tspan x="0" y="0">Host</tspan><tspan x="-16.341" y="8.4">communication</tspan><tspan x="-3.89" y="16.8">service</tspan></text>
+  <text transform="translate(37.975 57.065)" font-family="ArialMT, Arial" font-size="7"><tspan x="0" y="0">Non-secure application</tspan></text>
+  <rect x="8.5" y="40.561" width="131.999" height="139.938" fill="none" stroke="#000"/>
+  <text transform="translate(98.899 278.897)" font-family="ArialMT, Arial" font-size="7"><tspan x="0" y="0">NXP middleware</tspan></text>
+  <text transform="translate(182.898 278.897)" font-family="ArialMT, Arial" font-size="7"><tspan x="0" y="0">NXP drivers</tspan></text>
+  <rect x="164.499" y="272.498" width="16" height="8" fill="#d6e9f6" stroke="#000" stroke-width=".7"/>
+  <text transform="translate(258.897 278.897)" font-family="ArialMT, Arial" font-size="7"><tspan x="0" y="0">Open source</tspan></text>
+  <text transform="translate(334.897 278.897)" font-family="ArialMT, Arial" font-size="7"><tspan x="0" y="0">ARM trustzone for CortexM</tspan></text>
+  <rect x="316.498" y="272.498" width="16" height="8" fill="#fad5e5" stroke="#000" stroke-width=".7"/>
+  <polygon points="141.872 74.099 141.872 76.499 137.073 72.498 141.872 68.499 141.872 70.899 158.899 70.899 158.899 68.499 163.698 72.498 158.899 76.499 158.899 74.099 141.872 74.099" fill="#a7bae0" stroke="#000" stroke-width=".5"/>
+</svg>

@@ -1,0 +1,196 @@
+/*
+ * Copyright 2025 NXP
+ *
+ * SPDX-License-Identifier: BSD-3-Clause
+ */
+
+#ifndef FUSA_PROGRAM_FLOW_H_
+#define FUSA_PROGRAM_FLOW_H_
+
+#include "fsl_common.h"
+
+#define MAX_NODES	50
+
+
+void FsFlowInit(uint32_t *G, uint32_t node,uint32_t *nodeCnt);
+void FsFlowMainUpdate(uint32_t *G, uint32_t node);
+void FsFlowSlowLoopUpdate(uint32_t *G, uint32_t node);
+void FsFlowFastLoopUpdate(uint32_t *G, uint32_t node);
+
+extern uint32_t ui32MainNodeCnt;
+extern uint32_t ui32MainFlowFault;
+extern uint32_t ui32MainFlowG;
+
+extern uint32_t ui32FastLoopNodeCnt;
+extern uint32_t ui32FastLoopFlowFault;
+extern uint32_t ui32FastLoopFlowG;
+
+extern uint32_t ui32SlowLoopNodeCnt;
+extern uint32_t ui32SlowLoopFlowFault;
+extern uint32_t ui32SlowLoopFlowG;
+
+#define NODE_MAIN_1    23933
+#define NODE_MAIN_2    10736
+#define NODE_MAIN_3    228154
+#define NODE_MAIN_4    132764
+#define NODE_MAIN_5    783818
+#define NODE_MAIN_6    805114
+#define NODE_MAIN_7    775859
+#define NODE_MAIN_8    992881
+#define NODE_MAIN_9    516417
+#define NODE_MAIN_10   390534
+#define NODE_MAIN_11   69215
+#define NODE_MAIN_12   831922
+#define NODE_MAIN_13   194464
+#define NODE_MAIN_14   605724
+#define NODE_MAIN_15   525576
+#define NODE_MAIN_16   742601
+#define NODE_MAIN_17   94779
+#define NODE_MAIN_18   193616
+#define NODE_MAIN_19   165069
+#define NODE_MAIN_20   216719
+#define NODE_MAIN_21   351148
+#define NODE_MAIN_22   829471
+#define NODE_MAIN_23   324756
+#define NODE_MAIN_24   152717
+#define NODE_MAIN_25   683803
+#define NODE_MAIN_26   170302
+#define NODE_MAIN_27   989256
+#define NODE_MAIN_28   538811
+#define NODE_MAIN_29   71453
+#define NODE_MAIN_30   965423
+#define NODE_MAIN_31   458240
+#define NODE_MAIN_32   227875
+#define NODE_MAIN_33   867567
+#define NODE_MAIN_34   417100
+#define NODE_MAIN_35   543716
+#define NODE_MAIN_36   721214
+#define NODE_MAIN_37   105975
+#define NODE_MAIN_38   341397
+#define NODE_MAIN_39   806659
+#define NODE_MAIN_40   871381
+#define NODE_MAIN_41   710669
+#define NODE_MAIN_42   958835
+#define NODE_MAIN_43   815713
+#define NODE_MAIN_44   677149
+#define NODE_MAIN_45   38423
+#define NODE_MAIN_46   244428
+#define NODE_MAIN_47   540885
+#define NODE_MAIN_48   930517
+#define NODE_MAIN_49   682459
+#define NODE_MAIN_50   329156
+
+
+#define NODE_FAST_LOOP_1    2854
+#define NODE_FAST_LOOP_2    32155
+#define NODE_FAST_LOOP_3    103626
+#define NODE_FAST_LOOP_4    127226
+#define NODE_FAST_LOOP_5    128040
+#define NODE_FAST_LOOP_6    136417
+#define NODE_FAST_LOOP_7    137377
+#define NODE_FAST_LOOP_8    146679
+#define NODE_FAST_LOOP_9    156611
+#define NODE_FAST_LOOP_10   163313
+#define NODE_FAST_LOOP_11   174237
+#define NODE_FAST_LOOP_12   218739
+#define NODE_FAST_LOOP_13   238873
+#define NODE_FAST_LOOP_14   305234
+#define NODE_FAST_LOOP_15   317408
+#define NODE_FAST_LOOP_16   331672
+#define NODE_FAST_LOOP_17   349239
+#define NODE_FAST_LOOP_18   377123
+#define NODE_FAST_LOOP_19   381925
+#define NODE_FAST_LOOP_20   382413
+#define NODE_FAST_LOOP_21   394731
+#define NODE_FAST_LOOP_22   409939
+#define NODE_FAST_LOOP_23   425512
+#define NODE_FAST_LOOP_24   427949
+#define NODE_FAST_LOOP_25   440095
+#define NODE_FAST_LOOP_26   459642
+#define NODE_FAST_LOOP_27   501711
+#define NODE_FAST_LOOP_28   540028
+#define NODE_FAST_LOOP_29   556331
+#define NODE_FAST_LOOP_30   560714
+#define NODE_FAST_LOOP_31   572316
+#define NODE_FAST_LOOP_32   595635
+#define NODE_FAST_LOOP_33   597716
+#define NODE_FAST_LOOP_34   614022
+#define NODE_FAST_LOOP_35   625192
+#define NODE_FAST_LOOP_36   629739
+#define NODE_FAST_LOOP_37   639211
+#define NODE_FAST_LOOP_38   641045
+#define NODE_FAST_LOOP_39   672752
+#define NODE_FAST_LOOP_40   708289
+#define NODE_FAST_LOOP_41   711606
+#define NODE_FAST_LOOP_42   762923
+#define NODE_FAST_LOOP_43   768634
+#define NODE_FAST_LOOP_44   801876
+#define NODE_FAST_LOOP_45   805746
+#define NODE_FAST_LOOP_46   819602
+#define NODE_FAST_LOOP_47   871344
+#define NODE_FAST_LOOP_48   873003
+#define NODE_FAST_LOOP_49   877726
+#define NODE_FAST_LOOP_50   909830
+
+#define NODE_SLOW_LOOP_1    23059
+#define NODE_SLOW_LOOP_2    23648
+#define NODE_SLOW_LOOP_3    45352
+#define NODE_SLOW_LOOP_4    53549
+#define NODE_SLOW_LOOP_5    90795
+#define NODE_SLOW_LOOP_6    94025
+#define NODE_SLOW_LOOP_7    110426
+#define NODE_SLOW_LOOP_8    111181
+#define NODE_SLOW_LOOP_9    116806
+#define NODE_SLOW_LOOP_10   189335
+#define NODE_SLOW_LOOP_11   191505
+#define NODE_SLOW_LOOP_12   194477
+#define NODE_SLOW_LOOP_13   208954
+#define NODE_SLOW_LOOP_14   212431
+#define NODE_SLOW_LOOP_15   221825
+#define NODE_SLOW_LOOP_16   223364
+#define NODE_SLOW_LOOP_17   233371
+#define NODE_SLOW_LOOP_18   279722
+#define NODE_SLOW_LOOP_19   298036
+#define NODE_SLOW_LOOP_20   316652
+#define NODE_SLOW_LOOP_21   332987
+#define NODE_SLOW_LOOP_22   342493
+#define NODE_SLOW_LOOP_23   342564
+#define NODE_SLOW_LOOP_24   460610
+#define NODE_SLOW_LOOP_25   470711
+#define NODE_SLOW_LOOP_26   473210
+#define NODE_SLOW_LOOP_27   487242
+#define NODE_SLOW_LOOP_28   488041
+#define NODE_SLOW_LOOP_29   488622
+#define NODE_SLOW_LOOP_30   489536
+#define NODE_SLOW_LOOP_31   540981
+#define NODE_SLOW_LOOP_32   567435
+#define NODE_SLOW_LOOP_33   595328
+#define NODE_SLOW_LOOP_34   614909
+#define NODE_SLOW_LOOP_35   656701
+#define NODE_SLOW_LOOP_36   675147
+#define NODE_SLOW_LOOP_37   764442
+#define NODE_SLOW_LOOP_38   801060
+#define NODE_SLOW_LOOP_39   817543
+#define NODE_SLOW_LOOP_40   834699
+#define NODE_SLOW_LOOP_41   847361
+#define NODE_SLOW_LOOP_42   874720
+#define NODE_SLOW_LOOP_43   880900
+#define NODE_SLOW_LOOP_44   886565
+#define NODE_SLOW_LOOP_45   887402
+#define NODE_SLOW_LOOP_46   891727
+#define NODE_SLOW_LOOP_47   895177
+#define NODE_SLOW_LOOP_48   915333
+#define NODE_SLOW_LOOP_49   959280
+#define NODE_SLOW_LOOP_50   986718
+
+extern const uint32_t ui32MainNodes[MAX_NODES];
+extern const uint32_t ui32MainNodesD[MAX_NODES];
+
+extern const uint32_t ui32FastLoopNodes[MAX_NODES];
+extern const uint32_t ui32FastLoopNodesD[MAX_NODES];
+
+extern const uint32_t ui32SlowLoopNodes[MAX_NODES];
+extern const uint32_t ui32SlowLoopNodesD[MAX_NODES];
+
+
+#endif /* FUSA_PROGRAM_FLOW_H_ */

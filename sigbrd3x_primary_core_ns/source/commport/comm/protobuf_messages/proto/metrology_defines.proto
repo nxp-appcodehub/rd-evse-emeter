@@ -1,0 +1,81 @@
+/*
+ * Copyright 2025-2026 NXP
+ *
+ * SPDX-License-Identifier: BSD-3-Clause
+ */
+syntax = "proto3";
+
+//import "nanopb.proto";
+
+message MetrologyValues {
+    optional float data_phase1 = 1;
+    optional float data_phase2 = 2;
+    optional float data_phase3 = 3;
+}
+
+enum PowerDirection {
+    
+    Grid2Vehicle = 0x0;
+    Vehicle2Grid = 0xFF;
+}
+
+message PresentVoltage {
+    MetrologyValues data = 1;
+}
+
+message PresentCurrent {
+    MetrologyValues data = 1;
+}
+
+message PresentActivePower {
+    MetrologyValues data = 1;
+}
+
+message PresentReactivePower {
+    MetrologyValues data = 1;
+}
+
+message PresentApparentPower {
+    MetrologyValues data = 1;
+}
+
+message PresentPower {
+
+    PresentActivePower active_power = 1;
+    PresentReactivePower reactive_power = 2;
+    PresentApparentPower apparent_power = 3;
+}
+
+message MetrologySchema {
+    EnergyMeterIndex energy_meter_index = 7;
+    PresentCurrent current = 1;
+    PresentVoltage voltage = 2;
+    PresentPower power = 3; 
+   // optional PowerDirection power_direction = 6 [(nanopb).int_size = IS_8];
+   optional PowerDirection power_direction = 6;
+}
+
+message EnergyMeterIndex {
+    uint32 wh_t = 1;
+    uint32 varh_t = 2;
+}
+
+message PowerHighLimit {
+    MetrologyValues data = 1;
+}
+
+message CurrentHighLimit {
+    MetrologyValues data = 1;
+}
+
+message VoltageHighLimit {
+    MetrologyValues data = 1;
+}
+
+message VoltageLowLimit {
+    MetrologyValues data = 1;
+}
+
+message NominalCurrent {
+    MetrologyValues data = 1;
+}

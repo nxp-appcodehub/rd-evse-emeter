@@ -1,0 +1,3 @@
+EMeterMessage.message_payload  anonymous_oneof:true
+EMeterMessage.metadata  proto3_singular_msgs:true
+EMeterMessageCRC.message proto3_singular_msgs:true

@@ -1,0 +1,243 @@
+/*
+ * Copyright 2025-2026 NXP
+ *
+ * SPDX-License-Identifier: BSD-3-Clause
+ */
+syntax = "proto3";
+//import "nanopb.proto";
+import "evse_defines.proto";
+import "metrology_defines.proto";
+
+enum StatusCode {
+    OK    = 0;
+    ERROR = 1;
+    INVALID_DATA = 2;
+    NOT_IMPLEMENTED = 3;
+}
+
+enum CommandID {
+    // Invalid Command
+    INVALID_COMMAND = 0; // Default invalid command
+
+    // Async request Host -> Emeter
+    // All Get message have Empty data
+    // Metrology Commands
+    GET_METROLOGY_ALL = 0x30;
+    GET_PRESENT_VOLTAGE = 0x31;
+    GET_PRESENT_CURRENT = 0x32;
+    GET_PRESENT_POWER = 0x33;
+    GET_PRESENT_ACTIVE_POWER = 0x34;
+    GET_PRESENT_REACTIVE_POWER = 0x35;
+    GET_PRESENT_APPARENT_POWER = 0x36;
+    GET_POWER_DIRECTION = 0x37;
+    GET_ENERGY_INDEX    = 0x38;
+    GET_METROLOGY_LAST = 0x4F;
+    // State Commands
+    GET_PP_STATE = 0x50;
+    GET_CP_STATE = 0x51;
+    GET_GFCI_STATE = 0x52;
+    GET_CP_VALUE = 0x53;
+
+    // PWM and Relay Commands
+    GET_PWM    = 0x60;
+    SET_PWM    = 0x61;
+    GET_PWM_MS = 0x62;
+    SET_PWM_MS = 0x63;
+    GET_RELAY_STATE = 0x64;
+    SET_RELAY_STATE = 0x65;
+     
+    // Version Commands
+    GET_SW_VERSION = 0x70;
+    GET_HW_VERSION = 0x71;
+    GET_TIMESTAMP  = 0x72;
+    SET_TIMESTAMP  = 0x73;
+
+    // Enable/Charge Commands
+    GET_ALLOW_CHARGE = 0x80; 
+    SET_ALLOW_CHARGE = 0x81; // This message is ignored if EMETER is in fault state
+    GET_CHARGE_STATE = 0x82;
+    SET_CHARGE_STATE = 0x83; // Used in Hybrid_Charger or FullHost_Charger control mode. This message is ignored if EMETER is in fault state
+
+    // Faults and Limits Commands
+    GET_FAULT_VALUE = 0x90;
+    GET_POWER_HIGH_LIMIT = 0x91;
+    SET_POWER_HIGH_LIMIT = 0x92;
+    GET_CURRENT_HIGH_LIMIT = 0x93;
+    SET_CURRENT_HIGH_LIMIT = 0x94;
+    GET_VOLTAGE_HIGH_LIMIT = 0x95;
+    SET_VOLTAGE_HIGH_LIMIT = 0x96;
+    GET_VOLTAGE_LOW_LIMIT = 0x97;
+    SET_VOLTAGE_LOW_LIMIT = 0x98;
+    GET_NOMINAL_CURRENT = 0x99;
+    SET_NOMINAL_CURRENT = 0x9A;
+    GET_FAULT_DETAILED_CLASS_B = 0x9B;
+    GET_FAULT_DETAILED_APP = 0x9C;
+    SET_CLEAR_FAULTS = 0x9D; // THis command is mostly for demo purposes. Clearing the faults should be done in a supervise manner
+
+    // Control Mode and Advertise Commands
+    GET_CONTROL_MODE = 0xA0;
+    SET_CONTROL_MODE = 0xA1;
+    GET_ENABLE_ADVERTISE = 0xA2;
+    SET_ENABLE_ADVERTISE = 0xA3;
+    GET_ADVERTISE_FREQ = 0xA4;
+    SET_ADVERTISE_FREQ = 0xA5;
+
+    // Temperature Commands
+    GET_TEMPERATURE = 0xB0;
+
+    // System Commands
+    RESET = 0xC0;
+    FIRMWARE_UPDATE = 0xC1;
+    FIRMWARE_DOWNLOAD = 0xC2; // Firmware FIRMWARE_DOWNLOAD command needs to be issued after FIRMWARE_UPDATE command
+
+    // Async request Emeter -> Host
+    SET_METROLOGY_ALL = 0xD0;
+    SET_CP_STATE = 0xD1;
+    SET_PP_STATE = 0xD2;
+    SET_CAR_PLUGGED_IN = 0xD3;
+    SET_CAR_REMOVED = 0xD4;
+    SET_CAR_POWER_REQUEST = 0xD5;
+    SET_HEARTBEAT = 0xD6;
+    SET_ENTER_LPM = 0xD7;
+    SET_GFCI = 0xD8;
+    SET_FAULT_VALUE = 0xD9;
+    SET_BOOT_COMPLET = 0xDA;
+    SET_EMERGENCY_PRESSED = 0xDE;
+}
+
+enum ClassBFaultType {
+    CLASSB_NO_FAULT = 0;
+    CPU_TEST = 1;
+    FLASH_TEST = 2;
+    RAM_TEST = 3;
+    STACK_TEST = 4;
+    CLOCK_TEST = 5;
+    PC_TEST = 6;
+    CPU_PRIMASK = 7;
+    CPU_REGISTERS = 8;
+    CPU_NONSTACKED = 9;
+    CPU_CONTROL = 10;
+    CPU_SPECIAL = 11;
+    CPU_FLOAT = 12;
+    ADC_FIFO = 13;
+    ADC_BAND = 14;
+    ADC_RED = 15;
+    WDOG_TEST = 16;
+    CLOCK_FI = 17;
+    INTM_CTIM = 18;
+    INTM_ADC = 19;
+    ECC = 20;
+    MAIN_FLOW = 21;
+    FAST_FLOW = 22;
+    SLOW_FLOW = 23;
+    ISR_TIMING = 24;
+    PWM_FI = 25;
+    HEARTBEAT = 26;
+    GFCI = 27;
+    RESET_FAULT = 28;
+    FS_APP = 29;
+}
+
+enum AppFaultType {
+    APP_NO_FAULT = 0;
+    OVERCURRENT_PH1 = 1;
+    OVERCURRENT_PH2 = 2;
+    OVERCURRENT_PH3 = 3;
+    THD				= 4;
+    OVERVOLTAGE_PH1	= 5;
+    OVERVOLTAGE_PH2	= 6;
+    OVERVOLTAGE_PH3	= 7;
+    CMP				= 8;
+    UNDERVOLTAGE_PH1	= 9;
+    UNDERVOLTAGE_PH2	= 10;
+    UNDERVOLTAGE_PH3	= 11;
+    EMSTOP				= 12;
+    TEMP				= 13;
+    MIRROR				= 14;
+    RELAY_12V			= 15;
+    CLASS_B			= 16;
+    GFCI_APP			= 17;
+    TEMP_COM		= 18;
+}
+
+enum MessageDirection {
+    UNKNOWN = 0;
+    REQUEST = 1;
+    RESPONSE = 2;
+}
+
+enum AdvertiseFreq {
+    AdvertiseFreq_Disable = 0x0;
+    AdvertiseFreq_1s = 0x1;
+    AdvertiseFreq_2s = 0x2;
+    AdvertiseFreq_4s = 0x4;
+    AdvertiseFreq_8s = 0x8;
+}
+
+enum LPMState {
+    ExitLPM = 0x0;
+    EnterLPM = 0xFF;
+}
+
+enum DeviceType {
+    DEVICE_NOT_SET = 0;
+    DEVICE_HOST_CONTROLLER = 1;
+    DEVICE_EMETER = 2;
+    DEVICE_MAX = 10;
+} ;
+
+message ClassBDetailedFaults{
+    repeated ClassBFaultType faults = 1;
+}
+
+message AppDetailedFaults {
+    repeated AppFaultType faults = 1;
+}
+
+message SWVersion {
+//    uint32 major = 1 [(nanopb).int_size = IS_16];
+//    uint32 minor = 2 [(nanopb).int_size = IS_16];
+//    uint32 hotfix = 3 [(nanopb).int_size = IS_16];
+    uint32 major = 1;
+    uint32 minor = 2;
+    uint32 hotfix = 3;
+}
+
+message HWVersion {
+//    uint32 version = 1 [(nanopb).int_size = IS_16];
+    uint32 version = 1;
+}
+
+
+message FaultValue {
+    uint32 class_b_fault = 1;
+    uint32 app_fault = 2;
+}
+
+message FirmwareUpdate {
+    SWVersion fw_version = 1;
+    uint32 image_size = 2;
+}
+
+message FirmwareDownload {
+    uint32 image_offset = 1;
+   // uint32 packetID = 2 [(nanopb).int_size = IS_16];
+  //  repeated uint32 image = 3 [(nanopb).int_size = IS_8, (nanopb).max_count = 246];
+    uint32 packetID = 2;
+    repeated uint32 image = 3;
+}
+
+message EmeterTimestamp {
+    uint32 unix_time = 1;
+    uint32 boot_time = 2;
+}
+
+message Heartbeat {
+    FaultValue fault_value = 1;
+}
+
+message Temperature {
+    float tmp = 1;
+}
+
+message Empty {}

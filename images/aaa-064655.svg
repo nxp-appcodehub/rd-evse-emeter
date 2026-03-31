@@ -1,0 +1,101 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg id="Layer_1" xmlns="http://www.w3.org/2000/svg" width="170.472mm" height="109.789mm" version="1.1" viewBox="0 0 483.228 311.213">
+  <!-- Generator: Adobe Illustrator 29.3.0, SVG Export Plug-In . SVG Version: 2.1.0 Build 146)  -->
+  <text transform="translate(19.416 171.482)" font-family="ArialMT, Arial" font-size="6.3"><tspan x="0" y="0">BOARD_INITTEE_BOARD_InitTrustZone()</tspan></text>
+  <text transform="translate(452.579 309.46)" font-family="Arial-ItalicMT, Arial" font-size="5.4" font-style="italic"><tspan x="0" y="0">aaa-064655</tspan></text>
+  <rect x="11.407" y="161.861" width="136.799" height="14.4" fill="none" stroke="#000" stroke-width=".9"/>
+  <polygon points="79.806 161.141 78.366 158.26 81.246 158.26 79.806 161.141"/>
+  <line x1="79.806" y1="159.702" x2="79.806" y2="151.061" fill="none" stroke="#000" stroke-linecap="square" stroke-width=".45"/>
+  <text transform="translate(48.644 146.282)" font-family="ArialMT, Arial" font-size="6.3"><tspan x="0" y="0">BOARD_InitBootTee()</tspan></text>
+  <rect x="11.407" y="136.661" width="136.799" height="14.4" fill="none" stroke="#000" stroke-width=".9"/>
+  <polygon points="79.806 135.941 78.366 133.06 81.246 133.06 79.806 135.941"/>
+  <line x1="79.806" y1="134.502" x2="79.806" y2="125.862" fill="none" stroke="#000" stroke-linecap="square" stroke-width=".45"/>
+  <text transform="translate(55.65 121.082)" font-family="ArialMT, Arial" font-size="6.3"><tspan x="0" y="0">SystemInitHook()</tspan></text>
+  <rect x="11.407" y="111.462" width="136.799" height="14.4" fill="none" stroke="#000" stroke-width=".9"/>
+  <polygon points="79.806 110.742 78.366 107.861 81.246 107.861 79.806 110.742"/>
+  <line x1="79.806" y1="109.302" x2="79.806" y2="100.662" fill="none" stroke="#000" stroke-linecap="square" stroke-width=".45"/>
+  <text transform="translate(63.004 95.882)" font-family="ArialMT, Arial" font-size="6.3"><tspan x="0" y="0">SystemInit()</tspan></text>
+  <rect x="11.407" y="86.262" width="136.799" height="14.4" fill="none" stroke="#000" stroke-width=".9"/>
+  <polygon points="79.806 85.542 78.366 82.661 81.246 82.661 79.806 85.542"/>
+  <line x1="79.806" y1="84.102" x2="79.806" y2="75.462" fill="none" stroke="#000" stroke-linecap="square" stroke-width=".45"/>
+  <polygon points="161.885 68.262 159.004 69.702 159.004 66.822 161.885 68.262"/>
+  <polyline points="160.446 68.262 151.806 68.262 151.806 169.061 148.206 169.061" fill="none" stroke="#000" stroke-linecap="square" stroke-width=".45"/>
+  <text transform="translate(64.228 70.682)" font-family="ArialMT, Arial" font-size="6.3"><tspan x="0" y="0">ResetISR()</tspan></text>
+  <rect x="11.407" y="61.062" width="136.799" height="14.4" fill="none" stroke="#000" stroke-width=".9"/>
+  <polygon points="79.806 60.342 78.366 57.461 81.246 57.461 79.806 60.342"/>
+  <line x1="79.806" y1="58.902" x2="79.806" y2="46.662" fill="none" stroke="#000" stroke-linecap="square" stroke-width=".45"/>
+  <text transform="translate(25.884 41.882)" font-family="ArialMT, Arial" font-size="6.3"><tspan x="0" y="0">BootROM, secondary bootloader (IFR)</tspan></text>
+  <rect x="11.407" y="32.262" width="136.799" height="14.4" fill="none" stroke="#000" stroke-width=".9"/>
+  <rect x=".45" y=".45" width="295.203" height="190.274" fill="none" stroke="#000" stroke-width=".9"/>
+  <rect x="7.645" y="53.862" width="280.781" height="133.246" fill="none" stroke="#000" stroke-width=".9"/>
+  <text transform="translate(191.603 171.482)" font-family="ArialMT, Arial" font-size="6.3"><tspan x="0" y="0">Run secure application</tspan></text>
+  <rect x="162.605" y="161.861" width="122.242" height="14.4" fill="none" stroke="#000" stroke-width=".9"/>
+  <text transform="translate(191.603 214.682)" font-family="ArialMT, Arial" font-size="6.3"><tspan x="0" y="0">Run secure application</tspan></text>
+  <rect x="162.605" y="205.061" width="122.242" height="14.4" fill="none" stroke="#000" stroke-width=".9"/>
+  <polygon points="223.648 161.141 222.208 158.26 225.088 158.26 223.648 161.141"/>
+  <line x1="223.648" y1="159.702" x2="223.648" y2="151.061" fill="none" stroke="#000" stroke-linecap="square" stroke-width=".45"/>
+  <polygon points="229.408 176.981 227.968 179.862 230.848 179.862 229.408 176.981"/>
+  <polygon points="161.885 287.86 159.004 289.3 159.004 286.42 161.885 287.86"/>
+  <polyline points="160.446 287.86 155.364 287.86 155.364 143.861 162.605 143.861" fill="none" stroke="#000" stroke-linecap="square" stroke-width=".45"/>
+  <polygon points="218.608 176.981 217.168 179.862 220.048 179.862 218.608 176.981"/>
+  <polygon points="218.608 204.341 217.168 201.46 220.048 201.46 218.608 204.341"/>
+  <line x1="218.608" y1="178.421" x2="218.608" y2="202.181" fill="none" stroke="#000" stroke-linecap="square" stroke-width=".45"/>
+  <text transform="translate(193.19 146.282)" font-family="ArialMT, Arial" font-size="6.3"><tspan x="0" y="0">Init and start MCMGR</tspan></text>
+  <rect x="162.605" y="136.661" width="122.242" height="14.4" fill="none" stroke="#000" stroke-width=".9"/>
+  <polygon points="223.648 135.941 222.208 133.06 225.088 133.06 223.648 135.941"/>
+  <line x1="223.648" y1="134.502" x2="223.648" y2="125.862" fill="none" stroke="#000" stroke-linecap="square" stroke-width=".45"/>
+  <text transform="translate(186.001 121.082)" font-family="ArialMT, Arial" font-size="6.3"><tspan x="0" y="0">Initialize secure application</tspan></text>
+  <rect x="162.605" y="111.462" width="122.242" height="14.4" fill="none" stroke="#000" stroke-width=".9"/>
+  <polygon points="223.648 110.742 222.208 107.861 225.088 107.861 223.648 110.742"/>
+  <line x1="223.648" y1="109.302" x2="223.648" y2="100.662" fill="none" stroke="#000" stroke-linecap="square" stroke-width=".45"/>
+  <text transform="translate(190.388 95.882)" font-family="ArialMT, Arial" font-size="6.3"><tspan x="0" y="0">Jump to main() - secure</tspan></text>
+  <rect x="162.605" y="86.262" width="122.242" height="14.4" fill="none" stroke="#000" stroke-width=".9"/>
+  <polygon points="223.648 85.542 222.208 82.661 225.088 82.661 223.648 85.542"/>
+  <line x1="223.648" y1="84.102" x2="223.648" y2="75.462" fill="none" stroke="#000" stroke-linecap="square" stroke-width=".45"/>
+  <rect x=".45" y="194.261" width="295.203" height="107.888" fill="none" stroke="#000" stroke-width=".9"/>
+  <text transform="translate(195.816 290.277)" font-family="ArialMT, Arial" font-size="6.3"><tspan x="0" y="0">ResetISR() - secure</tspan></text>
+  <rect x="162.605" y="280.66" width="122.242" height="14.4" fill="none" stroke="#000" stroke-width=".9"/>
+  <polygon points="223.648 220.181 222.208 223.062 225.088 223.062 223.648 220.181"/>
+  <line x1="223.648" y1="221.62" x2="223.648" y2="230.261" fill="none" stroke="#000" stroke-linecap="square" stroke-width=".45"/>
+  <text transform="translate(205.787 265.076)" font-family="ArialMT, Arial" font-size="6.3"><tspan x="0" y="0">Init data, bss</tspan></text>
+  <rect x="162.605" y="255.461" width="122.242" height="14.4" fill="none" stroke="#000" stroke-width=".9"/>
+  <polygon points="223.648 245.381 222.208 248.262 225.088 248.262 223.648 245.381"/>
+  <line x1="223.648" y1="246.82" x2="223.648" y2="255.461" fill="none" stroke="#000" stroke-linecap="square" stroke-width=".45"/>
+  <text transform="translate(186.001 239.877)" font-family="ArialMT, Arial" font-size="6.3"><tspan x="0" y="0">Initialize secure application</tspan></text>
+  <text transform="translate(37.219 237.461)" font-family="ArialMT, Arial" font-size="6.3"><tspan x="0" y="0">Secondary CM33 secure</tspan></text>
+  <text transform="translate(32.488 259.061) scale(1 1.04)" font-family="ArialMT, Arial" font-size="6.3"><tspan x="0" y="0">sigbrd3x_secondary_core_s</tspan></text>
+  <rect x="162.605" y="230.261" width="122.242" height="14.4" fill="none" stroke="#000" stroke-width=".9"/>
+  <polygon points="223.648 270.58 222.208 273.462 225.088 273.462 223.648 270.58"/>
+  <line x1="223.648" y1="272.02" x2="223.648" y2="280.66" fill="none" stroke="#000" stroke-linecap="square" stroke-width=".45"/>
+  <text transform="translate(205.787 70.682)" font-family="ArialMT, Arial" font-size="6.3"><tspan x="0" y="0">Init data, bss</tspan></text>
+  <rect x="162.605" y="61.062" width="122.242" height="14.4" fill="none" stroke="#000" stroke-width=".9"/>
+  <polygon points="79.806 31.542 78.366 28.661 81.246 28.661 79.806 31.542"/>
+  <line x1="79.806" y1="30.103" x2="79.806" y2="21.462" fill="none" stroke="#000" stroke-linecap="square" stroke-width=".45"/>
+  <text transform="translate(65.979 16.682)" font-family="ArialMT, Arial" font-size="6.3"><tspan x="0" y="0">POR/start</tspan></text>
+  <rect x="54.508" y="7.062" width="50.498" height="14.4" fill="none" stroke="#000" stroke-width=".9"/>
+  <text transform="translate(193.191 21.463)" font-family="ArialMT, Arial" font-size="6.3"><tspan x="0" y="0">Primary CM33 secure</tspan></text>
+  <text transform="translate(188.283 43.062) scale(1 1.04)" font-family="ArialMT, Arial" font-size="6.3"><tspan x="0" y="0">sigbrd3x_primary_core_s</tspan></text>
+  <rect x="360.783" y=".45" width="121.995" height="190.274" fill="none" stroke="#000" stroke-width=".9"/>
+  <polygon points="425.173 176.98 423.733 179.861 426.613 179.861 425.173 176.98"/>
+  <polyline points="425.173 178.42 425.173 183.601 229.408 183.601 229.408 178.421" fill="none" stroke="#000" stroke-linecap="square" stroke-width=".45"/>
+  <text transform="translate(386.825 171.482)" font-family="ArialMT, Arial" font-size="6.3"><tspan x="0" y="0">Run non-secure application</tspan></text>
+  <rect x="374.847" y="161.861" width="100.731" height="14.4" fill="none" stroke="#000" stroke-width=".9"/>
+  <rect x="292.043" y="161.861" width="72.005" height="14.4" fill="#fff" stroke="#000" stroke-width=".9"/>
+  <polygon points="425.173 161.141 423.733 158.26 426.613 158.26 425.173 161.141"/>
+  <line x1="425.173" y1="159.702" x2="425.173" y2="151.061" fill="none" stroke="#000" stroke-linecap="square" stroke-width=".45"/>
+  <text transform="translate(381.222 146.282)" font-family="ArialMT, Arial" font-size="6.3"><tspan x="0" y="0">Initialize non-secure application</tspan></text>
+  <rect x="374.847" y="136.661" width="100.731" height="14.4" fill="none" stroke="#000" stroke-width=".9"/>
+  <polygon points="425.173 135.941 423.733 133.06 426.613 133.06 425.173 135.941"/>
+  <line x1="425.173" y1="134.502" x2="425.173" y2="125.862" fill="none" stroke="#000" stroke-linecap="square" stroke-width=".45"/>
+  <text transform="translate(407.313 121.082)" font-family="ArialMT, Arial" font-size="6.3"><tspan x="0" y="0">Init data, bss</tspan></text>
+  <rect x="374.847" y="111.462" width="100.731" height="14.4" fill="none" stroke="#000" stroke-width=".9"/>
+  <polygon points="425.173 110.742 423.733 107.861 426.613 107.861 425.173 110.742"/>
+  <line x1="425.173" y1="109.302" x2="425.173" y2="100.662" fill="none" stroke="#000" stroke-linecap="square" stroke-width=".45"/>
+  <polygon points="374.058 93.462 371.177 94.902 371.177 92.022 374.058 93.462"/>
+  <polyline points="372.619 93.462 367.647 93.462 367.647 169.061 364.047 169.061" fill="none" stroke="#000" stroke-linecap="square" stroke-width=".45"/>
+  <text transform="translate(391.038 95.882)" font-family="ArialMT, Arial" font-size="6.3"><tspan x="0" y="0">ResetISR() - non-secure</tspan></text>
+  <rect x="374.847" y="86.262" width="100.731" height="14.4" fill="none" stroke="#000" stroke-width=".9"/>
+  <text transform="translate(388.416 21.463)" font-family="ArialMT, Arial" font-size="6.3"><tspan x="0" y="0">Primary CM33 non-secure</tspan></text>
+  <text transform="translate(388.06 43.062) scale(1 1.04)" font-family="ArialMT, Arial" font-size="6.3"><tspan x="0" y="0">sigbrd3x_primary_core_ns</tspan></text>
+  <text transform="translate(300.209 171.482)" font-family="ArialMT, Arial" font-size="6.3"><tspan x="0" y="0">Jump to non-secure</tspan></text>
+</svg>

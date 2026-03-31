@@ -1,0 +1,2144 @@
+<?xml version="1.0" encoding= "UTF-8" ?>
+<configuration name="MCXN947" xsi:schemaLocation="http://mcuxpresso.nxp.com/XSD/mex_configuration_18 http://mcuxpresso.nxp.com/XSD/mex_configuration_18.xsd" uuid="4348db8e-808c-447b-b4e9-d549772af91f" version="18" xmlns="http://mcuxpresso.nxp.com/XSD/mex_configuration_18" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+   <common>
+      <processor>MCXN947</processor>
+      <package>MCXN947VKL</package>
+      <mcu_data>ksdk2_0</mcu_data>
+      <cores selected="cm33_core0">
+         <core name="Cortex-M33 (Core #0)" id="cm33_core0" description=""/>
+         <core name="Cortex-M33 (Core #1)" id="cm33_core1" description=""/>
+      </cores>
+      <description>Configuration imported from EVSE_FUSA_baseline_core0_s</description>
+   </common>
+   <preferences>
+      <validate_boot_init_only>true</validate_boot_init_only>
+      <generate_code_modified_registers_only>false</generate_code_modified_registers_only>
+      <update_include_paths>true</update_include_paths>
+      <enable_parallel_routing>true</enable_parallel_routing>
+      <generate_registers_defines>false</generate_registers_defines>
+   </preferences>
+   <tools>
+      <pins name="Pins" version="17.0" enabled="true" update_project_code="false">
+         <generated_project_files>
+            <file path="board/pin_mux.c" update_enabled="true"/>
+            <file path="board/pin_mux.h" update_enabled="true"/>
+         </generated_project_files>
+         <pins_profile>
+            <processor_version>25.06.10</processor_version>
+            <pin_labels>
+               <pin_label pin_num="14" pin_signal="PIO2_0/TRIG_IN5/FC9_P6/SCT0_IN0/PWM1_A3/FLEXIO0_D8/SMARTDMA_PIO20/FLEXSPI0_B_SS1_b/SAI0_RX_BCLK" label="GFCI_INT" identifier="GFCI_INT"/>
+               <pin_label pin_num="3" pin_signal="PIO1_10/TRACE_DATA2/FC4_P2/FC5_P6/CT2_MAT0/SCT0_IN2/FLEXIO0_D18/SMARTDMA_PIO6/PLU_IN0/ENET0_TXER/CAN0_TXD/ADC1_A10" label="CAN0_TXD" identifier="CAN0_TXD"/>
+               <pin_label pin_num="1" pin_signal="PIO1_8/WUU0_IN10/LPTMR1_ALT3/TRACE_DATA0/FC4_P0/FC5_P4/CT_INP8/SCT0_OUT2/FLEXIO0_D16/SMARTDMA_PIO4/PLU_OUT0/ENET0_TXD2/I3C1_SDA/ADC1_A8" label="FC4_HOST_UART_RXD" identifier="FC4_HOST_UART_RXD"/>
+               <pin_label pin_num="2" pin_signal="PIO1_9/TRACE_DATA1/FC4_P1/FC5_P5/CT_INP9/SCT0_OUT3/FLEXIO0_D17/SMARTDMA_PIO5/PLU_OUT1/ENET0_TXD3/I3C1_SCL/ADC1_A9" label="FC4_HOST_UART_TXD" identifier="FC4_HOST_UART_TXD"/>
+               <pin_label pin_num="4" pin_signal="PIO1_11/WUU0_IN11/TRACE_DATA3/FC4_P3/CT2_MAT1/SCT0_IN3/FLEXIO0_D19/SMARTDMA_PIO7/PLU_IN1/ENET0_RX_CLK/I3C1_PUR/CAN0_RXD/ADC1_A11" label="CAN0_RXD" identifier="CAN0_RXD"/>
+               <pin_label pin_num="5" pin_signal="PIO1_12/WUU0_IN12/TRACE_CLK/FC4_P4/FC3_P0/CT2_MAT2/SCT0_OUT4/FLEXIO0_D20/SMARTDMA_PIO8/PLU_OUT2/ENET0_RXER/CAN1_RXD/ADC1_A12" label="FC3_MIKROE_UART_RXD" identifier="FC3_MIKROE_UART_RXD"/>
+               <pin_label pin_num="6" pin_signal="PIO1_13/TRIG_IN3/FC4_P5/FC3_P1/CT2_MAT3/SCT0_OUT5/FLEXIO0_D21/SMARTDMA_PIO9/PLU_OUT3/ENET0_RXDV/CAN1_TXD/ADC1_A13" label="FC3_MIKROE_UART_TXD" identifier="FC3_MIKROE_UART_TXD"/>
+               <pin_label pin_num="7" pin_signal="PIO1_14/FC4_P6/FC3_P2/CT_INP10/SCT0_IN4/FLEXIO0_D22/SMARTDMA_PIO10/PLU_IN2/ENET0_RXD0/ADC1_A14" label="AFE_SPI_DATA_READY" identifier="AFE_SPI_DATA_READY"/>
+               <pin_label pin_num="8" pin_signal="PIO1_15/WUU0_IN13/FC3_P3/CT_INP11/SCT0_IN5/FLEXIO0_D23/SMARTDMA_PIO11/PLU_IN3/ENET0_RXD1/I3C1_PUR/ADC1_A15" label="PP_WAKEUP" identifier="PP_WAKEUP"/>
+               <pin_label pin_num="15" pin_signal="PIO2_1/TRACE_CLK/SCT0_IN1/PWM1_B3/FLEXIO0_D9/SMARTDMA_PIO21/FLEXSPI0_B_DQS/SINC0_MCLK_OUT0/SAI0_RX_FS" label="M2_WL_DISABLE1_OUT" identifier="M2_WL_DISABLE1_OUT"/>
+               <pin_label pin_num="16" pin_signal="PIO2_2/WUU0_IN16/CLKOUT/FC9_P3/SCT0_OUT0/PWM1_A2/FLEXIO0_D10/SMARTDMA_PIO22/FLEXSPI0_B_SS0_b/SINC0_MCLK0/SAI0_TXD0" label="FLEXSPI_SS0_FC9_SPI_PCS0" identifier="FLEXSPI_SS0_FC9_SPI_PCS0"/>
+               <pin_label pin_num="17" pin_signal="PIO2_3/FC9_P1/SCT0_OUT1/PWM1_B2/FLEXIO0_D11/SMARTDMA_PIO23/FLEXSPI0_B_SCLK/SINC0_MBIT0/SAI0_RXD0" label="FLEXSPI_CLK_FC9_SPI_SCK" identifier="FLEXSPI_CLK_FC9_SPI_SCK"/>
+               <pin_label pin_num="18" pin_signal="PIO2_4/WUU0_IN17/FC9_P0/SCT0_OUT2/PWM1_A1/FLEXIO0_D12/SMARTDMA_PIO24/FLEXSPI0_B_DATA0/SINC0_MCLK1/SAI0_RXD1" label="FLEXSPI_DATA0_FC9_SPI_DATA0" identifier="FLEXSPI_DATA0_FC9_SPI_DATA0"/>
+               <pin_label pin_num="19" pin_signal="PIO2_5/TRIG_OUT3/FC9_P2/SCT0_OUT3/PWM1_B1/FLEXIO0_D13/SMARTDMA_PIO25/FLEXSPI0_B_DATA1/SINC0_MBIT1/SAI0_TXD1" label="FLEXSPI_DATA1_FC9_SPI_DATA1" identifier="FLEXSPI_DATA1_FC9_SPI_DATA1"/>
+               <pin_label pin_num="20" pin_signal="PIO2_6/TRIG_IN4/FC9_P4/SCT0_OUT4/PWM1_A0/FLEXIO0_D14/SMARTDMA_PIO26/FLEXSPI0_B_DATA2/SINC0_MCLK2/SAI0_TX_BCLK" label="FLEXSPI_DATA2_FC9_SPI_DATA3" identifier="FLEXSPI_DATA2_FC9_SPI_DATA3"/>
+               <pin_label pin_num="21" pin_signal="PIO2_7/TRIG_IN5/FC9_P5/SCT0_OUT5/PWM1_B0/FLEXIO0_D15/SMARTDMA_PIO27/FLEXSPI0_B_DATA3/SINC0_MBIT2/SAI0_TX_FS" label="FLEXSPI_DATA3_FC9_SPI_DATA2" identifier="FLEXSPI_DATA3_FC9_SPI_DATA2"/>
+               <pin_label pin_num="22" pin_signal="PIO4_0/WUU0_IN18/TRIG_IN6/FC2_P0/CT_INP16/SMARTDMA_PIO24/PLU_IN0/SINC0_MCLK3/ADC0_A0" label="AC_MAINS_ON" identifier="AC_MAINS_ON;AC_MAINS_ON_GPIO"/>
+               <pin_label pin_num="23" pin_signal="PIO4_1/TRIG_IN7/FC2_P1/CT_INP17/SMARTDMA_PIO25/PLU_IN1/ADC0_B0" label="V12V_SENSE" identifier="V12V_SENSE"/>
+               <pin_label pin_num="24" pin_signal="PIO4_2/TRIG_IN6/FC2_P2/CT_INP12/SMARTDMA_PIO26/PLU_IN2/SINC0_MBIT3/DAC0_OUT/ADC0_A4/ADC1_A4/CMP0_IN4N/CMP1_IN4N/CMP2_IN4N" label="I_PH3_SENSE" identifier="I_PH3_SENSE;I_PH3_SENSE_1;I_PH3_SENSE_2"/>
+               <pin_label pin_num="25" pin_signal="PIO4_3/WUU0_IN19/TRIG_IN7/FC2_P3/CT_INP13/SMARTDMA_PIO27/PLU_IN3/DAC1_OUT/ADC0_B4/ADC1_B4/CMP0_IN5N/CMP1_IN5N/CMP2_IN5N" label="VPH3_SENSE" identifier="V_PH3_SENSE"/>
+               <pin_label pin_num="26" pin_signal="PIO4_4/FC2_P4/CT_INP14/SMARTDMA_PIO28/PLU_IN4/SINC0_MCLK4/ADC1_A0" label="I_PH2_SENSE" identifier="I_PH2_SENSE;I_PH2_SENSE_2"/>
+               <pin_label pin_num="27" pin_signal="PIO4_5/FC2_P5/CT_INP15/SMARTDMA_PIO29/PLU_IN5/SINC0_MBIT4/ADC1_B0" label="M2_BT_DISABLE2_OUT" identifier="V_PH2_SENSE_RLY;M2_BT_DISABLE2_OUT"/>
+               <pin_label pin_num="28" pin_signal="PIO4_6/TRIG_OUT4/FC2_P6/CT_INP18/SMARTDMA_PIO30/PLU_CLK/DAC2_OUT/ADC0_A3/ADC1_A3" label="CP_EVSE_ADC_DET" identifier="CP_EVSE_ADC_DET"/>
+               <pin_label pin_num="29" pin_signal="PIO4_7/CT_INP19/SMARTDMA_PIO31/VREFO/ADC0_A7/ADC1_A7" label="VREFO" identifier="VREFO"/>
+               <pin_label pin_num="35" pin_signal="PIO4_12/WUU0_IN20/USB0_VBUS_DET/FC2_P0/CT4_MAT0/FLEXIO0_D20/PLU_OUT0/SINC0_MCLK0/CAN0_RXD/OPAMP0_INP0/ADC0_A5/ADC1_A5" label="I_PH1_SENSE" identifier="I_PH1_SENSE;I_PH1_SENSE_1;I_PH1_SENSE_2"/>
+               <pin_label pin_num="36" pin_signal="PIO4_13/TRIG_IN8/FC2_P1/CT4_MAT1/FLEXIO0_D21/PLU_OUT1/SINC0_MBIT0/CAN0_TXD/OPAMP0_INP1/ADC0_B5/ADC1_B5/OPAMP0_INN" label="I_PH1_SENSE_N" identifier="I_PH1_SENSE_N"/>
+               <pin_label pin_num="38" pin_signal="PIO4_16/FC2_P2/CT3_MAT0/FLEXIO0_D24/PLU_OUT4/SINC0_MCLK1/CAN1_TXD/OPAMP1_INP0/ADC0_A6" label="I_PH2_SENSE" identifier="I_PH2_SENSE_P;I_PH2_SENSE_1"/>
+               <pin_label pin_num="39" pin_signal="PIO4_17/TRIG_IN9/FC2_P3/CT3_MAT1/FLEXIO0_D25/PLU_OUT5/SINC0_MBIT1/OPAMP1_INP1/ADC0_B6/OPAMP1_INN" label="I_PH2_SENSE_N" identifier="I_PH2_SENSE_N"/>
+               <pin_label pin_num="41" pin_signal="PIO4_20/TRIG_IN8/FC2_P4/CT2_MAT0/FLEXIO0_D28/SINC0_MCLK2/OPAMP2_INP0/ADC1_A6" label="I_PH3_SENSE_P" identifier="I_PH3_SENSE_P"/>
+               <pin_label pin_num="42" pin_signal="PIO4_21/TRIG_IN9/FC2_P5/CT2_MAT1/FLEXIO0_D29/SINC0_MBIT2/OPAMP2_INP1/ADC1_B6/OPAMP2_INN" label="I_PH3_SENSE_N" identifier="I_PH3_SENSE_N"/>
+               <pin_label pin_num="48" pin_signal="PIO5_0/TRIG_IN10/LPTMR0_ALT2/EXTAL32K/ADC1_B8" label="EXTAL32K" identifier="EXTAL32K"/>
+               <pin_label pin_num="49" pin_signal="PIO5_1/TRIG_OUT6/LPTMR1_ALT2/XTAL32K/ADC1_B9" label="XTAL32K" identifier="XTAL32K"/>
+               <pin_label pin_num="50" pin_signal="PIO5_2/VBAT_WAKEUP_b/SPC_LPREQ/TAMPER0/ADC1_B10" label="COPEN_TAMPER" identifier="COPEN_TAMPER"/>
+               <pin_label pin_num="51" pin_signal="PIO5_3/TRIG_IN11/RTC_CLKOUT/TAMPER1/ADC1_B11" label="PP_DET" identifier="PP_DET"/>
+               <pin_label pin_num="56" pin_signal="PIO3_21/TRIG_OUT1/FC8_P5/FC6_P1/CT2_MAT3/PWM1_B3/FLEXIO0_D29/SMARTDMA_PIO21/SAI1_RXD0" label="RLY_ON_PWM" identifier="RLY_ON_PWM"/>
+               <pin_label pin_num="57" pin_signal="PIO3_20/WUU0_IN27/TRIG_OUT0/FC8_P4/FC6_P0/CT2_MAT2/PWM1_A3/FLEXIO0_D28/SMARTDMA_PIO20/SAI1_TXD0" label="kVARh_LED" identifier="kVARh_LED"/>
+               <pin_label pin_num="60" pin_signal="PIO3_17/WUU0_IN26/FC8_P3/CT_INP9/PWM1_B2/FLEXIO0_D25/SMARTDMA_PIO17/SAI1_TX_FS" label="MIKROE_RST" identifier="MIKROE_RST"/>
+               <pin_label pin_num="61" pin_signal="PIO3_16/FC8_P2/CT_INP8/PWM1_A2/FLEXIO0_D24/SMARTDMA_PIO16/SAI1_TX_BCLK" label="FC8_RS485_RTSb" identifier="FC8_RS485_RTSb"/>
+               <pin_label pin_num="62" pin_signal="PIO3_15/FC8_P1/CT_INP7/PWM1_B1/FLEXIO0_D23/SMARTDMA_PIO15/FLEXSPI0_A_DATA7/SAI0_RX_FS" label="FC8_LIN_TXD" identifier="FC8_LIN_TXD"/>
+               <pin_label pin_num="63" pin_signal="PIO3_14/WUU0_IN25/FC8_P0/CT_INP6/PWM1_A1/FLEXIO0_D22/SMARTDMA_PIO14/FLEXSPI0_A_DATA6/SAI0_RX_BCLK" label="FC8_LIN_RXD" identifier="FC8_LIN_RXD"/>
+               <pin_label pin_num="64" pin_signal="PIO3_13/FC7_P5/FC6_P5/CT1_MAT3/PWM1_B0/FLEXIO0_D21/SMARTDMA_PIO13/FLEXSPI0_A_DATA5/SAI0_TXD1" label="kWh_LED" identifier="kWh_LED"/>
+               <pin_label pin_num="65" pin_signal="PIO3_12/FC7_P4/FC6_P4/CT1_MAT2/PWM1_A0/FLEXIO0_D20/SMARTDMA_PIO12/FLEXSPI0_A_DATA4/SAI0_RXD1" label="PMOD_INT" identifier="CP_PWM;PMOD_INT"/>
+               <pin_label pin_num="67" pin_signal="PIO3_11/WUU0_IN24/FC6_P3/FC7_P5/CT1_MAT1/PWM0_B3/FLEXIO0_D19/SMARTDMA_PIO11/FLEXSPI0_A_DATA3/SAI0_RXD0" label="AFE_RESET" identifier="AFE_RESET"/>
+               <pin_label pin_num="68" pin_signal="PIO3_10/FC6_P2/FC7_P4/CT1_MAT0/PWM0_A3/FLEXIO0_D18/SMARTDMA_PIO10/FLEXSPI0_A_DATA2/SAI0_TXD0" label="V12V_OFF" identifier="V12V_OFF"/>
+               <pin_label pin_num="69" pin_signal="PIO3_9/FC6_P5/FC7_P2/CT_INP5/PWM0_B2/FLEXIO0_D17/SMARTDMA_PIO9/FLEXSPI0_A_DATA1/SAI0_TX_FS" label="MAG_TAMPER" identifier="PB_DOWN;MAG_TAMPER"/>
+               <pin_label pin_num="70" pin_signal="PIO3_8/WUU0_IN23/FC6_P4/FC7_P0/CT_INP4/PWM0_A2/FLEXIO0_D16/SMARTDMA_PIO8/FLEXSPI0_A_DATA0/SAI0_TX_BCLK" label="FC7_I2C_SDA" identifier="FC7_I2C_SDA"/>
+               <pin_label pin_num="71" pin_signal="PIO3_7/FC6_P6/FC7_P1/CT4_MAT3/PWM0_B1/FLEXIO0_D15/SMARTDMA_PIO7/FLEXSPI0_A_SCLK/SAI0_MCLK" label="FC7_I2C_SCL" identifier="FC7_I2C_SCL"/>
+               <pin_label pin_num="72" pin_signal="PIO3_6/CLKOUT/FC6_P1/CT4_MAT2/PWM0_A1/FLEXIO0_D14/SMARTDMA_PIO6/FLEXSPI0_A_DQS/SAI1_MCLK" label="MCX_AFE_CLKOUT" identifier="MCX_AFE_CLKOUT"/>
+               <pin_label pin_num="74" pin_signal="PIO3_1/TRIG_IN1/FC6_P0/FC7_P6/CT_INP17/PWM0_B0/FLEXIO0_D9/SMARTDMA_PIO1/FLEXSPI0_A_SS1_b" label="EM_STOP" identifier="PMOD_INT;EM_STOP"/>
+               <pin_label pin_num="78" pin_signal="PIO0_2/TDO/SWO/FC1_P2/CT0_MAT0/UTICK_CAP0/I3C0_PUR" label="HW_ID0" identifier="HW_ID0"/>
+               <pin_label pin_num="79" pin_signal="PIO0_3/TDI/FC1_P3/CT0_MAT1/UTICK_CAP1/HSCMP0_OUT/CMP1_IN1" label="EXT_WDI" identifier="EXT_WDI"/>
+               <pin_label pin_num="80" pin_signal="PIO0_4/WUU0_IN0/EWM0_IN/FC0_P0/FC1_P4/CT0_MAT2/UTICK_CAP2/HSCMP1_OUT" label="PB_UP" identifier="PB_UP"/>
+               <pin_label pin_num="81" pin_signal="PIO0_5/EWM0_OUT_b/FC0_P1/FC1_P5/CT0_MAT3/UTICK_CAP3" label="MIKROE_IRQ" identifier="MIKROE_IRQ"/>
+               <pin_label pin_num="82" pin_signal="PIO0_6/ISPMODE_N/FC0_P2/FC1_P6/CT_INP2/HSCMP2_OUT" label="ISPMODE_N" identifier="ISPMODE_N"/>
+               <pin_label pin_num="84" pin_signal="PIO0_16/WUU0_IN2/FC0_P0/CT0_MAT0/UTICK_CAP2/FLEXIO0_D0/I3C0_SDA/ADC0_A8" label="FC0_MIKROE_SPI_SDO" identifier="FC0_MIKROE_SPI_SDO"/>
+               <pin_label pin_num="85" pin_signal="PIO0_17/FC0_P1/CT0_MAT1/UTICK_CAP3/FLEXIO0_D1/I3C0_SCL/ADC0_A9" label="FC0_MIKROE_SPI_SCK" identifier="FC0_MIKROE_SPI_SCK"/>
+               <pin_label pin_num="86" pin_signal="PIO0_18/EWM0_IN/FC0_P2/CT0_MAT2/FLEXIO0_D2/HSCMP0_OUT/ADC0_A10" label="FC0_MIKROE_SPI_SDI" identifier="FC0_MIKROE_SPI_SDI"/>
+               <pin_label pin_num="87" pin_signal="PIO0_19/WUU0_IN3/EWM0_OUT_b/FC0_P3/CT0_MAT3/FLEXIO0_D3/HSCMP1_OUT/ADC0_A11" label="FC0_MIKROE_SPI_PCS0" identifier="FC0_MIKROE_SPI_PCS0"/>
+               <pin_label pin_num="88" pin_signal="PIO0_20/WUU0_IN4/FC0_P4/FC1_P0/CT_INP0/FLEXIO0_D4/I3C0_SDA/ADC0_A12" label="FC1_ARD_SPI_SDO" identifier="FC1_ARD_SPI_SDO"/>
+               <pin_label pin_num="89" pin_signal="PIO0_21/FC0_P5/FC1_P1/CT_INP1/FLEXIO0_D5/I3C0_SCL/ADC0_A13" label="FC1_ARD_SPI_SCK" identifier="FC1_ARD_SPI_SCK"/>
+               <pin_label pin_num="90" pin_signal="PIO0_22/EWM0_IN/FC0_P6/FC1_P2/CT_INP2/FLEXIO0_D6/I3C0_PUR/ADC0_A14/CMP1_IN2" label="FC1_ARD_SPI_SDI" identifier="FC1_ARD_SPI_SDI"/>
+               <pin_label pin_num="91" pin_signal="PIO0_23/WUU0_IN5/EWM0_OUT_b/FC1_P3/CT_INP3/FLEXIO0_D7/ADC0_A15/CMP2_IN2" label="FC1_ARD_SPI_PCS0" identifier="FC1_ARD_SPI_PCS0"/>
+               <pin_label pin_num="92" pin_signal="PIO1_0/WUU0_IN6/LPTMR0_ALT3/TRIG_IN0/FC3_P0/FC4_P4/CT_INP4/SCT0_OUT6/FLEXIO0_D8/SAI1_TX_BCLK/ADC0_A16/CMP0_IN0" label="V_PH2_SENSE_CMP0" identifier="V_PH2_SENSE_CMP0"/>
+               <pin_label pin_num="93" pin_signal="PIO1_1/TRIG_IN1/FC3_P1/FC4_P5/CT_INP5/SCT0_OUT7/FLEXIO0_D9/SAI1_TX_FS/ADC0_A17/CMP1_IN0" label="RLY_MIRROR" identifier="RLY_MIRROR"/>
+               <pin_label pin_num="94" pin_signal="PIO1_2/TRIG_OUT0/FC3_P2/FC4_P6/CT1_MAT0/SCT0_IN6/FLEXIO0_D10/ENET0_MDC/SAI1_TXD0/CAN0_TXD/ADC0_A18/CMP2_IN0" label="MIKROE_ANA" identifier="V_PH3_SENSE_RLY;MIRROR_RLY"/>
+               <pin_label pin_num="95" pin_signal="PIO1_3/WUU0_IN7/TRIG_OUT1/FC3_P3/CT1_MAT1/SCT0_IN7/FLEXIO0_D11/ENET0_MDIO/SAI1_RXD0/CAN0_RXD/ADC0_A19/CMP0_IN1" label="V_PH1_SENSE_CMP" identifier="V_PH1_SENSE_CMP"/>
+               <pin_label pin_num="97" pin_signal="PIO1_4/WUU0_IN8/FREQME_CLK_IN0/FC3_P4/FC5_P0/CT1_MAT2/SCT0_OUT0/FLEXIO0_D12/SMARTDMA_PIO0/ENET0_TX_CLK/SAI0_TXD1/ADC0_A20/CMP0_IN2" label="FC5_AFE_SPI_SDO" identifier="FC5_AFE_SPI_SDO"/>
+               <pin_label pin_num="98" pin_signal="PIO1_5/FREQME_CLK_IN1/FC3_P5/FC5_P1/CT1_MAT3/SCT0_OUT1/FLEXIO0_D13/SMARTDMA_PIO1/ENET0_TXEN/SAI0_RXD1/ADC0_A21/CMP0_IN3" label="FC5_AFE_SPI_CLK" identifier="FC5_AFE_SPI_CLK"/>
+               <pin_label pin_num="99" pin_signal="PIO1_6/TRIG_IN2/FC3_P6/FC5_P2/CT_INP6/SCT0_IN0/FLEXIO0_D14/SMARTDMA_PIO2/ENET0_TXD0/SAI1_RX_BCLK/CAN1_TXD/ADC0_A22" label="FC5_AFE_SPI_SDI" identifier="FC5_AFE_SPI_SDI"/>
+               <pin_label pin_num="100" pin_signal="PIO1_7/WUU0_IN9/TRIG_OUT2/FC5_P3/CT_INP7/SCT0_IN1/FLEXIO0_D15/SMARTDMA_PIO3/PLU_CLK/ENET0_TXD1/SAI1_RX_FS/CAN1_RXD/ADC0_A23" label="FC5_AFE_SPI_PCS0" identifier="FC5_AFE_SPI_PCS0"/>
+               <pin_label pin_num="45" pin_signal="USB0_DM/WUU0_IN28" label="USB_HS_DM" identifier="USB_HS_DM"/>
+               <pin_label pin_num="46" pin_signal="USB0_DP/WUU0_IN29" label="USB_HS_DP" identifier="USB_HS_DP"/>
+               <pin_label pin_num="75" pin_signal="PIO3_0/WUU0_IN22/TRIG_IN0/FC7_P3/CT_INP16/PWM0_A0/FLEXIO0_D8/SMARTDMA_PIO0/FLEXSPI0_A_SS0_b" label="CP_PWM" identifier="CP_PWM"/>
+               <pin_label pin_num="43" pin_signal="PIO4_23/TRIG_OUT5/FC2_P6/CT2_MAT3/FLEXIO0_D31/SINC0_MCLK_OUT2/OPAMP2_OUT/ADC0_A2/ADC0_B2/ADC1_B3/CMP2_IN4P" label="OPAMP2_TO_CMP2"/>
+               <pin_label pin_num="40" pin_signal="PIO4_19/TRIG_OUT5/CT3_MAT3/FLEXIO0_D27/PLU_OUT7/SINC0_MCLK_OUT1/OPAMP1_OUT/ADC0_B1/CMP1_IN4P" label="OPAMP1_TO_CMP1"/>
+            </pin_labels>
+            <external_user_signals>
+               <properties/>
+            </external_user_signals>
+         </pins_profile>
+         <functions_list>
+            <function name="BOARD_InitPins_Core0">
+               <description>Configures pin routing and optionally pin electrical features.</description>
+               <options>
+                  <callFromInitBoot>true</callFromInitBoot>
+                  <prefix></prefix>
+                  <coreID>cm33_core0</coreID>
+                  <enableClock>true</enableClock>
+               </options>
+               <dependencies>
+                  <dependency resourceType="Peripheral" resourceId="LP_FLEXCOMM4" description="Peripheral LP_FLEXCOMM4 signals are routed in the Pins Tool, but the peripheral is not initialized in the Peripherals Tool." problem_level="1" source="Pins:BOARD_InitPins_Core0">
+                     <feature name="initialized" evaluation="equal">
+                        <data>true</data>
+                     </feature>
+                  </dependency>
+                  <dependency resourceType="Peripheral" resourceId="CAN0" description="Peripheral CAN0 signals are routed in the Pins Tool, but the peripheral is not initialized in the Peripherals Tool." problem_level="1" source="Pins:BOARD_InitPins_Core0">
+                     <feature name="initialized" evaluation="equal">
+                        <data>true</data>
+                     </feature>
+                  </dependency>
+                  <dependency resourceType="Peripheral" resourceId="LP_FLEXCOMM3" description="Peripheral LP_FLEXCOMM3 signals are routed in the Pins Tool, but the peripheral is not initialized in the Peripherals Tool." problem_level="1" source="Pins:BOARD_InitPins_Core0">
+                     <feature name="initialized" evaluation="equal">
+                        <data>true</data>
+                     </feature>
+                  </dependency>
+                  <dependency resourceType="Peripheral" resourceId="WUU0" description="Peripheral WUU0 signals are routed in the Pins Tool, but the peripheral is not initialized in the Peripherals Tool." problem_level="1" source="Pins:BOARD_InitPins_Core0">
+                     <feature name="initialized" evaluation="equal">
+                        <data>true</data>
+                     </feature>
+                  </dependency>
+                  <dependency resourceType="Peripheral" resourceId="SYSCON0" description="Peripheral SYSCON0 signals are routed in the Pins Tool, but the peripheral is not initialized in the Peripherals Tool." problem_level="1" source="Pins:BOARD_InitPins_Core0">
+                     <feature name="initialized" evaluation="equal">
+                        <data>true</data>
+                     </feature>
+                  </dependency>
+                  <dependency resourceType="Peripheral" resourceId="SCG0" description="Peripheral SCG0 signals are routed in the Pins Tool, but the peripheral is not initialized in the Peripherals Tool." problem_level="1" source="Pins:BOARD_InitPins_Core0">
+                     <feature name="initialized" evaluation="equal">
+                        <data>true</data>
+                     </feature>
+                  </dependency>
+                  <dependency resourceType="Peripheral" resourceId="INPUTMUX0" description="Peripheral INPUTMUX0 signals are routed in the Pins Tool, but the peripheral is not initialized in the Peripherals Tool." problem_level="1" source="Pins:BOARD_InitPins_Core0">
+                     <feature name="initialized" evaluation="equal">
+                        <data>true</data>
+                     </feature>
+                  </dependency>
+                  <dependency resourceType="Peripheral" resourceId="LP_FLEXCOMM9" description="Peripheral LP_FLEXCOMM9 signals are routed in the Pins Tool, but the peripheral is not initialized in the Peripherals Tool." problem_level="1" source="Pins:BOARD_InitPins_Core0">
+                     <feature name="initialized" evaluation="equal">
+                        <data>true</data>
+                     </feature>
+                  </dependency>
+                  <dependency resourceType="Peripheral" resourceId="ADC0" description="Peripheral ADC0 signals are routed in the Pins Tool, but the peripheral is not initialized in the Peripherals Tool." problem_level="1" source="Pins:BOARD_InitPins_Core0">
+                     <feature name="initialized" evaluation="equal">
+                        <data>true</data>
+                     </feature>
+                  </dependency>
+                  <dependency resourceType="Peripheral" resourceId="CMP0" description="Peripheral CMP0 signals are routed in the Pins Tool, but the peripheral is not initialized in the Peripherals Tool." problem_level="1" source="Pins:BOARD_InitPins_Core0">
+                     <feature name="initialized" evaluation="equal">
+                        <data>true</data>
+                     </feature>
+                  </dependency>
+                  <dependency resourceType="Peripheral" resourceId="ADC1" description="Peripheral ADC1 signals are routed in the Pins Tool, but the peripheral is not initialized in the Peripherals Tool." problem_level="1" source="Pins:BOARD_InitPins_Core0">
+                     <feature name="initialized" evaluation="equal">
+                        <data>true</data>
+                     </feature>
+                  </dependency>
+                  <dependency resourceType="Peripheral" resourceId="OPAMP0" description="Peripheral OPAMP0 signals are routed in the Pins Tool, but the peripheral is not initialized in the Peripherals Tool." problem_level="1" source="Pins:BOARD_InitPins_Core0">
+                     <feature name="initialized" evaluation="equal">
+                        <data>true</data>
+                     </feature>
+                  </dependency>
+                  <dependency resourceType="Peripheral" resourceId="OPAMP1" description="Peripheral OPAMP1 signals are routed in the Pins Tool, but the peripheral is not initialized in the Peripherals Tool." problem_level="1" source="Pins:BOARD_InitPins_Core0">
+                     <feature name="initialized" evaluation="equal">
+                        <data>true</data>
+                     </feature>
+                  </dependency>
+                  <dependency resourceType="Peripheral" resourceId="CMP1" description="Peripheral CMP1 signals are routed in the Pins Tool, but the peripheral is not initialized in the Peripherals Tool." problem_level="1" source="Pins:BOARD_InitPins_Core0">
+                     <feature name="initialized" evaluation="equal">
+                        <data>true</data>
+                     </feature>
+                  </dependency>
+                  <dependency resourceType="Peripheral" resourceId="OPAMP2" description="Peripheral OPAMP2 signals are routed in the Pins Tool, but the peripheral is not initialized in the Peripherals Tool." problem_level="1" source="Pins:BOARD_InitPins_Core0">
+                     <feature name="initialized" evaluation="equal">
+                        <data>true</data>
+                     </feature>
+                  </dependency>
+                  <dependency resourceType="Peripheral" resourceId="CMP2" description="Peripheral CMP2 signals are routed in the Pins Tool, but the peripheral is not initialized in the Peripherals Tool." problem_level="1" source="Pins:BOARD_InitPins_Core0">
+                     <feature name="initialized" evaluation="equal">
+                        <data>true</data>
+                     </feature>
+                  </dependency>
+                  <dependency resourceType="Peripheral" resourceId="RTC0" description="Peripheral RTC0 signals are routed in the Pins Tool, but the peripheral is not initialized in the Peripherals Tool." problem_level="1" source="Pins:BOARD_InitPins_Core0">
+                     <feature name="initialized" evaluation="equal">
+                        <data>true</data>
+                     </feature>
+                  </dependency>
+                  <dependency resourceType="Peripheral" resourceId="VBAT0" description="Peripheral VBAT0 signals are routed in the Pins Tool, but the peripheral is not initialized in the Peripherals Tool." problem_level="1" source="Pins:BOARD_InitPins_Core0">
+                     <feature name="initialized" evaluation="equal">
+                        <data>true</data>
+                     </feature>
+                  </dependency>
+                  <dependency resourceType="Peripheral" resourceId="TDET0" description="Peripheral TDET0 signals are routed in the Pins Tool, but the peripheral is not initialized in the Peripherals Tool." problem_level="1" source="Pins:BOARD_InitPins_Core0">
+                     <feature name="initialized" evaluation="equal">
+                        <data>true</data>
+                     </feature>
+                  </dependency>
+                  <dependency resourceType="Peripheral" resourceId="PWM1" description="Peripheral PWM1 signals are routed in the Pins Tool, but the peripheral is not initialized in the Peripherals Tool." problem_level="1" source="Pins:BOARD_InitPins_Core0">
+                     <feature name="initialized" evaluation="equal">
+                        <data>true</data>
+                     </feature>
+                  </dependency>
+                  <dependency resourceType="Peripheral" resourceId="CTIMER2" description="Peripheral CTIMER2 signals are routed in the Pins Tool, but the peripheral is not initialized in the Peripherals Tool." problem_level="1" source="Pins:BOARD_InitPins_Core0">
+                     <feature name="initialized" evaluation="equal">
+                        <data>true</data>
+                     </feature>
+                  </dependency>
+                  <dependency resourceType="Peripheral" resourceId="LP_FLEXCOMM8" description="Peripheral LP_FLEXCOMM8 signals are routed in the Pins Tool, but the peripheral is not initialized in the Peripherals Tool." problem_level="1" source="Pins:BOARD_InitPins_Core0">
+                     <feature name="initialized" evaluation="equal">
+                        <data>true</data>
+                     </feature>
+                  </dependency>
+                  <dependency resourceType="Peripheral" resourceId="LP_FLEXCOMM7" description="Peripheral LP_FLEXCOMM7 signals are routed in the Pins Tool, but the peripheral is not initialized in the Peripherals Tool." problem_level="1" source="Pins:BOARD_InitPins_Core0">
+                     <feature name="initialized" evaluation="equal">
+                        <data>true</data>
+                     </feature>
+                  </dependency>
+                  <dependency resourceType="Peripheral" resourceId="LP_FLEXCOMM6" description="Peripheral LP_FLEXCOMM6 signals are routed in the Pins Tool, but the peripheral is not initialized in the Peripherals Tool." problem_level="1" source="Pins:BOARD_InitPins_Core0">
+                     <feature name="initialized" evaluation="equal">
+                        <data>true</data>
+                     </feature>
+                  </dependency>
+                  <dependency resourceType="Peripheral" resourceId="SWD" description="Peripheral SWD signals are routed in the Pins Tool, but the peripheral is not initialized in the Peripherals Tool." problem_level="1" source="Pins:BOARD_InitPins_Core0">
+                     <feature name="initialized" evaluation="equal">
+                        <data>true</data>
+                     </feature>
+                  </dependency>
+                  <dependency resourceType="Peripheral" resourceId="CTIMER0" description="Peripheral CTIMER0 signals are routed in the Pins Tool, but the peripheral is not initialized in the Peripherals Tool." problem_level="1" source="Pins:BOARD_InitPins_Core0">
+                     <feature name="initialized" evaluation="equal">
+                        <data>true</data>
+                     </feature>
+                  </dependency>
+                  <dependency resourceType="Peripheral" resourceId="LP_FLEXCOMM0" description="Peripheral LP_FLEXCOMM0 signals are routed in the Pins Tool, but the peripheral is not initialized in the Peripherals Tool." problem_level="1" source="Pins:BOARD_InitPins_Core0">
+                     <feature name="initialized" evaluation="equal">
+                        <data>true</data>
+                     </feature>
+                  </dependency>
+                  <dependency resourceType="Peripheral" resourceId="LP_FLEXCOMM1" description="Peripheral LP_FLEXCOMM1 signals are routed in the Pins Tool, but the peripheral is not initialized in the Peripherals Tool." problem_level="1" source="Pins:BOARD_InitPins_Core0">
+                     <feature name="initialized" evaluation="equal">
+                        <data>true</data>
+                     </feature>
+                  </dependency>
+                  <dependency resourceType="Peripheral" resourceId="LP_FLEXCOMM5" description="Peripheral LP_FLEXCOMM5 signals are routed in the Pins Tool, but the peripheral is not initialized in the Peripherals Tool." problem_level="1" source="Pins:BOARD_InitPins_Core0">
+                     <feature name="initialized" evaluation="equal">
+                        <data>true</data>
+                     </feature>
+                  </dependency>
+                  <dependency resourceType="Peripheral" resourceId="DAC1" description="Peripheral DAC1 signals are routed in the Pins Tool, but the peripheral is not initialized in the Peripherals Tool." problem_level="1" source="Pins:BOARD_InitPins_Core0">
+                     <feature name="initialized" evaluation="equal">
+                        <data>true</data>
+                     </feature>
+                  </dependency>
+                  <dependency resourceType="Peripheral" resourceId="SUPPLY" description="Peripheral SUPPLY signals are routed in the Pins Tool, but the peripheral is not initialized in the Peripherals Tool." problem_level="1" source="Pins:BOARD_InitPins_Core0">
+                     <feature name="initialized" evaluation="equal">
+                        <data>true</data>
+                     </feature>
+                  </dependency>
+                  <dependency resourceType="Peripheral" resourceId="USBFS0" description="Peripheral USBFS0 signals are routed in the Pins Tool, but the peripheral is not initialized in the Peripherals Tool." problem_level="1" source="Pins:BOARD_InitPins_Core0">
+                     <feature name="initialized" evaluation="equal">
+                        <data>true</data>
+                     </feature>
+                  </dependency>
+                  <dependency resourceType="Peripheral" resourceId="CTIMER1" description="Peripheral CTIMER1 signals are routed in the Pins Tool, but the peripheral is not initialized in the Peripherals Tool." problem_level="1" source="Pins:BOARD_InitPins_Core0">
+                     <feature name="initialized" evaluation="equal">
+                        <data>true</data>
+                     </feature>
+                  </dependency>
+                  <dependency resourceType="Peripheral" resourceId="PWM0" description="Peripheral PWM0 signals are routed in the Pins Tool, but the peripheral is not initialized in the Peripherals Tool." problem_level="1" source="Pins:BOARD_InitPins_Core0">
+                     <feature name="initialized" evaluation="equal">
+                        <data>true</data>
+                     </feature>
+                  </dependency>
+                  <dependency resourceType="SWComponent" resourceId="platform.drivers.common" description="Pins initialization requires the COMMON Driver in the project." problem_level="2" source="Pins:BOARD_InitPins_Core0">
+                     <feature name="enabled" evaluation="equal" configuration="cm33_core0">
+                        <data>true</data>
+                     </feature>
+                  </dependency>
+                  <dependency resourceType="SWComponent" resourceId="platform.drivers.port" description="Pins initialization requires the PORT Driver in the project." problem_level="2" source="Pins:BOARD_InitPins_Core0">
+                     <feature name="enabled" evaluation="equal" configuration="cm33_core0">
+                        <data>true</data>
+                     </feature>
+                  </dependency>
+                  <dependency resourceType="SWComponent" resourceId="platform.drivers.gpio" description="Pins initialization requires the GPIO Driver in the project." problem_level="2" source="Pins:BOARD_InitPins_Core0">
+                     <feature name="enabled" evaluation="equal" configuration="cm33_core0">
+                        <data>true</data>
+                     </feature>
+                  </dependency>
+                  <dependency resourceType="SWComponent" resourceId="platform.drivers.inputmux" description="Pins initialization requires the INPUTMUX Driver in the project." problem_level="2" source="Pins:BOARD_InitPins_Core0">
+                     <feature name="enabled" evaluation="equal" configuration="cm33_core0">
+                        <data>true</data>
+                     </feature>
+                  </dependency>
+               </dependencies>
+               <pins>
+                  <pin peripheral="LP_FLEXCOMM4" signal="LPFLEXCOMM_P1" pin_num="2" pin_signal="PIO1_9/TRACE_DATA1/FC4_P1/FC5_P5/CT_INP9/SCT0_OUT3/FLEXIO0_D17/SMARTDMA_PIO5/PLU_OUT1/ENET0_TXD3/I3C1_SCL/ADC1_A9"/>
+                  <pin peripheral="LP_FLEXCOMM4" signal="LPFLEXCOMM_P0" pin_num="1" pin_signal="PIO1_8/WUU0_IN10/LPTMR1_ALT3/TRACE_DATA0/FC4_P0/FC5_P4/CT_INP8/SCT0_OUT2/FLEXIO0_D16/SMARTDMA_PIO4/PLU_OUT0/ENET0_TXD2/I3C1_SDA/ADC1_A8"/>
+                  <pin peripheral="CAN0" signal="RX" pin_num="4" pin_signal="PIO1_11/WUU0_IN11/TRACE_DATA3/FC4_P3/CT2_MAT1/SCT0_IN3/FLEXIO0_D19/SMARTDMA_PIO7/PLU_IN1/ENET0_RX_CLK/I3C1_PUR/CAN0_RXD/ADC1_A11"/>
+                  <pin peripheral="CAN0" signal="TX" pin_num="3" pin_signal="PIO1_10/TRACE_DATA2/FC4_P2/FC5_P6/CT2_MAT0/SCT0_IN2/FLEXIO0_D18/SMARTDMA_PIO6/PLU_IN0/ENET0_TXER/CAN0_TXD/ADC1_A10"/>
+                  <pin peripheral="LP_FLEXCOMM3" signal="LPFLEXCOMM_P0" pin_num="5" pin_signal="PIO1_12/WUU0_IN12/TRACE_CLK/FC4_P4/FC3_P0/CT2_MAT2/SCT0_OUT4/FLEXIO0_D20/SMARTDMA_PIO8/PLU_OUT2/ENET0_RXER/CAN1_RXD/ADC1_A12"/>
+                  <pin peripheral="LP_FLEXCOMM3" signal="LPFLEXCOMM_P1" pin_num="6" pin_signal="PIO1_13/TRIG_IN3/FC4_P5/FC3_P1/CT2_MAT3/SCT0_OUT5/FLEXIO0_D21/SMARTDMA_PIO9/PLU_OUT3/ENET0_RXDV/CAN1_TXD/ADC1_A13"/>
+                  <pin peripheral="GPIO1" signal="GPIO, 14" pin_num="7" pin_signal="PIO1_14/FC4_P6/FC3_P2/CT_INP10/SCT0_IN4/FLEXIO0_D22/SMARTDMA_PIO10/PLU_IN2/ENET0_RXD0/ADC1_A14">
+                     <pin_features>
+                        <pin_feature name="direction" value="INPUT"/>
+                     </pin_features>
+                  </pin>
+                  <pin peripheral="WUU0" signal="P, 13" pin_num="8" pin_signal="PIO1_15/WUU0_IN13/FC3_P3/CT_INP11/SCT0_IN5/FLEXIO0_D23/SMARTDMA_PIO11/PLU_IN3/ENET0_RXD1/I3C1_PUR/ADC1_A15"/>
+                  <pin peripheral="SYSCON0" signal="RESET" pin_num="9" pin_signal="RESET_B"/>
+                  <pin peripheral="SCG0" signal="XTAL" pin_num="10" pin_signal="PIO1_30/TRIG_OUT3/CT_INP16/SCT0_OUT8/SAI0_MCLK/XTAL48M"/>
+                  <pin peripheral="SCG0" signal="EXTAL" pin_num="11" pin_signal="PIO1_31/TRIG_IN4/CT_INP17/SCT0_OUT9/EXTAL48M"/>
+                  <pin peripheral="INPUTMUX0" signal="TRIG_IN, 5" pin_num="14" pin_signal="PIO2_0/TRIG_IN5/FC9_P6/SCT0_IN0/PWM1_A3/FLEXIO0_D8/SMARTDMA_PIO20/FLEXSPI0_B_SS1_b/SAI0_RX_BCLK"/>
+                  <pin peripheral="GPIO2" signal="GPIO, 1" pin_num="15" pin_signal="PIO2_1/TRACE_CLK/SCT0_IN1/PWM1_B3/FLEXIO0_D9/SMARTDMA_PIO21/FLEXSPI0_B_DQS/SINC0_MCLK_OUT0/SAI0_RX_FS">
+                     <pin_features>
+                        <pin_feature name="direction" value="OUTPUT"/>
+                     </pin_features>
+                  </pin>
+                  <pin peripheral="LP_FLEXCOMM9" signal="LPFLEXCOMM_P3" pin_num="16" pin_signal="PIO2_2/WUU0_IN16/CLKOUT/FC9_P3/SCT0_OUT0/PWM1_A2/FLEXIO0_D10/SMARTDMA_PIO22/FLEXSPI0_B_SS0_b/SINC0_MCLK0/SAI0_TXD0"/>
+                  <pin peripheral="LP_FLEXCOMM9" signal="LPFLEXCOMM_P1" pin_num="17" pin_signal="PIO2_3/FC9_P1/SCT0_OUT1/PWM1_B2/FLEXIO0_D11/SMARTDMA_PIO23/FLEXSPI0_B_SCLK/SINC0_MBIT0/SAI0_RXD0"/>
+                  <pin peripheral="LP_FLEXCOMM9" signal="LPFLEXCOMM_P0" pin_num="18" pin_signal="PIO2_4/WUU0_IN17/FC9_P0/SCT0_OUT2/PWM1_A1/FLEXIO0_D12/SMARTDMA_PIO24/FLEXSPI0_B_DATA0/SINC0_MCLK1/SAI0_RXD1"/>
+                  <pin peripheral="LP_FLEXCOMM9" signal="LPFLEXCOMM_P2" pin_num="19" pin_signal="PIO2_5/TRIG_OUT3/FC9_P2/SCT0_OUT3/PWM1_B1/FLEXIO0_D13/SMARTDMA_PIO25/FLEXSPI0_B_DATA1/SINC0_MBIT1/SAI0_TXD1"/>
+                  <pin peripheral="LP_FLEXCOMM9" signal="LPFLEXCOMM_P4" pin_num="20" pin_signal="PIO2_6/TRIG_IN4/FC9_P4/SCT0_OUT4/PWM1_A0/FLEXIO0_D14/SMARTDMA_PIO26/FLEXSPI0_B_DATA2/SINC0_MCLK2/SAI0_TX_BCLK"/>
+                  <pin peripheral="LP_FLEXCOMM9" signal="LPFLEXCOMM_P5" pin_num="21" pin_signal="PIO2_7/TRIG_IN5/FC9_P5/SCT0_OUT5/PWM1_B0/FLEXIO0_D15/SMARTDMA_PIO27/FLEXSPI0_B_DATA3/SINC0_MBIT2/SAI0_TX_FS"/>
+                  <pin peripheral="WUU0" signal="P, 18" pin_num="22" pin_signal="PIO4_0/WUU0_IN18/TRIG_IN6/FC2_P0/CT_INP16/SMARTDMA_PIO24/PLU_IN0/SINC0_MCLK3/ADC0_A0"/>
+                  <pin peripheral="ADC0" signal="B, 0" pin_num="23" pin_signal="PIO4_1/TRIG_IN7/FC2_P1/CT_INP17/SMARTDMA_PIO25/PLU_IN1/ADC0_B0"/>
+                  <pin peripheral="CMP0" signal="IN, 4N" pin_num="24" pin_signal="PIO4_2/TRIG_IN6/FC2_P2/CT_INP12/SMARTDMA_PIO26/PLU_IN2/SINC0_MBIT3/DAC0_OUT/ADC0_A4/ADC1_A4/CMP0_IN4N/CMP1_IN4N/CMP2_IN4N">
+                     <pin_features>
+                        <pin_feature name="identifier" value="I_PH3_SENSE"/>
+                     </pin_features>
+                  </pin>
+                  <pin peripheral="ADC0" signal="A, 4" pin_num="24" pin_signal="PIO4_2/TRIG_IN6/FC2_P2/CT_INP12/SMARTDMA_PIO26/PLU_IN2/SINC0_MBIT3/DAC0_OUT/ADC0_A4/ADC1_A4/CMP0_IN4N/CMP1_IN4N/CMP2_IN4N">
+                     <pin_features>
+                        <pin_feature name="identifier" value="I_PH3_SENSE_1"/>
+                     </pin_features>
+                  </pin>
+                  <pin peripheral="ADC1" signal="A, 4" pin_num="24" pin_signal="PIO4_2/TRIG_IN6/FC2_P2/CT_INP12/SMARTDMA_PIO26/PLU_IN2/SINC0_MBIT3/DAC0_OUT/ADC0_A4/ADC1_A4/CMP0_IN4N/CMP1_IN4N/CMP2_IN4N">
+                     <pin_features>
+                        <pin_feature name="identifier" value="I_PH3_SENSE_2"/>
+                     </pin_features>
+                  </pin>
+                  <pin peripheral="ADC0" signal="B, 4" pin_num="25" pin_signal="PIO4_3/WUU0_IN19/TRIG_IN7/FC2_P3/CT_INP13/SMARTDMA_PIO27/PLU_IN3/DAC1_OUT/ADC0_B4/ADC1_B4/CMP0_IN5N/CMP1_IN5N/CMP2_IN5N"/>
+                  <pin peripheral="ADC1" signal="B, 4" pin_num="25" pin_signal="PIO4_3/WUU0_IN19/TRIG_IN7/FC2_P3/CT_INP13/SMARTDMA_PIO27/PLU_IN3/DAC1_OUT/ADC0_B4/ADC1_B4/CMP0_IN5N/CMP1_IN5N/CMP2_IN5N">
+                     <pin_features>
+                        <pin_feature name="identifier" value=""/>
+                     </pin_features>
+                  </pin>
+                  <pin peripheral="ADC1" signal="A, 0" pin_num="26" pin_signal="PIO4_4/FC2_P4/CT_INP14/SMARTDMA_PIO28/PLU_IN4/SINC0_MCLK4/ADC1_A0">
+                     <pin_features>
+                        <pin_feature name="identifier" value="I_PH2_SENSE_2"/>
+                     </pin_features>
+                  </pin>
+                  <pin peripheral="ADC0" signal="A, 3" pin_num="28" pin_signal="PIO4_6/TRIG_OUT4/FC2_P6/CT_INP18/SMARTDMA_PIO30/PLU_CLK/DAC2_OUT/ADC0_A3/ADC1_A3"/>
+                  <pin peripheral="ADC1" signal="A, 3" pin_num="28" pin_signal="PIO4_6/TRIG_OUT4/FC2_P6/CT_INP18/SMARTDMA_PIO30/PLU_CLK/DAC2_OUT/ADC0_A3/ADC1_A3">
+                     <pin_features>
+                        <pin_feature name="identifier" value=""/>
+                     </pin_features>
+                  </pin>
+                  <pin peripheral="ADC0" signal="VREFO" pin_num="29" pin_signal="PIO4_7/CT_INP19/SMARTDMA_PIO31/VREFO/ADC0_A7/ADC1_A7"/>
+                  <pin peripheral="ADC0" signal="A, 5" pin_num="35" pin_signal="PIO4_12/WUU0_IN20/USB0_VBUS_DET/FC2_P0/CT4_MAT0/FLEXIO0_D20/PLU_OUT0/SINC0_MCLK0/CAN0_RXD/OPAMP0_INP0/ADC0_A5/ADC1_A5">
+                     <pin_features>
+                        <pin_feature name="identifier" value="I_PH1_SENSE_1"/>
+                     </pin_features>
+                  </pin>
+                  <pin peripheral="ADC1" signal="A, 5" pin_num="35" pin_signal="PIO4_12/WUU0_IN20/USB0_VBUS_DET/FC2_P0/CT4_MAT0/FLEXIO0_D20/PLU_OUT0/SINC0_MCLK0/CAN0_RXD/OPAMP0_INP0/ADC0_A5/ADC1_A5">
+                     <pin_features>
+                        <pin_feature name="identifier" value="I_PH1_SENSE_2"/>
+                     </pin_features>
+                  </pin>
+                  <pin peripheral="OPAMP0" signal="DP, 0" pin_num="35" pin_signal="PIO4_12/WUU0_IN20/USB0_VBUS_DET/FC2_P0/CT4_MAT0/FLEXIO0_D20/PLU_OUT0/SINC0_MCLK0/CAN0_RXD/OPAMP0_INP0/ADC0_A5/ADC1_A5"/>
+                  <pin peripheral="ADC0" signal="A, 1" pin_num="37" pin_signal="PIO4_15/WUU0_IN21/TRIG_OUT4/CT4_MAT3/FLEXIO0_D23/PLU_OUT3/SINC0_MCLK_OUT0/CAN1_RXD/OPAMP0_OUT/ADC0_A1/CMP0_IN4P"/>
+                  <pin peripheral="CMP0" signal="IN, 4P" pin_num="37" pin_signal="PIO4_15/WUU0_IN21/TRIG_OUT4/CT4_MAT3/FLEXIO0_D23/PLU_OUT3/SINC0_MCLK_OUT0/CAN1_RXD/OPAMP0_OUT/ADC0_A1/CMP0_IN4P"/>
+                  <pin peripheral="ADC0" signal="A, 6" pin_num="38" pin_signal="PIO4_16/FC2_P2/CT3_MAT0/FLEXIO0_D24/PLU_OUT4/SINC0_MCLK1/CAN1_TXD/OPAMP1_INP0/ADC0_A6">
+                     <pin_features>
+                        <pin_feature name="identifier" value="I_PH2_SENSE_1"/>
+                     </pin_features>
+                  </pin>
+                  <pin peripheral="OPAMP1" signal="DP, 0" pin_num="38" pin_signal="PIO4_16/FC2_P2/CT3_MAT0/FLEXIO0_D24/PLU_OUT4/SINC0_MCLK1/CAN1_TXD/OPAMP1_INP0/ADC0_A6"/>
+                  <pin peripheral="OPAMP1" signal="OUT" pin_num="40" pin_signal="PIO4_19/TRIG_OUT5/CT3_MAT3/FLEXIO0_D27/PLU_OUT7/SINC0_MCLK_OUT1/OPAMP1_OUT/ADC0_B1/CMP1_IN4P"/>
+                  <pin peripheral="ADC0" signal="B, 1" pin_num="40" pin_signal="PIO4_19/TRIG_OUT5/CT3_MAT3/FLEXIO0_D27/PLU_OUT7/SINC0_MCLK_OUT1/OPAMP1_OUT/ADC0_B1/CMP1_IN4P"/>
+                  <pin peripheral="CMP1" signal="IN, 4P" pin_num="40" pin_signal="PIO4_19/TRIG_OUT5/CT3_MAT3/FLEXIO0_D27/PLU_OUT7/SINC0_MCLK_OUT1/OPAMP1_OUT/ADC0_B1/CMP1_IN4P"/>
+                  <pin peripheral="ADC1" signal="A, 6" pin_num="41" pin_signal="PIO4_20/TRIG_IN8/FC2_P4/CT2_MAT0/FLEXIO0_D28/SINC0_MCLK2/OPAMP2_INP0/ADC1_A6"/>
+                  <pin peripheral="OPAMP2" signal="DP, 0" pin_num="41" pin_signal="PIO4_20/TRIG_IN8/FC2_P4/CT2_MAT0/FLEXIO0_D28/SINC0_MCLK2/OPAMP2_INP0/ADC1_A6">
+                     <pin_features>
+                        <pin_feature name="identifier" value=""/>
+                     </pin_features>
+                  </pin>
+                  <pin peripheral="OPAMP2" signal="DM, 0" pin_num="42" pin_signal="PIO4_21/TRIG_IN9/FC2_P5/CT2_MAT1/FLEXIO0_D29/SINC0_MBIT2/OPAMP2_INP1/ADC1_B6/OPAMP2_INN"/>
+                  <pin peripheral="ADC1" signal="B, 6" pin_num="42" pin_signal="PIO4_21/TRIG_IN9/FC2_P5/CT2_MAT1/FLEXIO0_D29/SINC0_MBIT2/OPAMP2_INP1/ADC1_B6/OPAMP2_INN">
+                     <pin_features>
+                        <pin_feature name="identifier" value=""/>
+                     </pin_features>
+                  </pin>
+                  <pin peripheral="OPAMP2" signal="DP, 1" pin_num="42" pin_signal="PIO4_21/TRIG_IN9/FC2_P5/CT2_MAT1/FLEXIO0_D29/SINC0_MBIT2/OPAMP2_INP1/ADC1_B6/OPAMP2_INN">
+                     <pin_features>
+                        <pin_feature name="identifier" value=""/>
+                     </pin_features>
+                  </pin>
+                  <pin peripheral="OPAMP2" signal="OUT" pin_num="43" pin_signal="PIO4_23/TRIG_OUT5/FC2_P6/CT2_MAT3/FLEXIO0_D31/SINC0_MCLK_OUT2/OPAMP2_OUT/ADC0_A2/ADC0_B2/ADC1_B3/CMP2_IN4P"/>
+                  <pin peripheral="CMP2" signal="IN, 4P" pin_num="43" pin_signal="PIO4_23/TRIG_OUT5/FC2_P6/CT2_MAT3/FLEXIO0_D31/SINC0_MCLK_OUT2/OPAMP2_OUT/ADC0_A2/ADC0_B2/ADC1_B3/CMP2_IN4P"/>
+                  <pin peripheral="ADC0" signal="A, 2" pin_num="43" pin_signal="PIO4_23/TRIG_OUT5/FC2_P6/CT2_MAT3/FLEXIO0_D31/SINC0_MCLK_OUT2/OPAMP2_OUT/ADC0_A2/ADC0_B2/ADC1_B3/CMP2_IN4P"/>
+                  <pin peripheral="ADC0" signal="B, 2" pin_num="43" pin_signal="PIO4_23/TRIG_OUT5/FC2_P6/CT2_MAT3/FLEXIO0_D31/SINC0_MCLK_OUT2/OPAMP2_OUT/ADC0_A2/ADC0_B2/ADC1_B3/CMP2_IN4P"/>
+                  <pin peripheral="ADC1" signal="B, 3" pin_num="43" pin_signal="PIO4_23/TRIG_OUT5/FC2_P6/CT2_MAT3/FLEXIO0_D31/SINC0_MCLK_OUT2/OPAMP2_OUT/ADC0_A2/ADC0_B2/ADC1_B3/CMP2_IN4P"/>
+                  <pin peripheral="RTC0" signal="EXTAL32" pin_num="48" pin_signal="PIO5_0/TRIG_IN10/LPTMR0_ALT2/EXTAL32K/ADC1_B8">
+                     <pin_features>
+                        <pin_feature name="identifier" value=""/>
+                     </pin_features>
+                  </pin>
+                  <pin peripheral="VBAT0" signal="EXTAL32" pin_num="48" pin_signal="PIO5_0/TRIG_IN10/LPTMR0_ALT2/EXTAL32K/ADC1_B8">
+                     <pin_features>
+                        <pin_feature name="identifier" value=""/>
+                     </pin_features>
+                  </pin>
+                  <pin peripheral="ADC1" signal="B, 8" pin_num="48" pin_signal="PIO5_0/TRIG_IN10/LPTMR0_ALT2/EXTAL32K/ADC1_B8">
+                     <pin_features>
+                        <pin_feature name="identifier" value=""/>
+                     </pin_features>
+                  </pin>
+                  <pin peripheral="RTC0" signal="XTAL32" pin_num="49" pin_signal="PIO5_1/TRIG_OUT6/LPTMR1_ALT2/XTAL32K/ADC1_B9">
+                     <pin_features>
+                        <pin_feature name="identifier" value=""/>
+                     </pin_features>
+                  </pin>
+                  <pin peripheral="VBAT0" signal="XTAL32" pin_num="49" pin_signal="PIO5_1/TRIG_OUT6/LPTMR1_ALT2/XTAL32K/ADC1_B9">
+                     <pin_features>
+                        <pin_feature name="identifier" value=""/>
+                     </pin_features>
+                  </pin>
+                  <pin peripheral="ADC1" signal="B, 9" pin_num="49" pin_signal="PIO5_1/TRIG_OUT6/LPTMR1_ALT2/XTAL32K/ADC1_B9">
+                     <pin_features>
+                        <pin_feature name="identifier" value=""/>
+                     </pin_features>
+                  </pin>
+                  <pin peripheral="TDET0" signal="TAMPER, 0" pin_num="50" pin_signal="PIO5_2/VBAT_WAKEUP_b/SPC_LPREQ/TAMPER0/ADC1_B10"/>
+                  <pin peripheral="ADC1" signal="B, 11" pin_num="51" pin_signal="PIO5_3/TRIG_IN11/RTC_CLKOUT/TAMPER1/ADC1_B11"/>
+                  <pin peripheral="PWM1" signal="B, 3" pin_num="56" pin_signal="PIO3_21/TRIG_OUT1/FC8_P5/FC6_P1/CT2_MAT3/PWM1_B3/FLEXIO0_D29/SMARTDMA_PIO21/SAI1_RXD0">
+                     <pin_features>
+                        <pin_feature name="direction" value="OUTPUT"/>
+                     </pin_features>
+                  </pin>
+                  <pin peripheral="CTIMER2" signal="MATCH, 2" pin_num="57" pin_signal="PIO3_20/WUU0_IN27/TRIG_OUT0/FC8_P4/FC6_P0/CT2_MAT2/PWM1_A3/FLEXIO0_D28/SMARTDMA_PIO20/SAI1_TXD0"/>
+                  <pin peripheral="GPIO3" signal="GPIO, 17" pin_num="60" pin_signal="PIO3_17/WUU0_IN26/FC8_P3/CT_INP9/PWM1_B2/FLEXIO0_D25/SMARTDMA_PIO17/SAI1_TX_FS">
+                     <pin_features>
+                        <pin_feature name="direction" value="OUTPUT"/>
+                     </pin_features>
+                  </pin>
+                  <pin peripheral="LP_FLEXCOMM8" signal="LPFLEXCOMM_P2" pin_num="61" pin_signal="PIO3_16/FC8_P2/CT_INP8/PWM1_A2/FLEXIO0_D24/SMARTDMA_PIO16/SAI1_TX_BCLK"/>
+                  <pin peripheral="LP_FLEXCOMM8" signal="LPFLEXCOMM_P1" pin_num="62" pin_signal="PIO3_15/FC8_P1/CT_INP7/PWM1_B1/FLEXIO0_D23/SMARTDMA_PIO15/FLEXSPI0_A_DATA7/SAI0_RX_FS"/>
+                  <pin peripheral="LP_FLEXCOMM8" signal="LPFLEXCOMM_P0" pin_num="63" pin_signal="PIO3_14/WUU0_IN25/FC8_P0/CT_INP6/PWM1_A1/FLEXIO0_D22/SMARTDMA_PIO14/FLEXSPI0_A_DATA6/SAI0_RX_BCLK"/>
+                  <pin peripheral="GPIO3" signal="GPIO, 11" pin_num="67" pin_signal="PIO3_11/WUU0_IN24/FC6_P3/FC7_P5/CT1_MAT1/PWM0_B3/FLEXIO0_D19/SMARTDMA_PIO11/FLEXSPI0_A_DATA3/SAI0_RXD0">
+                     <pin_features>
+                        <pin_feature name="direction" value="OUTPUT"/>
+                     </pin_features>
+                  </pin>
+                  <pin peripheral="GPIO3" signal="GPIO, 10" pin_num="68" pin_signal="PIO3_10/FC6_P2/FC7_P4/CT1_MAT0/PWM0_A3/FLEXIO0_D18/SMARTDMA_PIO10/FLEXSPI0_A_DATA2/SAI0_TXD0">
+                     <pin_features>
+                        <pin_feature name="direction" value="OUTPUT"/>
+                        <pin_feature name="drive_strength" value="high"/>
+                        <pin_feature name="pull_enable" value="disable"/>
+                     </pin_features>
+                  </pin>
+                  <pin peripheral="GPIO3" signal="GPIO, 9" pin_num="69" pin_signal="PIO3_9/FC6_P5/FC7_P2/CT_INP5/PWM0_B2/FLEXIO0_D17/SMARTDMA_PIO9/FLEXSPI0_A_DATA1/SAI0_TX_FS">
+                     <pin_features>
+                        <pin_feature name="identifier" value="MAG_TAMPER"/>
+                        <pin_feature name="direction" value="INPUT"/>
+                     </pin_features>
+                  </pin>
+                  <pin peripheral="LP_FLEXCOMM7" signal="LPFLEXCOMM_P0" pin_num="70" pin_signal="PIO3_8/WUU0_IN23/FC6_P4/FC7_P0/CT_INP4/PWM0_A2/FLEXIO0_D16/SMARTDMA_PIO8/FLEXSPI0_A_DATA0/SAI0_TX_BCLK"/>
+                  <pin peripheral="LP_FLEXCOMM7" signal="LPFLEXCOMM_P1" pin_num="71" pin_signal="PIO3_7/FC6_P6/FC7_P1/CT4_MAT3/PWM0_B1/FLEXIO0_D15/SMARTDMA_PIO7/FLEXSPI0_A_SCLK/SAI0_MCLK"/>
+                  <pin peripheral="LP_FLEXCOMM6" signal="LPFLEXCOMM_P1" pin_num="72" pin_signal="PIO3_6/CLKOUT/FC6_P1/CT4_MAT2/PWM0_A1/FLEXIO0_D14/SMARTDMA_PIO6/FLEXSPI0_A_DQS/SAI1_MCLK"/>
+                  <pin peripheral="SWD" signal="SWDIO" pin_num="76" pin_signal="PIO0_0/TMS/SWDIO/FC1_P0/CT_INP0"/>
+                  <pin peripheral="SWD" signal="SWCLK" pin_num="77" pin_signal="PIO0_1/TCLK/SWCLK/FC1_P1/CT_INP1"/>
+                  <pin peripheral="GPIO0" signal="GPIO, 2" pin_num="78" pin_signal="PIO0_2/TDO/SWO/FC1_P2/CT0_MAT0/UTICK_CAP0/I3C0_PUR">
+                     <pin_features>
+                        <pin_feature name="direction" value="INPUT"/>
+                     </pin_features>
+                  </pin>
+                  <pin peripheral="CTIMER0" signal="MATCH, 1" pin_num="79" pin_signal="PIO0_3/TDI/FC1_P3/CT0_MAT1/UTICK_CAP1/HSCMP0_OUT/CMP1_IN1"/>
+                  <pin peripheral="GPIO0" signal="GPIO, 4" pin_num="80" pin_signal="PIO0_4/WUU0_IN0/EWM0_IN/FC0_P0/FC1_P4/CT0_MAT2/UTICK_CAP2/HSCMP1_OUT">
+                     <pin_features>
+                        <pin_feature name="direction" value="INPUT"/>
+                     </pin_features>
+                  </pin>
+                  <pin peripheral="WUU0" signal="P, 0" pin_num="80" pin_signal="PIO0_4/WUU0_IN0/EWM0_IN/FC0_P0/FC1_P4/CT0_MAT2/UTICK_CAP2/HSCMP1_OUT">
+                     <pin_features>
+                        <pin_feature name="identifier" value=""/>
+                     </pin_features>
+                  </pin>
+                  <pin peripheral="GPIO0" signal="GPIO, 5" pin_num="81" pin_signal="PIO0_5/EWM0_OUT_b/FC0_P1/FC1_P5/CT0_MAT3/UTICK_CAP3">
+                     <pin_features>
+                        <pin_feature name="direction" value="INPUT"/>
+                     </pin_features>
+                  </pin>
+                  <pin peripheral="SYSCON0" signal="ISPMODE" pin_num="82" pin_signal="PIO0_6/ISPMODE_N/FC0_P2/FC1_P6/CT_INP2/HSCMP2_OUT"/>
+                  <pin peripheral="LP_FLEXCOMM0" signal="LPFLEXCOMM_P0" pin_num="84" pin_signal="PIO0_16/WUU0_IN2/FC0_P0/CT0_MAT0/UTICK_CAP2/FLEXIO0_D0/I3C0_SDA/ADC0_A8"/>
+                  <pin peripheral="LP_FLEXCOMM0" signal="LPFLEXCOMM_P1" pin_num="85" pin_signal="PIO0_17/FC0_P1/CT0_MAT1/UTICK_CAP3/FLEXIO0_D1/I3C0_SCL/ADC0_A9"/>
+                  <pin peripheral="LP_FLEXCOMM0" signal="LPFLEXCOMM_P2" pin_num="86" pin_signal="PIO0_18/EWM0_IN/FC0_P2/CT0_MAT2/FLEXIO0_D2/HSCMP0_OUT/ADC0_A10"/>
+                  <pin peripheral="LP_FLEXCOMM0" signal="LPFLEXCOMM_P3" pin_num="87" pin_signal="PIO0_19/WUU0_IN3/EWM0_OUT_b/FC0_P3/CT0_MAT3/FLEXIO0_D3/HSCMP1_OUT/ADC0_A11"/>
+                  <pin peripheral="LP_FLEXCOMM1" signal="LPFLEXCOMM_P0" pin_num="88" pin_signal="PIO0_20/WUU0_IN4/FC0_P4/FC1_P0/CT_INP0/FLEXIO0_D4/I3C0_SDA/ADC0_A12"/>
+                  <pin peripheral="LP_FLEXCOMM1" signal="LPFLEXCOMM_P1" pin_num="89" pin_signal="PIO0_21/FC0_P5/FC1_P1/CT_INP1/FLEXIO0_D5/I3C0_SCL/ADC0_A13"/>
+                  <pin peripheral="LP_FLEXCOMM1" signal="LPFLEXCOMM_P2" pin_num="90" pin_signal="PIO0_22/EWM0_IN/FC0_P6/FC1_P2/CT_INP2/FLEXIO0_D6/I3C0_PUR/ADC0_A14/CMP1_IN2"/>
+                  <pin peripheral="LP_FLEXCOMM1" signal="LPFLEXCOMM_P3" pin_num="91" pin_signal="PIO0_23/WUU0_IN5/EWM0_OUT_b/FC1_P3/CT_INP3/FLEXIO0_D7/ADC0_A15/CMP2_IN2"/>
+                  <pin peripheral="CMP0" signal="IN, 0N" pin_num="92" pin_signal="PIO1_0/WUU0_IN6/LPTMR0_ALT3/TRIG_IN0/FC3_P0/FC4_P4/CT_INP4/SCT0_OUT6/FLEXIO0_D8/SAI1_TX_BCLK/ADC0_A16/CMP0_IN0"/>
+                  <pin peripheral="CMP0" signal="IN, 0P" pin_num="92" pin_signal="PIO1_0/WUU0_IN6/LPTMR0_ALT3/TRIG_IN0/FC3_P0/FC4_P4/CT_INP4/SCT0_OUT6/FLEXIO0_D8/SAI1_TX_BCLK/ADC0_A16/CMP0_IN0">
+                     <pin_features>
+                        <pin_feature name="identifier" value=""/>
+                     </pin_features>
+                  </pin>
+                  <pin peripheral="ADC0" signal="A, 16" pin_num="92" pin_signal="PIO1_0/WUU0_IN6/LPTMR0_ALT3/TRIG_IN0/FC3_P0/FC4_P4/CT_INP4/SCT0_OUT6/FLEXIO0_D8/SAI1_TX_BCLK/ADC0_A16/CMP0_IN0">
+                     <pin_features>
+                        <pin_feature name="identifier" value=""/>
+                     </pin_features>
+                  </pin>
+                  <pin peripheral="ADC0" signal="A, 19" pin_num="95" pin_signal="PIO1_3/WUU0_IN7/TRIG_OUT1/FC3_P3/CT1_MAT1/SCT0_IN7/FLEXIO0_D11/ENET0_MDIO/SAI1_RXD0/CAN0_RXD/ADC0_A19/CMP0_IN1"/>
+                  <pin peripheral="CMP0" signal="IN, 1P" pin_num="95" pin_signal="PIO1_3/WUU0_IN7/TRIG_OUT1/FC3_P3/CT1_MAT1/SCT0_IN7/FLEXIO0_D11/ENET0_MDIO/SAI1_RXD0/CAN0_RXD/ADC0_A19/CMP0_IN1">
+                     <pin_features>
+                        <pin_feature name="identifier" value=""/>
+                     </pin_features>
+                  </pin>
+                  <pin peripheral="CMP0" signal="IN, 1N" pin_num="95" pin_signal="PIO1_3/WUU0_IN7/TRIG_OUT1/FC3_P3/CT1_MAT1/SCT0_IN7/FLEXIO0_D11/ENET0_MDIO/SAI1_RXD0/CAN0_RXD/ADC0_A19/CMP0_IN1">
+                     <pin_features>
+                        <pin_feature name="identifier" value=""/>
+                     </pin_features>
+                  </pin>
+                  <pin peripheral="LP_FLEXCOMM5" signal="LPFLEXCOMM_P0" pin_num="97" pin_signal="PIO1_4/WUU0_IN8/FREQME_CLK_IN0/FC3_P4/FC5_P0/CT1_MAT2/SCT0_OUT0/FLEXIO0_D12/SMARTDMA_PIO0/ENET0_TX_CLK/SAI0_TXD1/ADC0_A20/CMP0_IN2"/>
+                  <pin peripheral="LP_FLEXCOMM5" signal="LPFLEXCOMM_P1" pin_num="98" pin_signal="PIO1_5/FREQME_CLK_IN1/FC3_P5/FC5_P1/CT1_MAT3/SCT0_OUT1/FLEXIO0_D13/SMARTDMA_PIO1/ENET0_TXEN/SAI0_RXD1/ADC0_A21/CMP0_IN3"/>
+                  <pin peripheral="LP_FLEXCOMM5" signal="LPFLEXCOMM_P2" pin_num="99" pin_signal="PIO1_6/TRIG_IN2/FC3_P6/FC5_P2/CT_INP6/SCT0_IN0/FLEXIO0_D14/SMARTDMA_PIO2/ENET0_TXD0/SAI1_RX_BCLK/CAN1_TXD/ADC0_A22"/>
+                  <pin peripheral="LP_FLEXCOMM5" signal="LPFLEXCOMM_P3" pin_num="100" pin_signal="PIO1_7/WUU0_IN9/TRIG_OUT2/FC5_P3/CT_INP7/SCT0_IN1/FLEXIO0_D15/SMARTDMA_PIO3/PLU_CLK/ENET0_TXD1/SAI1_RX_FS/CAN1_RXD/ADC0_A23"/>
+                  <pin peripheral="GPIO4" signal="GPIO, 0" pin_num="22" pin_signal="PIO4_0/WUU0_IN18/TRIG_IN6/FC2_P0/CT_INP16/SMARTDMA_PIO24/PLU_IN0/SINC0_MCLK3/ADC0_A0">
+                     <pin_features>
+                        <pin_feature name="identifier" value="AC_MAINS_ON"/>
+                        <pin_feature name="direction" value="INPUT"/>
+                     </pin_features>
+                  </pin>
+                  <pin peripheral="CMP0" signal="IN, 5N" pin_num="25" pin_signal="PIO4_3/WUU0_IN19/TRIG_IN7/FC2_P3/CT_INP13/SMARTDMA_PIO27/PLU_IN3/DAC1_OUT/ADC0_B4/ADC1_B4/CMP0_IN5N/CMP1_IN5N/CMP2_IN5N">
+                     <pin_features>
+                        <pin_feature name="identifier" value=""/>
+                     </pin_features>
+                  </pin>
+                  <pin peripheral="DAC1" signal="OUT" pin_num="25" pin_signal="PIO4_3/WUU0_IN19/TRIG_IN7/FC2_P3/CT_INP13/SMARTDMA_PIO27/PLU_IN3/DAC1_OUT/ADC0_B4/ADC1_B4/CMP0_IN5N/CMP1_IN5N/CMP2_IN5N">
+                     <pin_features>
+                        <pin_feature name="identifier" value=""/>
+                     </pin_features>
+                  </pin>
+                  <pin peripheral="CMP2" signal="IN, 5N" pin_num="25" pin_signal="PIO4_3/WUU0_IN19/TRIG_IN7/FC2_P3/CT_INP13/SMARTDMA_PIO27/PLU_IN3/DAC1_OUT/ADC0_B4/ADC1_B4/CMP0_IN5N/CMP1_IN5N/CMP2_IN5N">
+                     <pin_features>
+                        <pin_feature name="identifier" value=""/>
+                     </pin_features>
+                  </pin>
+                  <pin peripheral="CMP1" signal="IN, 5N" pin_num="25" pin_signal="PIO4_3/WUU0_IN19/TRIG_IN7/FC2_P3/CT_INP13/SMARTDMA_PIO27/PLU_IN3/DAC1_OUT/ADC0_B4/ADC1_B4/CMP0_IN5N/CMP1_IN5N/CMP2_IN5N">
+                     <pin_features>
+                        <pin_feature name="identifier" value=""/>
+                     </pin_features>
+                  </pin>
+                  <pin peripheral="GPIO4" signal="GPIO, 5" pin_num="27" pin_signal="PIO4_5/FC2_P5/CT_INP15/SMARTDMA_PIO29/PLU_IN5/SINC0_MBIT4/ADC1_B0">
+                     <pin_features>
+                        <pin_feature name="identifier" value="M2_BT_DISABLE2_OUT"/>
+                        <pin_feature name="direction" value="OUTPUT"/>
+                     </pin_features>
+                  </pin>
+                  <pin peripheral="SUPPLY" signal="VDD_USB" pin_num="44" pin_signal="VDD_USB"/>
+                  <pin peripheral="WUU0" signal="P, 28" pin_num="45" pin_signal="USB0_DM/WUU0_IN28">
+                     <pin_features>
+                        <pin_feature name="identifier" value=""/>
+                     </pin_features>
+                  </pin>
+                  <pin peripheral="USBFS0" signal="USB_DM" pin_num="45" pin_signal="USB0_DM/WUU0_IN28"/>
+                  <pin peripheral="USBFS0" signal="USB_DP" pin_num="46" pin_signal="USB0_DP/WUU0_IN29"/>
+                  <pin peripheral="SUPPLY" signal="VDD_BAT" pin_num="47" pin_signal="VDD_BAT"/>
+                  <pin peripheral="CTIMER1" signal="MATCH, 3" pin_num="64" pin_signal="PIO3_13/FC7_P5/FC6_P5/CT1_MAT3/PWM1_B0/FLEXIO0_D21/SMARTDMA_PIO13/FLEXSPI0_A_DATA5/SAI0_TXD1"/>
+                  <pin peripheral="GPIO3" signal="GPIO, 12" pin_num="65" pin_signal="PIO3_12/FC7_P4/FC6_P4/CT1_MAT2/PWM1_A0/FLEXIO0_D20/SMARTDMA_PIO12/FLEXSPI0_A_DATA4/SAI0_RXD1">
+                     <pin_features>
+                        <pin_feature name="identifier" value="PMOD_INT"/>
+                        <pin_feature name="direction" value="INPUT"/>
+                     </pin_features>
+                  </pin>
+                  <pin peripheral="PWM0" signal="A, 0" pin_num="75" pin_signal="PIO3_0/WUU0_IN22/TRIG_IN0/FC7_P3/CT_INP16/PWM0_A0/FLEXIO0_D8/SMARTDMA_PIO0/FLEXSPI0_A_SS0_b">
+                     <pin_features>
+                        <pin_feature name="direction" value="OUTPUT"/>
+                     </pin_features>
+                  </pin>
+                  <pin peripheral="INPUTMUX0" signal="TRIG_IN, 1" pin_num="74" pin_signal="PIO3_1/TRIG_IN1/FC6_P0/FC7_P6/CT_INP17/PWM0_B0/FLEXIO0_D9/SMARTDMA_PIO1/FLEXSPI0_A_SS1_b">
+                     <pin_features>
+                        <pin_feature name="identifier" value="EM_STOP"/>
+                     </pin_features>
+                  </pin>
+                  <pin peripheral="PWM1" signal="PWM_FAULT_TRG_CH, 0" pin_num="" pin_signal="TRIG_IN1"/>
+                  <pin peripheral="ADC0" signal="TRG_CH, 0" pin_num="" pin_signal="PWM1_A0_TRIG0"/>
+                  <pin peripheral="ADC1" signal="TRG_CH, 0" pin_num="" pin_signal="PWM1_A0_TRIG0"/>
+                  <pin peripheral="OPAMP0" signal="DM, 0" pin_num="36" pin_signal="PIO4_13/TRIG_IN8/FC2_P1/CT4_MAT1/FLEXIO0_D21/PLU_OUT1/SINC0_MBIT0/CAN0_TXD/OPAMP0_INP1/ADC0_B5/ADC1_B5/OPAMP0_INN"/>
+                  <pin peripheral="ADC1" signal="B, 5" pin_num="36" pin_signal="PIO4_13/TRIG_IN8/FC2_P1/CT4_MAT1/FLEXIO0_D21/PLU_OUT1/SINC0_MBIT0/CAN0_TXD/OPAMP0_INP1/ADC0_B5/ADC1_B5/OPAMP0_INN">
+                     <pin_features>
+                        <pin_feature name="identifier" value=""/>
+                     </pin_features>
+                  </pin>
+                  <pin peripheral="ADC0" signal="B, 5" pin_num="36" pin_signal="PIO4_13/TRIG_IN8/FC2_P1/CT4_MAT1/FLEXIO0_D21/PLU_OUT1/SINC0_MBIT0/CAN0_TXD/OPAMP0_INP1/ADC0_B5/ADC1_B5/OPAMP0_INN">
+                     <pin_features>
+                        <pin_feature name="identifier" value=""/>
+                     </pin_features>
+                  </pin>
+                  <pin peripheral="OPAMP0" signal="DP, 1" pin_num="36" pin_signal="PIO4_13/TRIG_IN8/FC2_P1/CT4_MAT1/FLEXIO0_D21/PLU_OUT1/SINC0_MBIT0/CAN0_TXD/OPAMP0_INP1/ADC0_B5/ADC1_B5/OPAMP0_INN">
+                     <pin_features>
+                        <pin_feature name="identifier" value=""/>
+                     </pin_features>
+                  </pin>
+                  <pin peripheral="OPAMP0" signal="OUT" pin_num="37" pin_signal="PIO4_15/WUU0_IN21/TRIG_OUT4/CT4_MAT3/FLEXIO0_D23/PLU_OUT3/SINC0_MCLK_OUT0/CAN1_RXD/OPAMP0_OUT/ADC0_A1/CMP0_IN4P"/>
+                  <pin peripheral="OPAMP1" signal="DM, 0" pin_num="39" pin_signal="PIO4_17/TRIG_IN9/FC2_P3/CT3_MAT1/FLEXIO0_D25/PLU_OUT5/SINC0_MBIT1/OPAMP1_INP1/ADC0_B6/OPAMP1_INN"/>
+                  <pin peripheral="ADC0" signal="B, 6" pin_num="39" pin_signal="PIO4_17/TRIG_IN9/FC2_P3/CT3_MAT1/FLEXIO0_D25/PLU_OUT5/SINC0_MBIT1/OPAMP1_INP1/ADC0_B6/OPAMP1_INN">
+                     <pin_features>
+                        <pin_feature name="identifier" value=""/>
+                     </pin_features>
+                  </pin>
+                  <pin peripheral="OPAMP1" signal="DP, 1" pin_num="39" pin_signal="PIO4_17/TRIG_IN9/FC2_P3/CT3_MAT1/FLEXIO0_D25/PLU_OUT5/SINC0_MBIT1/OPAMP1_INP1/ADC0_B6/OPAMP1_INN">
+                     <pin_features>
+                        <pin_feature name="identifier" value=""/>
+                     </pin_features>
+                  </pin>
+                  <pin peripheral="ADC0" signal="A, 18" pin_num="94" pin_signal="PIO1_2/TRIG_OUT0/FC3_P2/FC4_P6/CT1_MAT0/SCT0_IN6/FLEXIO0_D10/ENET0_MDC/SAI1_TXD0/CAN0_TXD/ADC0_A18/CMP2_IN0"/>
+                  <pin peripheral="CMP2" signal="IN, 0P" pin_num="94" pin_signal="PIO1_2/TRIG_OUT0/FC3_P2/FC4_P6/CT1_MAT0/SCT0_IN6/FLEXIO0_D10/ENET0_MDC/SAI1_TXD0/CAN0_TXD/ADC0_A18/CMP2_IN0"/>
+                  <pin peripheral="CMP2" signal="IN, 0N" pin_num="94" pin_signal="PIO1_2/TRIG_OUT0/FC3_P2/FC4_P6/CT1_MAT0/SCT0_IN6/FLEXIO0_D10/ENET0_MDC/SAI1_TXD0/CAN0_TXD/ADC0_A18/CMP2_IN0"/>
+                  <pin peripheral="GPIO1" signal="GPIO, 1" pin_num="93" pin_signal="PIO1_1/TRIG_IN1/FC3_P1/FC4_P5/CT_INP5/SCT0_OUT7/FLEXIO0_D9/SAI1_TX_FS/ADC0_A17/CMP1_IN0">
+                     <pin_features>
+                        <pin_feature name="direction" value="INPUT"/>
+                     </pin_features>
+                  </pin>
+               </pins>
+            </function>
+         </functions_list>
+      </pins>
+      <clocks name="Clocks" version="17.0" enabled="true" update_project_code="false">
+         <generated_project_files>
+            <file path="board/clock_config.c" update_enabled="true"/>
+            <file path="board/clock_config.h" update_enabled="true"/>
+         </generated_project_files>
+         <clocks_profile>
+            <processor_version>25.06.10</processor_version>
+         </clocks_profile>
+         <clock_configurations>
+            <clock_configuration name="BOARD_BootClockFRO12M" id_prefix="" prefix_user_defined="false">
+               <description></description>
+               <options/>
+               <dependencies/>
+               <clock_sources/>
+               <clock_outputs>
+                  <clock_output id="CLK_144M_clock.outFreq" value="144 MHz" locked="false" accuracy=""/>
+                  <clock_output id="CLK_48M_clock.outFreq" value="48 MHz" locked="false" accuracy=""/>
+                  <clock_output id="FRO_12M_clock.outFreq" value="12 MHz" locked="false" accuracy=""/>
+                  <clock_output id="MAIN_clock.outFreq" value="12 MHz" locked="false" accuracy=""/>
+                  <clock_output id="Slow_clock.outFreq" value="3 MHz" locked="false" accuracy=""/>
+                  <clock_output id="System_clock.outFreq" value="12 MHz" locked="false" accuracy=""/>
+                  <clock_output id="gdet_clock.outFreq" value="48 MHz" locked="false" accuracy=""/>
+                  <clock_output id="trng_clock.outFreq" value="48 MHz" locked="false" accuracy=""/>
+               </clock_outputs>
+               <clock_settings>
+                  <setting id="SCGMode" value="SIRC" locked="false"/>
+                  <setting id="SCG.SCSSEL.sel" value="SCG.SIRC" locked="false"/>
+                  <setting id="SCG_FIRCCSR_FIRCEN_CFG" value="Disabled" locked="false"/>
+                  <setting id="SYSCON.FREQMEREFCLKSEL.sel" value="SYSCON.evtg_out0a" locked="false"/>
+                  <setting id="SYSCON.FREQMETARGETCLKSEL.sel" value="SYSCON.evtg_out0a" locked="false"/>
+               </clock_settings>
+               <called_from_default_init>false</called_from_default_init>
+            </clock_configuration>
+            <clock_configuration name="BOARD_BootClockFROHF48M" id_prefix="" prefix_user_defined="false">
+               <description></description>
+               <options/>
+               <dependencies/>
+               <clock_sources/>
+               <clock_outputs>
+                  <clock_output id="CLK_144M_clock.outFreq" value="144 MHz" locked="false" accuracy=""/>
+                  <clock_output id="CLK_48M_clock.outFreq" value="48 MHz" locked="false" accuracy=""/>
+                  <clock_output id="FRO_12M_clock.outFreq" value="12 MHz" locked="false" accuracy=""/>
+                  <clock_output id="FRO_HF_clock.outFreq" value="48 MHz" locked="false" accuracy=""/>
+                  <clock_output id="MAIN_clock.outFreq" value="48 MHz" locked="false" accuracy=""/>
+                  <clock_output id="Slow_clock.outFreq" value="12 MHz" locked="false" accuracy=""/>
+                  <clock_output id="System_clock.outFreq" value="48 MHz" locked="false" accuracy=""/>
+                  <clock_output id="gdet_clock.outFreq" value="48 MHz" locked="false" accuracy=""/>
+                  <clock_output id="trng_clock.outFreq" value="48 MHz" locked="false" accuracy=""/>
+               </clock_outputs>
+               <clock_settings>
+                  <setting id="SYSCON.FLEXSPICLKSEL.sel" value="NO_CLOCK" locked="false"/>
+                  <setting id="SYSCON.FREQMEREFCLKSEL.sel" value="SYSCON.evtg_out0a" locked="false"/>
+                  <setting id="SYSCON.FREQMETARGETCLKSEL.sel" value="SYSCON.evtg_out0a" locked="false"/>
+               </clock_settings>
+               <called_from_default_init>false</called_from_default_init>
+            </clock_configuration>
+            <clock_configuration name="BOARD_BootClockFROHF144M" id_prefix="" prefix_user_defined="false">
+               <description></description>
+               <options/>
+               <dependencies/>
+               <clock_sources>
+                  <clock_source id="SCG.FIRC.outFreq" value="144 MHz" locked="false" enabled="false"/>
+               </clock_sources>
+               <clock_outputs>
+                  <clock_output id="CLK_144M_clock.outFreq" value="144 MHz" locked="false" accuracy=""/>
+                  <clock_output id="CLK_48M_clock.outFreq" value="48 MHz" locked="false" accuracy=""/>
+                  <clock_output id="FRO_12M_clock.outFreq" value="12 MHz" locked="false" accuracy=""/>
+                  <clock_output id="FRO_HF_clock.outFreq" value="144 MHz" locked="false" accuracy=""/>
+                  <clock_output id="MAIN_clock.outFreq" value="144 MHz" locked="false" accuracy=""/>
+                  <clock_output id="Slow_clock.outFreq" value="36 MHz" locked="false" accuracy=""/>
+                  <clock_output id="System_clock.outFreq" value="144 MHz" locked="false" accuracy=""/>
+                  <clock_output id="gdet_clock.outFreq" value="48 MHz" locked="false" accuracy=""/>
+                  <clock_output id="trng_clock.outFreq" value="48 MHz" locked="false" accuracy=""/>
+               </clock_outputs>
+               <clock_settings>
+                  <setting id="RunPowerMode" value="OD" locked="false"/>
+                  <setting id="SYSCON.AHBCLKDIV.scale" value="1" locked="true"/>
+                  <setting id="SYSCON.FLEXSPICLKSEL.sel" value="NO_CLOCK" locked="false"/>
+                  <setting id="SYSCON.FREQMEREFCLKSEL.sel" value="SYSCON.evtg_out0a" locked="false"/>
+                  <setting id="SYSCON.FREQMETARGETCLKSEL.sel" value="SYSCON.evtg_out0a" locked="false"/>
+               </clock_settings>
+               <called_from_default_init>false</called_from_default_init>
+            </clock_configuration>
+            <clock_configuration name="BOARD_BootClockPLL150M" id_prefix="" prefix_user_defined="false">
+               <description></description>
+               <options/>
+               <dependencies/>
+               <clock_sources/>
+               <clock_outputs>
+                  <clock_output id="ADC0_clock.outFreq" value="48 MHz" locked="false" accuracy=""/>
+                  <clock_output id="ADC1_clock.outFreq" value="48 MHz" locked="false" accuracy=""/>
+                  <clock_output id="CLK_144M_clock.outFreq" value="144 MHz" locked="false" accuracy=""/>
+                  <clock_output id="CLK_1M_clock.outFreq" value="1 MHz" locked="true" accuracy="0.001"/>
+                  <clock_output id="CLK_48M_clock.outFreq" value="48 MHz" locked="false" accuracy=""/>
+                  <clock_output id="CMP0FDIV_clock.outFreq" value="24 MHz" locked="false" accuracy=""/>
+                  <clock_output id="CMP1FDIV_clock.outFreq" value="24 MHz" locked="false" accuracy=""/>
+                  <clock_output id="CMP2FDIV_clock.outFreq" value="24 MHz" locked="false" accuracy=""/>
+                  <clock_output id="CTIMER3_clock.outFreq" value="12 MHz" locked="false" accuracy=""/>
+                  <clock_output id="FRO_12M_clock.outFreq" value="12 MHz" locked="false" accuracy=""/>
+                  <clock_output id="FRO_HF_clock.outFreq" value="48 MHz" locked="false" accuracy=""/>
+                  <clock_output id="MAIN_clock.outFreq" value="150 MHz" locked="false" accuracy=""/>
+                  <clock_output id="PLL0_CLK_clock.outFreq" value="150 MHz" locked="false" accuracy=""/>
+                  <clock_output id="Slow_clock.outFreq" value="37.5 MHz" locked="false" accuracy=""/>
+                  <clock_output id="System_clock.outFreq" value="150 MHz" locked="false" accuracy=""/>
+                  <clock_output id="WDT0_clock.outFreq" value="1 MHz" locked="true" accuracy="0.001"/>
+                  <clock_output id="gdet_clock.outFreq" value="48 MHz" locked="false" accuracy=""/>
+                  <clock_output id="trng_clock.outFreq" value="48 MHz" locked="false" accuracy=""/>
+               </clock_outputs>
+               <clock_settings>
+                  <setting id="PLL0_Mode" value="Normal" locked="false"/>
+                  <setting id="RunPowerMode" value="OD" locked="false"/>
+                  <setting id="SCGMode" value="PLL0" locked="false"/>
+                  <setting id="ADC0CLKDIV_HALT" value="Enable" locked="false"/>
+                  <setting id="ADC1CLKDIV_HALT" value="Enable" locked="false"/>
+                  <setting id="CMP0FCLKDIV_HALT" value="Enable" locked="false"/>
+                  <setting id="CMP1FCLKDIV_HALT" value="Enable" locked="false"/>
+                  <setting id="CMP2FCLKDIV_HALT" value="Enable" locked="false"/>
+                  <setting id="CTIMER3CLKDIV_HALT" value="Enable" locked="false"/>
+                  <setting id="SCG.PLL0M_MULT.scale" value="50" locked="true"/>
+                  <setting id="SCG.PLL0SRCSEL.sel" value="SCG.FIRC_48M" locked="false"/>
+                  <setting id="SCG.PLL0_NDIV.scale" value="8" locked="true"/>
+                  <setting id="SCG.SCSSEL.sel" value="SCG.PLL0_CLK" locked="false"/>
+                  <setting id="SYSCON.ADC0CLKSEL.sel" value="SCG.FRO_HF" locked="false"/>
+                  <setting id="SYSCON.ADC1CLKSEL.sel" value="SCG.FRO_HF" locked="false"/>
+                  <setting id="SYSCON.CMP0FCLKDIV.scale" value="2" locked="true"/>
+                  <setting id="SYSCON.CMP0FCLKSEL.sel" value="SCG.FRO_HF" locked="false"/>
+                  <setting id="SYSCON.CMP1FCLKDIV.scale" value="2" locked="false"/>
+                  <setting id="SYSCON.CMP1FCLKSEL.sel" value="SCG.FRO_HF" locked="false"/>
+                  <setting id="SYSCON.CMP2FCLKDIV.scale" value="2" locked="false"/>
+                  <setting id="SYSCON.CMP2FCLKSEL.sel" value="SCG.FRO_HF" locked="false"/>
+                  <setting id="SYSCON.CTIMERCLKSEL3.sel" value="SCG.FRO_12M" locked="false"/>
+                  <setting id="SYSCON.FLEXSPICLKSEL.sel" value="NO_CLOCK" locked="false"/>
+                  <setting id="SYSCON.FREQMEREFCLKSEL.sel" value="SYSCON.evtg_out0a" locked="false"/>
+                  <setting id="SYSCON.FREQMETARGETCLKSEL.sel" value="SYSCON.evtg_out0a" locked="false"/>
+                  <setting id="SYSCON_CLOCK_CTRL_FRO1MHZ_CLK_ENA_CFG" value="Enabled" locked="false"/>
+                  <setting id="WDT0CLKDIV_HALT" value="Enable" locked="false"/>
+               </clock_settings>
+               <called_from_default_init>true</called_from_default_init>
+            </clock_configuration>
+            <clock_configuration name="BOARD_BootClockPLL100M" id_prefix="" prefix_user_defined="false">
+               <description></description>
+               <options/>
+               <dependencies>
+                  <dependency resourceType="PeripheralUnifiedSignal" resourceId="SCG0.EXTAL" description="&apos;EXTAL&apos; (Pins tool id: SCG0.EXTAL, Clocks tool id: SCG.EXTAL) needs to be routed" problem_level="1" source="Clocks:BOARD_BootClockPLL100M">
+                     <feature name="routed" evaluation="">
+                        <data>true</data>
+                     </feature>
+                  </dependency>
+                  <dependency resourceType="PeripheralUnifiedSignal" resourceId="SCG0.XTAL" description="&apos;XTAL&apos; (Pins tool id: SCG0.XTAL, Clocks tool id: SCG.XTAL) needs to be routed" problem_level="1" source="Clocks:BOARD_BootClockPLL100M">
+                     <feature name="routed" evaluation="">
+                        <data>true</data>
+                     </feature>
+                  </dependency>
+               </dependencies>
+               <clock_sources>
+                  <clock_source id="SCG.SOSC.outFreq" value="24 MHz" locked="false" enabled="true"/>
+               </clock_sources>
+               <clock_outputs>
+                  <clock_output id="CLK_144M_clock.outFreq" value="144 MHz" locked="false" accuracy=""/>
+                  <clock_output id="CLK_48M_clock.outFreq" value="48 MHz" locked="false" accuracy=""/>
+                  <clock_output id="CLK_IN_clock.outFreq" value="24 MHz" locked="false" accuracy=""/>
+                  <clock_output id="FRO_12M_clock.outFreq" value="12 MHz" locked="false" accuracy=""/>
+                  <clock_output id="MAIN_clock.outFreq" value="100 MHz" locked="false" accuracy=""/>
+                  <clock_output id="PLL1_CLK_clock.outFreq" value="100 MHz" locked="false" accuracy=""/>
+                  <clock_output id="Slow_clock.outFreq" value="25 MHz" locked="false" accuracy=""/>
+                  <clock_output id="System_clock.outFreq" value="100 MHz" locked="false" accuracy=""/>
+                  <clock_output id="gdet_clock.outFreq" value="48 MHz" locked="false" accuracy=""/>
+                  <clock_output id="trng_clock.outFreq" value="48 MHz" locked="false" accuracy=""/>
+               </clock_outputs>
+               <clock_settings>
+                  <setting id="PLL1_Mode" value="Normal" locked="false"/>
+                  <setting id="RunPowerMode" value="SD" locked="false"/>
+                  <setting id="SCGMode" value="PLL1" locked="false"/>
+                  <setting id="SCG.PLL1M_MULT.scale" value="100" locked="true"/>
+                  <setting id="SCG.PLL1_NDIV.scale" value="6" locked="true"/>
+                  <setting id="SCG.PLL1_PDIV.scale" value="4" locked="true"/>
+                  <setting id="SCG.SCSSEL.sel" value="SCG.PLL1_CLK" locked="false"/>
+                  <setting id="SCG_FIRCCSR_FIRCEN_CFG" value="Disabled" locked="false"/>
+                  <setting id="SCG_SOSCCSR_ERFES_SEL" value="CryOsc" locked="false"/>
+                  <setting id="SCG_SOSCCSR_SOSCEN_CFG" value="Enabled" locked="false"/>
+                  <setting id="SYSCON.FREQMEREFCLKSEL.sel" value="SYSCON.evtg_out0a" locked="false"/>
+                  <setting id="SYSCON.FREQMETARGETCLKSEL.sel" value="SYSCON.evtg_out0a" locked="false"/>
+               </clock_settings>
+               <called_from_default_init>false</called_from_default_init>
+            </clock_configuration>
+         </clock_configurations>
+      </clocks>
+      <dcdx name="DCDx" version="4.0" enabled="false" update_project_code="true">
+         <generated_project_files/>
+         <dcdx_profile>
+            <processor_version>N/A</processor_version>
+         </dcdx_profile>
+         <dcdx_configurations/>
+      </dcdx>
+      <periphs name="Peripherals" version="15.0" enabled="false" update_project_code="true">
+         <generated_project_files/>
+         <peripherals_profile>
+            <processor_version>N/A</processor_version>
+         </peripherals_profile>
+         <functional_groups/>
+         <components/>
+      </periphs>
+      <tee name="TEE" version="8.0" enabled="true" update_project_code="true">
+         <generated_project_files>
+            <file path="source/tzm_config.c" update_enabled="true"/>
+            <file path="source/tzm_config.h" update_enabled="true"/>
+         </generated_project_files>
+         <tee_profile>
+            <processor_version>25.06.10</processor_version>
+            <tool_options>
+               <option id="_output_type_" value="c_code"/>
+               <option id="_legacy_source_names_" value="yes"/>
+               <option id="_resilient_code_reg_writes_" value="no"/>
+            </tool_options>
+         </tee_profile>
+         <functional_group name="BOARD_InitTEE" called_from_default_init="true" id_prefix="BOARD_INITTEE_" prefix_user_defined="false">
+            <description></description>
+            <options/>
+            <ahbsc_rwx>
+               <relative_region start="0" size="393216" security="s_priv" memory="PROGRAM_FLASH0"/>
+               <relative_region start="393216" size="32768" security="ns_user" memory="PROGRAM_FLASH0"/>
+               <relative_region start="425984" size="32768" security="s_priv" memory="PROGRAM_FLASH0"/>
+               <relative_region start="458752" size="589824" security="ns_user" memory="PROGRAM_FLASH0"/>
+               <relative_region start="0" size="1048576" security="ns_user" memory="PROGRAM_FLASH1"/>
+               <relative_region start="0" size="65536" security="s_priv" memory="FlashBank_IFR0"/>
+               <relative_region start="0" size="16384" security="s_priv" memory="FlashBank_IFR1"/>
+               <relative_region start="0" size="262144" security="s_priv" memory="BootROM"/>
+               <relative_region start="0" size="98304" security="ns_user" memory="SRAMX"/>
+               <relative_region start="0" size="32768" security="ns_user" memory="SRAMA"/>
+               <relative_region start="0" size="32768" security="s_user" memory="SRAMB"/>
+               <relative_region start="0" size="65536" security="ns_user" memory="SRAMC"/>
+               <relative_region start="0" size="65536" security="ns_user" memory="SRAMD"/>
+               <relative_region start="0" size="65536" security="ns_user" memory="SRAME"/>
+               <relative_region start="0" size="49152" security="ns_user" memory="SRAMF"/>
+               <relative_region start="49152" size="16384" security="s_priv" memory="SRAMF"/>
+               <relative_region start="0" size="65536" security="s_priv" memory="SRAMG"/>
+               <relative_region start="0" size="32768" security="s_priv" memory="SRAMH"/>
+               <relative_region start="0" size="268435456" security="ns_user" memory="FlexSPI0_0"/>
+               <relative_region start="0" size="268435456" security="ns_user" memory="FlexSPI0_1"/>
+               <masters>
+                  <master id="COOLFLUXI" security="ns_user"/>
+                  <master id="CPU1" security="s_priv"/>
+                  <master id="DMA3_0" security="s_user"/>
+                  <master id="DMA3_1" security="ns_user"/>
+                  <master id="ETHERNET" security="ns_user"/>
+                  <master id="NPUO" security="ns_user"/>
+                  <master id="PKC" security="ns_user"/>
+                  <master id="PQ" security="ns_user"/>
+                  <master id="SMARTDMA" security="s_priv"/>
+                  <master id="USB_FS" security="ns_user"/>
+               </masters>
+               <peripherals>
+                  <peripheral id="ADC0" security="s_user"/>
+                  <peripheral id="ADC1" security="s_user"/>
+                  <peripheral id="AHBSC" security="ns_user"/>
+                  <peripheral id="AHBSC_ALIAS1" security="ns_user"/>
+                  <peripheral id="AHBSC_ALIAS2" security="ns_user"/>
+                  <peripheral id="AHBSC_ALIAS3" security="ns_user"/>
+                  <peripheral id="BSP32_0" security="ns_user"/>
+                  <peripheral id="CACHE64_POLSEL0" security="ns_user"/>
+                  <peripheral id="CAN0_RULE0" security="ns_user"/>
+                  <peripheral id="CAN0_RULE1" security="ns_user"/>
+                  <peripheral id="CAN0_RULE2" security="ns_user"/>
+                  <peripheral id="CAN0_RULE3" security="ns_user"/>
+                  <peripheral id="CAN1_RULE0" security="ns_user"/>
+                  <peripheral id="CAN1_RULE1" security="ns_user"/>
+                  <peripheral id="CAN1_RULE2" security="ns_user"/>
+                  <peripheral id="CAN1_RULE3" security="ns_user"/>
+                  <peripheral id="CDOG0" security="ns_user"/>
+                  <peripheral id="CDOG1" security="ns_user"/>
+                  <peripheral id="CMP0" security="ns_user"/>
+                  <peripheral id="CMP1" security="s_user"/>
+                  <peripheral id="CMP2" security="s_user"/>
+                  <peripheral id="CMX_PERFMON0" security="ns_user"/>
+                  <peripheral id="CMX_PERFMON1" security="ns_user"/>
+                  <peripheral id="CRC0" security="s_user"/>
+                  <peripheral id="CTIMER0" security="ns_user"/>
+                  <peripheral id="CTIMER1" security="ns_user"/>
+                  <peripheral id="CTIMER2" security="ns_user"/>
+                  <peripheral id="CTIMER3" security="ns_user"/>
+                  <peripheral id="CTIMER4" security="ns_user"/>
+                  <peripheral id="DAC0" security="ns_user"/>
+                  <peripheral id="DAC1" security="ns_user"/>
+                  <peripheral id="DAC2" security="ns_user"/>
+                  <peripheral id="DM0" security="ns_user"/>
+                  <peripheral id="DMA0_MP" security="ns_user"/>
+                  <peripheral id="DMA0_TEE_ALIAS0" security="ns_user"/>
+                  <peripheral id="DMA0_TEE_ALIAS1" security="ns_user"/>
+                  <peripheral id="DMA0_TEE_ALIAS10" security="ns_user"/>
+                  <peripheral id="DMA0_TEE_ALIAS11" security="ns_user"/>
+                  <peripheral id="DMA0_TEE_ALIAS12" security="ns_user"/>
+                  <peripheral id="DMA0_TEE_ALIAS13" security="ns_user"/>
+                  <peripheral id="DMA0_TEE_ALIAS14" security="ns_user"/>
+                  <peripheral id="DMA0_TEE_ALIAS15" security="ns_user"/>
+                  <peripheral id="DMA0_TEE_ALIAS2" security="ns_user"/>
+                  <peripheral id="DMA0_TEE_ALIAS3" security="ns_user"/>
+                  <peripheral id="DMA0_TEE_ALIAS4" security="ns_user"/>
+                  <peripheral id="DMA0_TEE_ALIAS5" security="ns_user"/>
+                  <peripheral id="DMA0_TEE_ALIAS6" security="ns_user"/>
+                  <peripheral id="DMA0_TEE_ALIAS7" security="ns_user"/>
+                  <peripheral id="DMA0_TEE_ALIAS8" security="ns_user"/>
+                  <peripheral id="DMA0_TEE_ALIAS9" security="ns_user"/>
+                  <peripheral id="DMA1_MP" security="ns_user"/>
+                  <peripheral id="DMA1_TEE_ALIAS0" security="ns_user"/>
+                  <peripheral id="DMA1_TEE_ALIAS1" security="ns_user"/>
+                  <peripheral id="DMA1_TEE_ALIAS10" security="ns_user"/>
+                  <peripheral id="DMA1_TEE_ALIAS11" security="ns_user"/>
+                  <peripheral id="DMA1_TEE_ALIAS12" security="ns_user"/>
+                  <peripheral id="DMA1_TEE_ALIAS13" security="ns_user"/>
+                  <peripheral id="DMA1_TEE_ALIAS14" security="ns_user"/>
+                  <peripheral id="DMA1_TEE_ALIAS15" security="ns_user"/>
+                  <peripheral id="DMA1_TEE_ALIAS2" security="ns_user"/>
+                  <peripheral id="DMA1_TEE_ALIAS3" security="ns_user"/>
+                  <peripheral id="DMA1_TEE_ALIAS4" security="ns_user"/>
+                  <peripheral id="DMA1_TEE_ALIAS5" security="ns_user"/>
+                  <peripheral id="DMA1_TEE_ALIAS6" security="ns_user"/>
+                  <peripheral id="DMA1_TEE_ALIAS7" security="ns_user"/>
+                  <peripheral id="DMA1_TEE_ALIAS8" security="ns_user"/>
+                  <peripheral id="DMA1_TEE_ALIAS9" security="ns_user"/>
+                  <peripheral id="EIM0" security="s_user"/>
+                  <peripheral id="ELS" security="ns_user"/>
+                  <peripheral id="ELS_ALIAS1" security="ns_user"/>
+                  <peripheral id="ELS_ALIAS2" security="ns_user"/>
+                  <peripheral id="ELS_ALIAS3" security="ns_user"/>
+                  <peripheral id="ENET0" security="ns_user"/>
+                  <peripheral id="ERM0" security="s_user"/>
+                  <peripheral id="EVTG0" security="ns_user"/>
+                  <peripheral id="EWM0" security="ns_user"/>
+                  <peripheral id="FLEXIO0" security="ns_user"/>
+                  <peripheral id="FLEXSPI0" security="ns_user"/>
+                  <peripheral id="FMU0" security="ns_user"/>
+                  <peripheral id="FREQME0" security="s_user"/>
+                  <peripheral id="GDET1" security="ns_user"/>
+                  <peripheral id="GPIO0" security="ns_user"/>
+                  <peripheral id="GPIO0_ALIAS1" security="ns_user"/>
+                  <peripheral id="GPIO1" security="ns_user"/>
+                  <peripheral id="GPIO1_ALIAS1" security="ns_user"/>
+                  <peripheral id="GPIO2" security="ns_user"/>
+                  <peripheral id="GPIO2_ALIAS1" security="ns_user"/>
+                  <peripheral id="GPIO3" security="ns_user"/>
+                  <peripheral id="GPIO3_ALIAS1" security="ns_user"/>
+                  <peripheral id="GPIO4" security="ns_user"/>
+                  <peripheral id="GPIO4_ALIAS1" security="ns_user"/>
+                  <peripheral id="GPIO5" security="ns_user"/>
+                  <peripheral id="GPIO5_ALIAS1" security="ns_user"/>
+                  <peripheral id="I3C0" security="ns_user"/>
+                  <peripheral id="I3C1" security="ns_user"/>
+                  <peripheral id="INPUTMUX0" security="ns_user"/>
+                  <peripheral id="INTM0" security="s_user"/>
+                  <peripheral id="ITRC0" security="s_user"/>
+                  <peripheral id="LPTMR0" security="ns_user"/>
+                  <peripheral id="LPTMR1" security="s_user"/>
+                  <peripheral id="LP_FLEXCOMM0" security="ns_user"/>
+                  <peripheral id="LP_FLEXCOMM1" security="ns_user"/>
+                  <peripheral id="LP_FLEXCOMM2" security="ns_user"/>
+                  <peripheral id="LP_FLEXCOMM3" security="ns_user"/>
+                  <peripheral id="LP_FLEXCOMM4" security="ns_user"/>
+                  <peripheral id="LP_FLEXCOMM5" security="ns_user"/>
+                  <peripheral id="LP_FLEXCOMM6" security="ns_user"/>
+                  <peripheral id="LP_FLEXCOMM7" security="ns_user"/>
+                  <peripheral id="LP_FLEXCOMM8" security="ns_user"/>
+                  <peripheral id="LP_FLEXCOMM9" security="ns_user"/>
+                  <peripheral id="MAILBOX" security="ns_user"/>
+                  <peripheral id="MBC" security="ns_user"/>
+                  <peripheral id="MRT0" security="ns_user"/>
+                  <peripheral id="NPU" security="ns_user"/>
+                  <peripheral id="NPX0" security="ns_user"/>
+                  <peripheral id="OPAMP0" security="s_user"/>
+                  <peripheral id="OPAMP1" security="s_user"/>
+                  <peripheral id="OPAMP2" security="s_user"/>
+                  <peripheral id="OSTIMER0" security="ns_user"/>
+                  <peripheral id="OTPC0" security="ns_user"/>
+                  <peripheral id="PINT0" security="ns_user"/>
+                  <peripheral id="PKC0" security="ns_user"/>
+                  <peripheral id="PKC_RAM" security="ns_user"/>
+                  <peripheral id="PLU0" security="ns_user"/>
+                  <peripheral id="PORT0" security="ns_user"/>
+                  <peripheral id="PORT1" security="ns_user"/>
+                  <peripheral id="PORT2" security="ns_user"/>
+                  <peripheral id="PORT3" security="ns_user"/>
+                  <peripheral id="PORT4" security="ns_user"/>
+                  <peripheral id="PORT5" security="ns_user"/>
+                  <peripheral id="POWERQUAD" security="ns_user"/>
+                  <peripheral id="PUF" security="ns_user"/>
+                  <peripheral id="PUF_ALIAS1" security="ns_user"/>
+                  <peripheral id="PUF_ALIAS2" security="ns_user"/>
+                  <peripheral id="PUF_ALIAS3" security="ns_user"/>
+                  <peripheral id="PWM0" security="s_user"/>
+                  <peripheral id="PWM1" security="s_user"/>
+                  <peripheral id="QDC0" security="ns_user"/>
+                  <peripheral id="QDC1" security="ns_user"/>
+                  <peripheral id="RTC0" security="ns_user"/>
+                  <peripheral id="SAI0" security="ns_user"/>
+                  <peripheral id="SAI1" security="ns_user"/>
+                  <peripheral id="SCG0" security="ns_user"/>
+                  <peripheral id="SCT0" security="ns_user"/>
+                  <peripheral id="SEMA42_0" security="ns_user"/>
+                  <peripheral id="SFA" security="ns_user"/>
+                  <peripheral id="SINC0" security="ns_user"/>
+                  <peripheral id="SMARTDMA0" security="s_priv"/>
+                  <peripheral id="SPC0" security="ns_user"/>
+                  <peripheral id="SYSCON0" security="s_priv"/>
+                  <peripheral id="TDET0" security="ns_user"/>
+                  <peripheral id="TRO0" security="ns_user"/>
+                  <peripheral id="USBDCD0" security="ns_user"/>
+                  <peripheral id="USBFS0" security="ns_user"/>
+                  <peripheral id="USB_RAM" security="ns_user"/>
+                  <peripheral id="UTICK0" security="ns_user"/>
+                  <peripheral id="VBAT0" security="ns_user"/>
+                  <peripheral id="VREF0" security="ns_user"/>
+                  <peripheral id="WUU0" security="ns_user"/>
+                  <peripheral id="WWDT0" security="s_user"/>
+                  <peripheral id="WWDT1" security="ns_user"/>
+               </peripherals>
+               <interrupts>
+                  <masking>
+                     <interrupt id="ADC0_IRQn" masked="Non-masked"/>
+                     <interrupt id="ADC1_IRQn" masked="Non-masked"/>
+                     <interrupt id="BSP32_IRQn" masked="Non-masked"/>
+                     <interrupt id="CAN0_IRQn" masked="Non-masked"/>
+                     <interrupt id="CAN1_IRQn" masked="Non-masked"/>
+                     <interrupt id="CDOG0_IRQn" masked="Non-masked"/>
+                     <interrupt id="CDOG1_IRQn" masked="Non-masked"/>
+                     <interrupt id="CMC0_IRQn" masked="Non-masked"/>
+                     <interrupt id="CTI0_IRQn" masked="Non-masked"/>
+                     <interrupt id="CTIMER0_IRQn" masked="Non-masked"/>
+                     <interrupt id="CTIMER1_IRQn" masked="Non-masked"/>
+                     <interrupt id="CTIMER2_IRQn" masked="Non-masked"/>
+                     <interrupt id="CTIMER3_IRQn" masked="Non-masked"/>
+                     <interrupt id="CTIMER4_IRQn" masked="Non-masked"/>
+                     <interrupt id="DAC0_IRQn" masked="Non-masked"/>
+                     <interrupt id="DAC1_IRQn" masked="Non-masked"/>
+                     <interrupt id="DAC2_IRQn" masked="Non-masked"/>
+                     <interrupt id="EDMA_0_CH0_IRQn" masked="Non-masked"/>
+                     <interrupt id="EDMA_0_CH10_IRQn" masked="Non-masked"/>
+                     <interrupt id="EDMA_0_CH11_IRQn" masked="Non-masked"/>
+                     <interrupt id="EDMA_0_CH12_IRQn" masked="Non-masked"/>
+                     <interrupt id="EDMA_0_CH13_IRQn" masked="Non-masked"/>
+                     <interrupt id="EDMA_0_CH14_IRQn" masked="Non-masked"/>
+                     <interrupt id="EDMA_0_CH15_IRQn" masked="Non-masked"/>
+                     <interrupt id="EDMA_0_CH1_IRQn" masked="Non-masked"/>
+                     <interrupt id="EDMA_0_CH2_IRQn" masked="Non-masked"/>
+                     <interrupt id="EDMA_0_CH3_IRQn" masked="Non-masked"/>
+                     <interrupt id="EDMA_0_CH4_IRQn" masked="Non-masked"/>
+                     <interrupt id="EDMA_0_CH5_IRQn" masked="Non-masked"/>
+                     <interrupt id="EDMA_0_CH6_IRQn" masked="Non-masked"/>
+                     <interrupt id="EDMA_0_CH7_IRQn" masked="Non-masked"/>
+                     <interrupt id="EDMA_0_CH8_IRQn" masked="Non-masked"/>
+                     <interrupt id="EDMA_0_CH9_IRQn" masked="Non-masked"/>
+                     <interrupt id="EDMA_1_CH0_IRQn" masked="Non-masked"/>
+                     <interrupt id="EDMA_1_CH10_IRQn" masked="Non-masked"/>
+                     <interrupt id="EDMA_1_CH11_IRQn" masked="Non-masked"/>
+                     <interrupt id="EDMA_1_CH12_IRQn" masked="Non-masked"/>
+                     <interrupt id="EDMA_1_CH13_IRQn" masked="Non-masked"/>
+                     <interrupt id="EDMA_1_CH14_IRQn" masked="Non-masked"/>
+                     <interrupt id="EDMA_1_CH153_IRQn" masked="Non-masked"/>
+                     <interrupt id="EDMA_1_CH1_IRQn" masked="Non-masked"/>
+                     <interrupt id="EDMA_1_CH2_IRQn" masked="Non-masked"/>
+                     <interrupt id="EDMA_1_CH3_IRQn" masked="Non-masked"/>
+                     <interrupt id="EDMA_1_CH4_IRQn" masked="Non-masked"/>
+                     <interrupt id="EDMA_1_CH5_IRQn" masked="Non-masked"/>
+                     <interrupt id="EDMA_1_CH6_IRQn" masked="Non-masked"/>
+                     <interrupt id="EDMA_1_CH7_IRQn" masked="Non-masked"/>
+                     <interrupt id="EDMA_1_CH8_IRQn" masked="Non-masked"/>
+                     <interrupt id="EDMA_1_CH9_IRQn" masked="Non-masked"/>
+                     <interrupt id="ELS_ERR_IRQn" masked="Non-masked"/>
+                     <interrupt id="ELS_IRQn" masked="Non-masked"/>
+                     <interrupt id="ERM_MULTI_BIT_ERROR_IRQn" masked="Non-masked"/>
+                     <interrupt id="ERM_SINGLE_BIT_ERROR_IRQn" masked="Non-masked"/>
+                     <interrupt id="ETB0_IRQn" masked="Non-masked"/>
+                     <interrupt id="ETHERNET_IRQn" masked="Non-masked"/>
+                     <interrupt id="ETHERNET_MACLP_IRQn" masked="Non-masked"/>
+                     <interrupt id="ETHERNET_PMT_IRQn" masked="Non-masked"/>
+                     <interrupt id="EWM0_IRQn" masked="Non-masked"/>
+                     <interrupt id="FLEXIO_IRQn" masked="Non-masked"/>
+                     <interrupt id="FLEXPWM0_FAULT_IRQn" masked="Non-masked"/>
+                     <interrupt id="FLEXPWM0_RELOAD_ERROR_IRQn" masked="Non-masked"/>
+                     <interrupt id="FLEXPWM0_SUBMODULE0_IRQn" masked="Non-masked"/>
+                     <interrupt id="FLEXPWM0_SUBMODULE1_IRQn" masked="Non-masked"/>
+                     <interrupt id="FLEXPWM0_SUBMODULE2_IRQn" masked="Non-masked"/>
+                     <interrupt id="FLEXPWM0_SUBMODULE3_IRQn" masked="Non-masked"/>
+                     <interrupt id="FLEXPWM1_FAULT_IRQn" masked="Non-masked"/>
+                     <interrupt id="FLEXPWM1_RELOAD_ERROR_IRQn" masked="Non-masked"/>
+                     <interrupt id="FLEXPWM1_SUBMODULE0_IRQn" masked="Non-masked"/>
+                     <interrupt id="FLEXPWM1_SUBMODULE1_IRQn" masked="Non-masked"/>
+                     <interrupt id="FLEXPWM1_SUBMODULE2_IRQn" masked="Non-masked"/>
+                     <interrupt id="FLEXPWM1_SUBMODULE3_IRQn" masked="Non-masked"/>
+                     <interrupt id="FLEXSPI0_IRQn" masked="Non-masked"/>
+                     <interrupt id="FMU0_IRQn" masked="Non-masked"/>
+                     <interrupt id="Freqme_IRQn" masked="Non-masked"/>
+                     <interrupt id="GDET_IRQn" masked="Non-masked"/>
+                     <interrupt id="GPIO00_IRQn" masked="Non-masked"/>
+                     <interrupt id="GPIO01_IRQn" masked="Non-masked"/>
+                     <interrupt id="GPIO10_IRQn" masked="Non-masked"/>
+                     <interrupt id="GPIO11_IRQn" masked="Non-masked"/>
+                     <interrupt id="GPIO20_IRQn" masked="Non-masked"/>
+                     <interrupt id="GPIO21_IRQn" masked="Non-masked"/>
+                     <interrupt id="GPIO30_IRQn" masked="Non-masked"/>
+                     <interrupt id="GPIO31_IRQn" masked="Non-masked"/>
+                     <interrupt id="GPIO40_IRQn" masked="Non-masked"/>
+                     <interrupt id="GPIO41_IRQn" masked="Non-masked"/>
+                     <interrupt id="GPIO50_IRQn" masked="Non-masked"/>
+                     <interrupt id="GPIO51_IRQn" masked="Non-masked"/>
+                     <interrupt id="HSCMP0_IRQn" masked="Non-masked"/>
+                     <interrupt id="HSCMP1_IRQn" masked="Non-masked"/>
+                     <interrupt id="HSCMP2_IRQn" masked="Non-masked"/>
+                     <interrupt id="I3C0_IRQn" masked="Non-masked"/>
+                     <interrupt id="I3C1_IRQn" masked="Non-masked"/>
+                     <interrupt id="ITRC0_IRQn" masked="Non-masked"/>
+                     <interrupt id="LPTMR0_IRQn" masked="Non-masked"/>
+                     <interrupt id="LPTMR1_IRQn" masked="Non-masked"/>
+                     <interrupt id="LP_FLEXCOMM0_IRQn" masked="Non-masked"/>
+                     <interrupt id="LP_FLEXCOMM1_IRQn" masked="Non-masked"/>
+                     <interrupt id="LP_FLEXCOMM2_IRQn" masked="Non-masked"/>
+                     <interrupt id="LP_FLEXCOMM3_IRQn" masked="Non-masked"/>
+                     <interrupt id="LP_FLEXCOMM4_IRQn" masked="Non-masked"/>
+                     <interrupt id="LP_FLEXCOMM5_IRQn" masked="Non-masked"/>
+                     <interrupt id="LP_FLEXCOMM6_IRQn" masked="Non-masked"/>
+                     <interrupt id="LP_FLEXCOMM7_IRQn" masked="Non-masked"/>
+                     <interrupt id="LP_FLEXCOMM8_IRQn" masked="Non-masked"/>
+                     <interrupt id="LP_FLEXCOMM9_IRQn" masked="Non-masked"/>
+                     <interrupt id="MAILBOX_IRQn" masked="Non-masked"/>
+                     <interrupt id="MRT0_IRQn" masked="Non-masked"/>
+                     <interrupt id="NPU_IRQn" masked="Non-masked"/>
+                     <interrupt id="OR_IRQn" masked="Non-masked"/>
+                     <interrupt id="OS_EVENT_IRQn" masked="Non-masked"/>
+                     <interrupt id="PINT0_IRQn" masked="Non-masked"/>
+                     <interrupt id="PKC_ERR_IRQn" masked="Non-masked"/>
+                     <interrupt id="PKC_IRQn" masked="Non-masked"/>
+                     <interrupt id="PLU_IRQn" masked="Non-masked"/>
+                     <interrupt id="PORT_EFT_IRQn" masked="Non-masked"/>
+                     <interrupt id="PQ_IRQn" masked="Non-masked"/>
+                     <interrupt id="PUF_IRQn" masked="Non-masked"/>
+                     <interrupt id="QDC0_COMPARE_IRQn" masked="Non-masked"/>
+                     <interrupt id="QDC0_HOME_IRQn" masked="Non-masked"/>
+                     <interrupt id="QDC0_IDX_IRQn" masked="Non-masked"/>
+                     <interrupt id="QDC0_WDG_SAB_IRQn" masked="Non-masked"/>
+                     <interrupt id="QDC1_COMPARE_IRQn" masked="Non-masked"/>
+                     <interrupt id="QDC1_HOME_IRQn" masked="Non-masked"/>
+                     <interrupt id="QDC1_IDX_IRQn" masked="Non-masked"/>
+                     <interrupt id="QDC1_WDG_SAB_IRQn" masked="Non-masked"/>
+                     <interrupt id="RTC_IRQn" masked="Non-masked"/>
+                     <interrupt id="SAI0_IRQn" masked="Non-masked"/>
+                     <interrupt id="SAI1_IRQn" masked="Non-masked"/>
+                     <interrupt id="SCG_IRQn" masked="Non-masked"/>
+                     <interrupt id="SCT0_IRQn" masked="Non-masked"/>
+                     <interrupt id="SEC_HYPERVISOR_CALL_IRQn" masked="Non-masked"/>
+                     <interrupt id="SEC_VIO_IRQn" masked="Non-masked"/>
+                     <interrupt id="SINC_FILTER_IRQn" masked="Non-masked"/>
+                     <interrupt id="SMARTDMA_IRQn" masked="Non-masked"/>
+                     <interrupt id="SPC_IRQn" masked="Non-masked"/>
+                     <interrupt id="USB0_DCD_IRQn" masked="Non-masked"/>
+                     <interrupt id="USB0_FS_IRQn" masked="Non-masked"/>
+                     <interrupt id="UTICK0_IRQn" masked="Non-masked"/>
+                     <interrupt id="VBAT0_IRQn" masked="Non-masked"/>
+                     <interrupt id="WUU_IRQn" masked="Non-masked"/>
+                     <interrupt id="WWDT0_IRQn" masked="Non-masked"/>
+                     <interrupt id="WWDT1_IRQn" masked="Non-masked"/>
+                  </masking>
+                  <security>
+                     <interrupt id="ADC0_IRQn" secure="Secure"/>
+                     <interrupt id="ADC1_IRQn" secure="Secure"/>
+                     <interrupt id="BSP32_IRQn" secure="Secure"/>
+                     <interrupt id="CAN0_IRQn" secure="Secure"/>
+                     <interrupt id="CAN1_IRQn" secure="Secure"/>
+                     <interrupt id="CDOG0_IRQn" secure="Secure"/>
+                     <interrupt id="CDOG1_IRQn" secure="Secure"/>
+                     <interrupt id="CMC0_IRQn" secure="Secure"/>
+                     <interrupt id="CTI0_IRQn" secure="Secure"/>
+                     <interrupt id="CTIMER0_IRQn" secure="Secure"/>
+                     <interrupt id="CTIMER1_IRQn" secure="Secure"/>
+                     <interrupt id="CTIMER2_IRQn" secure="Secure"/>
+                     <interrupt id="CTIMER3_IRQn" secure="Secure"/>
+                     <interrupt id="CTIMER4_IRQn" secure="Secure"/>
+                     <interrupt id="DAC0_IRQn" secure="Secure"/>
+                     <interrupt id="DAC1_IRQn" secure="Secure"/>
+                     <interrupt id="DAC2_IRQn" secure="Secure"/>
+                     <interrupt id="EDMA_0_CH0_IRQn" secure="Secure"/>
+                     <interrupt id="EDMA_0_CH10_IRQn" secure="Secure"/>
+                     <interrupt id="EDMA_0_CH11_IRQn" secure="Secure"/>
+                     <interrupt id="EDMA_0_CH12_IRQn" secure="Secure"/>
+                     <interrupt id="EDMA_0_CH13_IRQn" secure="Secure"/>
+                     <interrupt id="EDMA_0_CH14_IRQn" secure="Secure"/>
+                     <interrupt id="EDMA_0_CH15_IRQn" secure="Secure"/>
+                     <interrupt id="EDMA_0_CH1_IRQn" secure="Secure"/>
+                     <interrupt id="EDMA_0_CH2_IRQn" secure="Secure"/>
+                     <interrupt id="EDMA_0_CH3_IRQn" secure="Secure"/>
+                     <interrupt id="EDMA_0_CH4_IRQn" secure="Secure"/>
+                     <interrupt id="EDMA_0_CH5_IRQn" secure="Secure"/>
+                     <interrupt id="EDMA_0_CH6_IRQn" secure="Secure"/>
+                     <interrupt id="EDMA_0_CH7_IRQn" secure="Secure"/>
+                     <interrupt id="EDMA_0_CH8_IRQn" secure="Secure"/>
+                     <interrupt id="EDMA_0_CH9_IRQn" secure="Secure"/>
+                     <interrupt id="EDMA_1_CH0_IRQn" secure="Secure"/>
+                     <interrupt id="EDMA_1_CH10_IRQn" secure="Secure"/>
+                     <interrupt id="EDMA_1_CH11_IRQn" secure="Secure"/>
+                     <interrupt id="EDMA_1_CH12_IRQn" secure="Secure"/>
+                     <interrupt id="EDMA_1_CH13_IRQn" secure="Secure"/>
+                     <interrupt id="EDMA_1_CH14_IRQn" secure="Secure"/>
+                     <interrupt id="EDMA_1_CH153_IRQn" secure="Secure"/>
+                     <interrupt id="EDMA_1_CH1_IRQn" secure="Secure"/>
+                     <interrupt id="EDMA_1_CH2_IRQn" secure="Secure"/>
+                     <interrupt id="EDMA_1_CH3_IRQn" secure="Secure"/>
+                     <interrupt id="EDMA_1_CH4_IRQn" secure="Secure"/>
+                     <interrupt id="EDMA_1_CH5_IRQn" secure="Secure"/>
+                     <interrupt id="EDMA_1_CH6_IRQn" secure="Secure"/>
+                     <interrupt id="EDMA_1_CH7_IRQn" secure="Secure"/>
+                     <interrupt id="EDMA_1_CH8_IRQn" secure="Secure"/>
+                     <interrupt id="EDMA_1_CH9_IRQn" secure="Secure"/>
+                     <interrupt id="ELS_ERR_IRQn" secure="Secure"/>
+                     <interrupt id="ELS_IRQn" secure="Secure"/>
+                     <interrupt id="ERM_MULTI_BIT_ERROR_IRQn" secure="Secure"/>
+                     <interrupt id="ERM_SINGLE_BIT_ERROR_IRQn" secure="Secure"/>
+                     <interrupt id="ETB0_IRQn" secure="Secure"/>
+                     <interrupt id="ETHERNET_IRQn" secure="Secure"/>
+                     <interrupt id="ETHERNET_MACLP_IRQn" secure="Secure"/>
+                     <interrupt id="ETHERNET_PMT_IRQn" secure="Secure"/>
+                     <interrupt id="EWM0_IRQn" secure="Secure"/>
+                     <interrupt id="FLEXIO_IRQn" secure="Secure"/>
+                     <interrupt id="FLEXPWM0_FAULT_IRQn" secure="Secure"/>
+                     <interrupt id="FLEXPWM0_RELOAD_ERROR_IRQn" secure="Secure"/>
+                     <interrupt id="FLEXPWM0_SUBMODULE0_IRQn" secure="Secure"/>
+                     <interrupt id="FLEXPWM0_SUBMODULE1_IRQn" secure="Secure"/>
+                     <interrupt id="FLEXPWM0_SUBMODULE2_IRQn" secure="Secure"/>
+                     <interrupt id="FLEXPWM0_SUBMODULE3_IRQn" secure="Secure"/>
+                     <interrupt id="FLEXPWM1_FAULT_IRQn" secure="Secure"/>
+                     <interrupt id="FLEXPWM1_RELOAD_ERROR_IRQn" secure="Secure"/>
+                     <interrupt id="FLEXPWM1_SUBMODULE0_IRQn" secure="Secure"/>
+                     <interrupt id="FLEXPWM1_SUBMODULE1_IRQn" secure="Secure"/>
+                     <interrupt id="FLEXPWM1_SUBMODULE2_IRQn" secure="Secure"/>
+                     <interrupt id="FLEXPWM1_SUBMODULE3_IRQn" secure="Secure"/>
+                     <interrupt id="FLEXSPI0_IRQn" secure="Secure"/>
+                     <interrupt id="FMU0_IRQn" secure="Secure"/>
+                     <interrupt id="Freqme_IRQn" secure="Secure"/>
+                     <interrupt id="GDET_IRQn" secure="Secure"/>
+                     <interrupt id="GPIO00_IRQn" secure="Non-secure"/>
+                     <interrupt id="GPIO01_IRQn" secure="Secure"/>
+                     <interrupt id="GPIO10_IRQn" secure="Secure"/>
+                     <interrupt id="GPIO11_IRQn" secure="Secure"/>
+                     <interrupt id="GPIO20_IRQn" secure="Secure"/>
+                     <interrupt id="GPIO21_IRQn" secure="Secure"/>
+                     <interrupt id="GPIO30_IRQn" secure="Non-secure"/>
+                     <interrupt id="GPIO31_IRQn" secure="Secure"/>
+                     <interrupt id="GPIO40_IRQn" secure="Non-secure"/>
+                     <interrupt id="GPIO41_IRQn" secure="Secure"/>
+                     <interrupt id="GPIO50_IRQn" secure="Secure"/>
+                     <interrupt id="GPIO51_IRQn" secure="Secure"/>
+                     <interrupt id="HSCMP0_IRQn" secure="Secure"/>
+                     <interrupt id="HSCMP1_IRQn" secure="Secure"/>
+                     <interrupt id="HSCMP2_IRQn" secure="Secure"/>
+                     <interrupt id="I3C0_IRQn" secure="Secure"/>
+                     <interrupt id="I3C1_IRQn" secure="Secure"/>
+                     <interrupt id="ITRC0_IRQn" secure="Secure"/>
+                     <interrupt id="LPTMR0_IRQn" secure="Secure"/>
+                     <interrupt id="LPTMR1_IRQn" secure="Secure"/>
+                     <interrupt id="LP_FLEXCOMM0_IRQn" secure="Secure"/>
+                     <interrupt id="LP_FLEXCOMM1_IRQn" secure="Secure"/>
+                     <interrupt id="LP_FLEXCOMM2_IRQn" secure="Secure"/>
+                     <interrupt id="LP_FLEXCOMM3_IRQn" secure="Secure"/>
+                     <interrupt id="LP_FLEXCOMM4_IRQn" secure="Secure"/>
+                     <interrupt id="LP_FLEXCOMM5_IRQn" secure="Secure"/>
+                     <interrupt id="LP_FLEXCOMM6_IRQn" secure="Secure"/>
+                     <interrupt id="LP_FLEXCOMM7_IRQn" secure="Secure"/>
+                     <interrupt id="LP_FLEXCOMM8_IRQn" secure="Secure"/>
+                     <interrupt id="LP_FLEXCOMM9_IRQn" secure="Secure"/>
+                     <interrupt id="MAILBOX_IRQn" secure="Secure"/>
+                     <interrupt id="MRT0_IRQn" secure="Secure"/>
+                     <interrupt id="NPU_IRQn" secure="Secure"/>
+                     <interrupt id="OR_IRQn" secure="Secure"/>
+                     <interrupt id="OS_EVENT_IRQn" secure="Secure"/>
+                     <interrupt id="PINT0_IRQn" secure="Secure"/>
+                     <interrupt id="PKC_ERR_IRQn" secure="Secure"/>
+                     <interrupt id="PKC_IRQn" secure="Secure"/>
+                     <interrupt id="PLU_IRQn" secure="Secure"/>
+                     <interrupt id="PORT_EFT_IRQn" secure="Secure"/>
+                     <interrupt id="PQ_IRQn" secure="Secure"/>
+                     <interrupt id="PUF_IRQn" secure="Secure"/>
+                     <interrupt id="QDC0_COMPARE_IRQn" secure="Secure"/>
+                     <interrupt id="QDC0_HOME_IRQn" secure="Secure"/>
+                     <interrupt id="QDC0_IDX_IRQn" secure="Secure"/>
+                     <interrupt id="QDC0_WDG_SAB_IRQn" secure="Secure"/>
+                     <interrupt id="QDC1_COMPARE_IRQn" secure="Secure"/>
+                     <interrupt id="QDC1_HOME_IRQn" secure="Secure"/>
+                     <interrupt id="QDC1_IDX_IRQn" secure="Secure"/>
+                     <interrupt id="QDC1_WDG_SAB_IRQn" secure="Secure"/>
+                     <interrupt id="RTC_IRQn" secure="Secure"/>
+                     <interrupt id="SAI0_IRQn" secure="Secure"/>
+                     <interrupt id="SAI1_IRQn" secure="Secure"/>
+                     <interrupt id="SCG_IRQn" secure="Secure"/>
+                     <interrupt id="SCT0_IRQn" secure="Secure"/>
+                     <interrupt id="SEC_HYPERVISOR_CALL_IRQn" secure="Secure"/>
+                     <interrupt id="SEC_VIO_IRQn" secure="Secure"/>
+                     <interrupt id="SINC_FILTER_IRQn" secure="Secure"/>
+                     <interrupt id="SMARTDMA_IRQn" secure="Secure"/>
+                     <interrupt id="SPC_IRQn" secure="Secure"/>
+                     <interrupt id="USB0_DCD_IRQn" secure="Secure"/>
+                     <interrupt id="USB0_FS_IRQn" secure="Secure"/>
+                     <interrupt id="UTICK0_IRQn" secure="Secure"/>
+                     <interrupt id="VBAT0_IRQn" secure="Secure"/>
+                     <interrupt id="WUU_IRQn" secure="Secure"/>
+                     <interrupt id="WWDT0_IRQn" secure="Secure"/>
+                     <interrupt id="WWDT1_IRQn" secure="Secure"/>
+                  </security>
+               </interrupts>
+               <ports>
+                  <port id="GPIO0">
+                     <pin_security id="0" security="s_priv"/>
+                     <pin_security id="1" security="s_priv"/>
+                     <pin_security id="16" security="s_priv"/>
+                     <pin_security id="17" security="s_priv"/>
+                     <pin_security id="18" security="s_priv"/>
+                     <pin_security id="19" security="s_priv"/>
+                     <pin_security id="2" security="s_priv"/>
+                     <pin_security id="20" security="s_priv"/>
+                     <pin_security id="21" security="s_priv"/>
+                     <pin_security id="22" security="s_priv"/>
+                     <pin_security id="23" security="s_priv"/>
+                     <pin_security id="3" security="s_priv"/>
+                     <pin_security id="4" security="s_priv"/>
+                     <pin_security id="5" security="s_priv"/>
+                     <pin_security id="6" security="s_priv"/>
+                     <pin_interrupt_security id="0" security="s_priv"/>
+                     <pin_interrupt_security id="1" security="s_priv"/>
+                  </port>
+                  <port id="GPIO1">
+                     <pin_security id="0" security="s_priv"/>
+                     <pin_security id="1" security="s_priv"/>
+                     <pin_security id="10" security="s_priv"/>
+                     <pin_security id="11" security="s_priv"/>
+                     <pin_security id="12" security="s_priv"/>
+                     <pin_security id="13" security="s_priv"/>
+                     <pin_security id="14" security="s_priv"/>
+                     <pin_security id="15" security="s_priv"/>
+                     <pin_security id="2" security="s_priv"/>
+                     <pin_security id="3" security="s_priv"/>
+                     <pin_security id="30" security="s_priv"/>
+                     <pin_security id="31" security="s_priv"/>
+                     <pin_security id="4" security="s_priv"/>
+                     <pin_security id="5" security="s_priv"/>
+                     <pin_security id="6" security="s_priv"/>
+                     <pin_security id="7" security="s_priv"/>
+                     <pin_security id="8" security="s_priv"/>
+                     <pin_security id="9" security="s_priv"/>
+                     <pin_interrupt_security id="0" security="s_priv"/>
+                     <pin_interrupt_security id="1" security="s_priv"/>
+                  </port>
+                  <port id="GPIO2">
+                     <pin_security id="0" security="s_priv"/>
+                     <pin_security id="1" security="s_priv"/>
+                     <pin_security id="2" security="s_priv"/>
+                     <pin_security id="3" security="s_priv"/>
+                     <pin_security id="4" security="s_priv"/>
+                     <pin_security id="5" security="s_priv"/>
+                     <pin_security id="6" security="s_priv"/>
+                     <pin_security id="7" security="s_priv"/>
+                     <pin_interrupt_security id="0" security="s_priv"/>
+                     <pin_interrupt_security id="1" security="s_priv"/>
+                  </port>
+                  <port id="GPIO3">
+                     <pin_security id="0" security="s_priv"/>
+                     <pin_security id="1" security="s_priv"/>
+                     <pin_security id="10" security="s_priv"/>
+                     <pin_security id="11" security="s_priv"/>
+                     <pin_security id="12" security="s_priv"/>
+                     <pin_security id="13" security="s_priv"/>
+                     <pin_security id="14" security="s_priv"/>
+                     <pin_security id="15" security="s_priv"/>
+                     <pin_security id="16" security="s_priv"/>
+                     <pin_security id="17" security="s_priv"/>
+                     <pin_security id="20" security="s_priv"/>
+                     <pin_security id="21" security="s_priv"/>
+                     <pin_security id="6" security="s_priv"/>
+                     <pin_security id="7" security="s_priv"/>
+                     <pin_security id="8" security="s_priv"/>
+                     <pin_security id="9" security="s_priv"/>
+                     <pin_interrupt_security id="0" security="s_priv"/>
+                     <pin_interrupt_security id="1" security="s_priv"/>
+                  </port>
+                  <port id="GPIO4">
+                     <pin_security id="0" security="ns_user"/>
+                     <pin_security id="1" security="s_priv"/>
+                     <pin_security id="12" security="s_priv"/>
+                     <pin_security id="13" security="s_priv"/>
+                     <pin_security id="15" security="s_priv"/>
+                     <pin_security id="16" security="s_priv"/>
+                     <pin_security id="17" security="s_priv"/>
+                     <pin_security id="19" security="s_priv"/>
+                     <pin_security id="2" security="s_priv"/>
+                     <pin_security id="20" security="s_priv"/>
+                     <pin_security id="21" security="s_priv"/>
+                     <pin_security id="23" security="s_priv"/>
+                     <pin_security id="3" security="s_priv"/>
+                     <pin_security id="4" security="s_priv"/>
+                     <pin_security id="5" security="s_priv"/>
+                     <pin_security id="6" security="s_priv"/>
+                     <pin_security id="7" security="s_priv"/>
+                     <pin_interrupt_security id="0" security="ns_user"/>
+                     <pin_interrupt_security id="1" security="s_priv"/>
+                  </port>
+                  <port id="GPIO5">
+                     <pin_security id="0" security="s_priv"/>
+                     <pin_security id="1" security="s_priv"/>
+                     <pin_security id="2" security="s_priv"/>
+                     <pin_security id="3" security="s_priv"/>
+                     <pin_interrupt_security id="0" security="s_priv"/>
+                     <pin_interrupt_security id="1" security="s_priv"/>
+                  </port>
+                  <port id="pio0">
+                     <pin_mask id="0" masked="Non-masked"/>
+                     <pin_mask id="1" masked="Non-masked"/>
+                     <pin_mask id="16" masked="Non-masked"/>
+                     <pin_mask id="17" masked="Non-masked"/>
+                     <pin_mask id="18" masked="Non-masked"/>
+                     <pin_mask id="19" masked="Non-masked"/>
+                     <pin_mask id="2" masked="Non-masked"/>
+                     <pin_mask id="20" masked="Non-masked"/>
+                     <pin_mask id="21" masked="Non-masked"/>
+                     <pin_mask id="22" masked="Non-masked"/>
+                     <pin_mask id="23" masked="Non-masked"/>
+                     <pin_mask id="3" masked="Non-masked"/>
+                     <pin_mask id="4" masked="Non-masked"/>
+                     <pin_mask id="5" masked="Non-masked"/>
+                     <pin_mask id="6" masked="Non-masked"/>
+                  </port>
+                  <port id="pio1">
+                     <pin_mask id="0" masked="Non-masked"/>
+                     <pin_mask id="1" masked="Non-masked"/>
+                     <pin_mask id="10" masked="Non-masked"/>
+                     <pin_mask id="11" masked="Non-masked"/>
+                     <pin_mask id="12" masked="Non-masked"/>
+                     <pin_mask id="13" masked="Non-masked"/>
+                     <pin_mask id="14" masked="Non-masked"/>
+                     <pin_mask id="15" masked="Non-masked"/>
+                     <pin_mask id="2" masked="Non-masked"/>
+                     <pin_mask id="3" masked="Non-masked"/>
+                     <pin_mask id="30" masked="Non-masked"/>
+                     <pin_mask id="31" masked="Non-masked"/>
+                     <pin_mask id="4" masked="Non-masked"/>
+                     <pin_mask id="5" masked="Non-masked"/>
+                     <pin_mask id="6" masked="Non-masked"/>
+                     <pin_mask id="7" masked="Non-masked"/>
+                     <pin_mask id="8" masked="Non-masked"/>
+                     <pin_mask id="9" masked="Non-masked"/>
+                  </port>
+               </ports>
+               <triggers>
+                  <triggers_output id="0">
+                     <triggers_input id="input_0" selected="false" writable="true"/>
+                     <triggers_input id="input_1" selected="false" writable="true"/>
+                     <triggers_input id="input_2" selected="false" writable="true"/>
+                     <triggers_input id="input_3" selected="false" writable="true"/>
+                     <triggers_input id="input_4" selected="false" writable="true"/>
+                     <triggers_input id="input_5" selected="false" writable="true"/>
+                     <triggers_input id="input_6" selected="false" writable="true"/>
+                     <triggers_input id="input_7" selected="false" writable="true"/>
+                     <triggers_input id="input_8" selected="false" writable="true"/>
+                     <triggers_input id="input_9" selected="false" writable="true"/>
+                     <triggers_input id="input_10" selected="false" writable="true"/>
+                     <triggers_input id="input_11" selected="false" writable="true"/>
+                     <triggers_input id="input_12" selected="false" writable="true"/>
+                     <triggers_input id="input_13" selected="false" writable="true"/>
+                     <triggers_input id="input_14" selected="false" writable="true"/>
+                     <triggers_input id="input_15" selected="false" writable="true"/>
+                     <triggers_input id="input_16" selected="false" writable="true"/>
+                     <triggers_input id="input_17" selected="false" writable="true"/>
+                     <triggers_input id="input_19" selected="false" writable="true"/>
+                     <triggers_input id="input_20" selected="false" writable="true"/>
+                     <triggers_input id="input_21" selected="false" writable="true"/>
+                     <triggers_input id="input_22" selected="false" writable="true"/>
+                     <triggers_input id="input_23" selected="false" writable="true"/>
+                     <triggers_input id="input_24" selected="false" writable="true"/>
+                     <triggers_input id="input_25" selected="false" writable="true"/>
+                     <triggers_input id="input_26" selected="false" writable="true"/>
+                     <triggers_input id="input_27" selected="false" writable="true"/>
+                     <triggers_input id="input_28" selected="false" writable="true"/>
+                     <triggers_input id="input_29" selected="false" writable="true"/>
+                     <triggers_input id="input_30" selected="false" writable="true"/>
+                     <triggers_input id="input_31" selected="false" writable="true"/>
+                     <triggers_input id="input_32" selected="false" writable="true"/>
+                     <triggers_input id="input_33" selected="false" writable="true"/>
+                     <triggers_input id="input_34" selected="false" writable="true"/>
+                     <triggers_input id="input_35" selected="false" writable="true"/>
+                     <triggers_input id="input_36" selected="false" writable="true"/>
+                     <triggers_input id="input_37" selected="false" writable="true"/>
+                     <triggers_input id="input_46" selected="false" writable="true"/>
+                     <triggers_input id="input_47" selected="false" writable="true"/>
+                  </triggers_output>
+                  <triggers_output id="1">
+                     <triggers_input id="input_0" selected="false" writable="true"/>
+                     <triggers_input id="input_1" selected="false" writable="true"/>
+                     <triggers_input id="input_2" selected="false" writable="true"/>
+                     <triggers_input id="input_3" selected="false" writable="true"/>
+                     <triggers_input id="input_4" selected="false" writable="true"/>
+                     <triggers_input id="input_5" selected="false" writable="true"/>
+                     <triggers_input id="input_6" selected="false" writable="true"/>
+                     <triggers_input id="input_7" selected="false" writable="true"/>
+                     <triggers_input id="input_8" selected="false" writable="true"/>
+                     <triggers_input id="input_9" selected="false" writable="true"/>
+                     <triggers_input id="input_10" selected="false" writable="true"/>
+                     <triggers_input id="input_11" selected="false" writable="true"/>
+                     <triggers_input id="input_12" selected="false" writable="true"/>
+                     <triggers_input id="input_13" selected="false" writable="true"/>
+                     <triggers_input id="input_14" selected="false" writable="true"/>
+                     <triggers_input id="input_15" selected="false" writable="true"/>
+                     <triggers_input id="input_16" selected="false" writable="true"/>
+                     <triggers_input id="input_17" selected="false" writable="true"/>
+                     <triggers_input id="input_19" selected="false" writable="true"/>
+                     <triggers_input id="input_20" selected="false" writable="true"/>
+                     <triggers_input id="input_21" selected="false" writable="true"/>
+                     <triggers_input id="input_22" selected="false" writable="true"/>
+                     <triggers_input id="input_23" selected="false" writable="true"/>
+                     <triggers_input id="input_24" selected="false" writable="true"/>
+                     <triggers_input id="input_25" selected="false" writable="true"/>
+                     <triggers_input id="input_26" selected="false" writable="true"/>
+                     <triggers_input id="input_27" selected="false" writable="true"/>
+                     <triggers_input id="input_28" selected="false" writable="true"/>
+                     <triggers_input id="input_29" selected="false" writable="true"/>
+                     <triggers_input id="input_30" selected="false" writable="true"/>
+                     <triggers_input id="input_31" selected="false" writable="true"/>
+                     <triggers_input id="input_32" selected="false" writable="true"/>
+                     <triggers_input id="input_33" selected="false" writable="true"/>
+                     <triggers_input id="input_34" selected="false" writable="true"/>
+                     <triggers_input id="input_35" selected="false" writable="true"/>
+                     <triggers_input id="input_36" selected="false" writable="true"/>
+                     <triggers_input id="input_37" selected="false" writable="true"/>
+                     <triggers_input id="input_46" selected="false" writable="true"/>
+                     <triggers_input id="input_47" selected="false" writable="true"/>
+                  </triggers_output>
+                  <triggers_output id="2">
+                     <triggers_input id="input_0" selected="false" writable="true"/>
+                     <triggers_input id="input_1" selected="false" writable="true"/>
+                     <triggers_input id="input_2" selected="false" writable="true"/>
+                     <triggers_input id="input_3" selected="false" writable="true"/>
+                     <triggers_input id="input_4" selected="false" writable="true"/>
+                     <triggers_input id="input_5" selected="false" writable="true"/>
+                     <triggers_input id="input_6" selected="false" writable="true"/>
+                     <triggers_input id="input_7" selected="false" writable="true"/>
+                     <triggers_input id="input_8" selected="false" writable="true"/>
+                     <triggers_input id="input_9" selected="false" writable="true"/>
+                     <triggers_input id="input_10" selected="false" writable="true"/>
+                     <triggers_input id="input_11" selected="false" writable="true"/>
+                     <triggers_input id="input_12" selected="false" writable="true"/>
+                     <triggers_input id="input_13" selected="false" writable="true"/>
+                     <triggers_input id="input_14" selected="false" writable="true"/>
+                     <triggers_input id="input_15" selected="false" writable="true"/>
+                     <triggers_input id="input_16" selected="false" writable="true"/>
+                     <triggers_input id="input_17" selected="false" writable="true"/>
+                     <triggers_input id="input_19" selected="false" writable="true"/>
+                     <triggers_input id="input_20" selected="false" writable="true"/>
+                     <triggers_input id="input_21" selected="false" writable="true"/>
+                     <triggers_input id="input_22" selected="false" writable="true"/>
+                     <triggers_input id="input_23" selected="false" writable="true"/>
+                     <triggers_input id="input_24" selected="false" writable="true"/>
+                     <triggers_input id="input_25" selected="false" writable="true"/>
+                     <triggers_input id="input_26" selected="false" writable="true"/>
+                     <triggers_input id="input_27" selected="false" writable="true"/>
+                     <triggers_input id="input_28" selected="false" writable="true"/>
+                     <triggers_input id="input_29" selected="false" writable="true"/>
+                     <triggers_input id="input_30" selected="false" writable="true"/>
+                     <triggers_input id="input_31" selected="false" writable="true"/>
+                     <triggers_input id="input_32" selected="false" writable="true"/>
+                     <triggers_input id="input_33" selected="false" writable="true"/>
+                     <triggers_input id="input_34" selected="false" writable="true"/>
+                     <triggers_input id="input_35" selected="false" writable="true"/>
+                     <triggers_input id="input_36" selected="false" writable="true"/>
+                     <triggers_input id="input_37" selected="false" writable="true"/>
+                     <triggers_input id="input_46" selected="false" writable="true"/>
+                     <triggers_input id="input_47" selected="false" writable="true"/>
+                  </triggers_output>
+                  <triggers_output id="3">
+                     <triggers_input id="input_0" selected="false" writable="true"/>
+                     <triggers_input id="input_1" selected="false" writable="true"/>
+                     <triggers_input id="input_2" selected="false" writable="true"/>
+                     <triggers_input id="input_3" selected="false" writable="true"/>
+                     <triggers_input id="input_4" selected="false" writable="true"/>
+                     <triggers_input id="input_5" selected="false" writable="true"/>
+                     <triggers_input id="input_6" selected="false" writable="true"/>
+                     <triggers_input id="input_7" selected="false" writable="true"/>
+                     <triggers_input id="input_8" selected="false" writable="true"/>
+                     <triggers_input id="input_9" selected="false" writable="true"/>
+                     <triggers_input id="input_10" selected="false" writable="true"/>
+                     <triggers_input id="input_11" selected="false" writable="true"/>
+                     <triggers_input id="input_12" selected="false" writable="true"/>
+                     <triggers_input id="input_13" selected="false" writable="true"/>
+                     <triggers_input id="input_14" selected="false" writable="true"/>
+                     <triggers_input id="input_15" selected="false" writable="true"/>
+                     <triggers_input id="input_16" selected="false" writable="true"/>
+                     <triggers_input id="input_17" selected="false" writable="true"/>
+                     <triggers_input id="input_19" selected="false" writable="true"/>
+                     <triggers_input id="input_20" selected="false" writable="true"/>
+                     <triggers_input id="input_21" selected="false" writable="true"/>
+                     <triggers_input id="input_22" selected="false" writable="true"/>
+                     <triggers_input id="input_23" selected="false" writable="true"/>
+                     <triggers_input id="input_24" selected="false" writable="true"/>
+                     <triggers_input id="input_25" selected="false" writable="true"/>
+                     <triggers_input id="input_26" selected="false" writable="true"/>
+                     <triggers_input id="input_27" selected="false" writable="true"/>
+                     <triggers_input id="input_28" selected="false" writable="true"/>
+                     <triggers_input id="input_29" selected="false" writable="true"/>
+                     <triggers_input id="input_30" selected="false" writable="true"/>
+                     <triggers_input id="input_31" selected="false" writable="true"/>
+                     <triggers_input id="input_32" selected="false" writable="true"/>
+                     <triggers_input id="input_33" selected="false" writable="true"/>
+                     <triggers_input id="input_34" selected="false" writable="true"/>
+                     <triggers_input id="input_35" selected="false" writable="true"/>
+                     <triggers_input id="input_36" selected="false" writable="true"/>
+                     <triggers_input id="input_37" selected="false" writable="true"/>
+                     <triggers_input id="input_46" selected="false" writable="true"/>
+                     <triggers_input id="input_47" selected="false" writable="true"/>
+                  </triggers_output>
+                  <triggers_output id="4">
+                     <triggers_input id="input_0" selected="false" writable="true"/>
+                     <triggers_input id="input_1" selected="false" writable="true"/>
+                     <triggers_input id="input_2" selected="false" writable="true"/>
+                     <triggers_input id="input_3" selected="false" writable="true"/>
+                     <triggers_input id="input_4" selected="false" writable="true"/>
+                     <triggers_input id="input_5" selected="false" writable="true"/>
+                     <triggers_input id="input_6" selected="false" writable="true"/>
+                     <triggers_input id="input_7" selected="false" writable="true"/>
+                     <triggers_input id="input_8" selected="false" writable="true"/>
+                     <triggers_input id="input_9" selected="false" writable="true"/>
+                     <triggers_input id="input_10" selected="false" writable="true"/>
+                     <triggers_input id="input_11" selected="false" writable="true"/>
+                     <triggers_input id="input_12" selected="false" writable="true"/>
+                     <triggers_input id="input_13" selected="false" writable="true"/>
+                     <triggers_input id="input_14" selected="false" writable="true"/>
+                     <triggers_input id="input_15" selected="false" writable="true"/>
+                     <triggers_input id="input_16" selected="false" writable="true"/>
+                     <triggers_input id="input_17" selected="false" writable="true"/>
+                     <triggers_input id="input_19" selected="false" writable="true"/>
+                     <triggers_input id="input_20" selected="false" writable="true"/>
+                     <triggers_input id="input_21" selected="false" writable="true"/>
+                     <triggers_input id="input_22" selected="false" writable="true"/>
+                     <triggers_input id="input_23" selected="false" writable="true"/>
+                     <triggers_input id="input_24" selected="false" writable="true"/>
+                     <triggers_input id="input_25" selected="false" writable="true"/>
+                     <triggers_input id="input_26" selected="false" writable="true"/>
+                     <triggers_input id="input_27" selected="false" writable="true"/>
+                     <triggers_input id="input_28" selected="false" writable="true"/>
+                     <triggers_input id="input_29" selected="false" writable="true"/>
+                     <triggers_input id="input_30" selected="false" writable="true"/>
+                     <triggers_input id="input_31" selected="false" writable="true"/>
+                     <triggers_input id="input_32" selected="false" writable="true"/>
+                     <triggers_input id="input_33" selected="false" writable="true"/>
+                     <triggers_input id="input_34" selected="false" writable="true"/>
+                     <triggers_input id="input_35" selected="false" writable="true"/>
+                     <triggers_input id="input_36" selected="false" writable="true"/>
+                     <triggers_input id="input_37" selected="false" writable="true"/>
+                     <triggers_input id="input_46" selected="false" writable="true"/>
+                     <triggers_input id="input_47" selected="false" writable="true"/>
+                  </triggers_output>
+                  <triggers_output id="5">
+                     <triggers_input id="input_0" selected="false" writable="true"/>
+                     <triggers_input id="input_1" selected="false" writable="true"/>
+                     <triggers_input id="input_2" selected="false" writable="true"/>
+                     <triggers_input id="input_3" selected="false" writable="true"/>
+                     <triggers_input id="input_4" selected="false" writable="true"/>
+                     <triggers_input id="input_5" selected="false" writable="true"/>
+                     <triggers_input id="input_6" selected="false" writable="true"/>
+                     <triggers_input id="input_7" selected="false" writable="true"/>
+                     <triggers_input id="input_8" selected="false" writable="true"/>
+                     <triggers_input id="input_9" selected="false" writable="true"/>
+                     <triggers_input id="input_10" selected="false" writable="true"/>
+                     <triggers_input id="input_11" selected="false" writable="true"/>
+                     <triggers_input id="input_12" selected="false" writable="true"/>
+                     <triggers_input id="input_13" selected="false" writable="true"/>
+                     <triggers_input id="input_14" selected="false" writable="true"/>
+                     <triggers_input id="input_15" selected="false" writable="true"/>
+                     <triggers_input id="input_16" selected="false" writable="true"/>
+                     <triggers_input id="input_17" selected="false" writable="true"/>
+                     <triggers_input id="input_19" selected="false" writable="true"/>
+                     <triggers_input id="input_20" selected="false" writable="true"/>
+                     <triggers_input id="input_21" selected="false" writable="true"/>
+                     <triggers_input id="input_22" selected="false" writable="true"/>
+                     <triggers_input id="input_23" selected="false" writable="true"/>
+                     <triggers_input id="input_24" selected="false" writable="true"/>
+                     <triggers_input id="input_25" selected="false" writable="true"/>
+                     <triggers_input id="input_26" selected="false" writable="true"/>
+                     <triggers_input id="input_27" selected="false" writable="true"/>
+                     <triggers_input id="input_28" selected="false" writable="true"/>
+                     <triggers_input id="input_29" selected="false" writable="true"/>
+                     <triggers_input id="input_30" selected="false" writable="true"/>
+                     <triggers_input id="input_31" selected="false" writable="true"/>
+                     <triggers_input id="input_32" selected="false" writable="true"/>
+                     <triggers_input id="input_33" selected="false" writable="true"/>
+                     <triggers_input id="input_34" selected="false" writable="true"/>
+                     <triggers_input id="input_35" selected="false" writable="true"/>
+                     <triggers_input id="input_36" selected="false" writable="true"/>
+                     <triggers_input id="input_37" selected="false" writable="true"/>
+                     <triggers_input id="input_46" selected="false" writable="true"/>
+                     <triggers_input id="input_47" selected="false" writable="true"/>
+                  </triggers_output>
+                  <triggers_output id="6">
+                     <triggers_input id="input_0" selected="false" writable="true"/>
+                     <triggers_input id="input_1" selected="false" writable="true"/>
+                     <triggers_input id="input_2" selected="false" writable="true"/>
+                     <triggers_input id="input_3" selected="false" writable="true"/>
+                     <triggers_input id="input_4" selected="false" writable="true"/>
+                     <triggers_input id="input_5" selected="false" writable="true"/>
+                     <triggers_input id="input_6" selected="false" writable="true"/>
+                     <triggers_input id="input_7" selected="false" writable="true"/>
+                     <triggers_input id="input_8" selected="false" writable="true"/>
+                     <triggers_input id="input_9" selected="false" writable="true"/>
+                     <triggers_input id="input_10" selected="false" writable="true"/>
+                     <triggers_input id="input_11" selected="false" writable="true"/>
+                     <triggers_input id="input_12" selected="false" writable="true"/>
+                     <triggers_input id="input_13" selected="false" writable="true"/>
+                     <triggers_input id="input_14" selected="false" writable="true"/>
+                     <triggers_input id="input_15" selected="false" writable="true"/>
+                     <triggers_input id="input_16" selected="false" writable="true"/>
+                     <triggers_input id="input_17" selected="false" writable="true"/>
+                     <triggers_input id="input_19" selected="false" writable="true"/>
+                     <triggers_input id="input_20" selected="false" writable="true"/>
+                     <triggers_input id="input_21" selected="false" writable="true"/>
+                     <triggers_input id="input_22" selected="false" writable="true"/>
+                     <triggers_input id="input_23" selected="false" writable="true"/>
+                     <triggers_input id="input_24" selected="false" writable="true"/>
+                     <triggers_input id="input_25" selected="false" writable="true"/>
+                     <triggers_input id="input_26" selected="false" writable="true"/>
+                     <triggers_input id="input_27" selected="false" writable="true"/>
+                     <triggers_input id="input_28" selected="false" writable="true"/>
+                     <triggers_input id="input_29" selected="false" writable="true"/>
+                     <triggers_input id="input_30" selected="false" writable="true"/>
+                     <triggers_input id="input_31" selected="false" writable="true"/>
+                     <triggers_input id="input_32" selected="false" writable="true"/>
+                     <triggers_input id="input_33" selected="false" writable="true"/>
+                     <triggers_input id="input_34" selected="false" writable="true"/>
+                     <triggers_input id="input_35" selected="false" writable="true"/>
+                     <triggers_input id="input_36" selected="false" writable="true"/>
+                     <triggers_input id="input_37" selected="false" writable="true"/>
+                     <triggers_input id="input_46" selected="false" writable="true"/>
+                     <triggers_input id="input_47" selected="false" writable="true"/>
+                  </triggers_output>
+               </triggers>
+               <mbcs>
+                  <mbc checker_id="MBC0" using_global_templates="false">
+                     <access_templates>
+                        <template id="Template_1">
+                           <access read="ALLOW" write="BLOCK" execute="ALLOW" security_level="ns_user"/>
+                           <access read="ALLOW" write="BLOCK" execute="ALLOW" security_level="ns_priv"/>
+                           <access read="ALLOW" write="BLOCK" execute="ALLOW" security_level="s_user"/>
+                           <access read="ALLOW" write="BLOCK" execute="ALLOW" security_level="s_priv"/>
+                        </template>
+                        <template id="Template_2" locked="false">
+                           <access read="ALLOW" write="ALLOW" execute="ALLOW" security_level="ns_user"/>
+                           <access read="ALLOW" write="ALLOW" execute="ALLOW" security_level="ns_priv"/>
+                           <access read="ALLOW" write="ALLOW" execute="ALLOW" security_level="s_user"/>
+                           <access read="ALLOW" write="ALLOW" execute="ALLOW" security_level="s_priv"/>
+                        </template>
+                        <template id="Template_3" locked="false">
+                           <access read="BLOCK" write="BLOCK" execute="BLOCK" security_level="ns_user"/>
+                           <access read="BLOCK" write="BLOCK" execute="BLOCK" security_level="ns_priv"/>
+                           <access read="BLOCK" write="BLOCK" execute="BLOCK" security_level="s_user"/>
+                           <access read="BLOCK" write="BLOCK" execute="BLOCK" security_level="s_priv"/>
+                        </template>
+                        <template id="Template_4" locked="false">
+                           <access read="BLOCK" write="BLOCK" execute="BLOCK" security_level="ns_user"/>
+                           <access read="BLOCK" write="BLOCK" execute="BLOCK" security_level="ns_priv"/>
+                           <access read="BLOCK" write="BLOCK" execute="BLOCK" security_level="s_user"/>
+                           <access read="BLOCK" write="BLOCK" execute="BLOCK" security_level="s_priv"/>
+                        </template>
+                        <template id="Template_5" locked="false">
+                           <access read="BLOCK" write="BLOCK" execute="BLOCK" security_level="ns_user"/>
+                           <access read="BLOCK" write="BLOCK" execute="BLOCK" security_level="ns_priv"/>
+                           <access read="BLOCK" write="BLOCK" execute="BLOCK" security_level="s_user"/>
+                           <access read="BLOCK" write="BLOCK" execute="BLOCK" security_level="s_priv"/>
+                        </template>
+                        <template id="Template_6" locked="false">
+                           <access read="BLOCK" write="BLOCK" execute="BLOCK" security_level="ns_user"/>
+                           <access read="BLOCK" write="BLOCK" execute="BLOCK" security_level="ns_priv"/>
+                           <access read="BLOCK" write="BLOCK" execute="BLOCK" security_level="s_user"/>
+                           <access read="BLOCK" write="BLOCK" execute="BLOCK" security_level="s_priv"/>
+                        </template>
+                        <template id="Template_7" locked="false">
+                           <access read="BLOCK" write="BLOCK" execute="BLOCK" security_level="ns_user"/>
+                           <access read="BLOCK" write="BLOCK" execute="BLOCK" security_level="ns_priv"/>
+                           <access read="BLOCK" write="BLOCK" execute="BLOCK" security_level="s_user"/>
+                           <access read="BLOCK" write="BLOCK" execute="BLOCK" security_level="s_priv"/>
+                        </template>
+                        <template id="Template_8" locked="false">
+                           <access read="BLOCK" write="BLOCK" execute="BLOCK" security_level="ns_user"/>
+                           <access read="BLOCK" write="BLOCK" execute="BLOCK" security_level="ns_priv"/>
+                           <access read="BLOCK" write="BLOCK" execute="BLOCK" security_level="s_user"/>
+                           <access read="BLOCK" write="BLOCK" execute="BLOCK" security_level="s_priv"/>
+                        </template>
+                     </access_templates>
+                     <slaves>
+                        <slave id="PROGRAM_FLASH0_mbc">
+                           <domain security="s" template="Template_1"/>
+                           <base_region start="0" size="393216"/>
+                        </slave>
+                        <slave id="PROGRAM_FLASH0_mbc">
+                           <domain security="s" template="Template_2"/>
+                           <base_region start="393216" size="32768"/>
+                        </slave>
+                        <slave id="PROGRAM_FLASH0_mbc">
+                           <domain security="s" template="Template_1"/>
+                           <base_region start="425984" size="622592"/>
+                        </slave>
+                        <slave id="PROGRAM_FLASH1_mbc">
+                           <domain security="ns" template="Template_1"/>
+                           <base_region start="0" size="1048576"/>
+                        </slave>
+                        <slave id="FlashBank_IFR0_mbc">
+                           <domain security="ns" template="Template_1"/>
+                           <base_region start="0" size="65536"/>
+                        </slave>
+                        <slave id="FlashBank_IFR1_mbc">
+                           <domain security="ns" template="Template_1"/>
+                           <base_region start="0" size="16384"/>
+                        </slave>
+                     </slaves>
+                  </mbc>
+               </mbcs>
+            </ahbsc_rwx>
+            <saus>
+               <sau enabled="true" all_non_secure="false" generate_code_for_disabled_regions="false">
+                  <region start="0" size="268435456" security="ns" enabled="true" index="0"/>
+                  <region start="536870912" size="3221225472" security="ns" enabled="true" index="1"/>
+                  <region start="268828672" size="32768" security="ns" enabled="true" index="2"/>
+                  <region start="268861440" size="32768" security="nsc" enabled="true" index="3"/>
+                  <region start="0" size="32" security="ns" enabled="false" index="4"/>
+                  <region start="0" size="32" security="ns" enabled="false" index="5"/>
+                  <region start="0" size="32" security="ns" enabled="false" index="6"/>
+                  <region start="0" size="32" security="ns" enabled="false" index="7"/>
+               </sau>
+            </saus>
+            <global_options>
+               <option id="_trigger_sources_" value="no"/>
+               <option id="GPIO0_PCNS" value="no"/>
+               <option id="GPIO0_ICNS" value="no"/>
+               <option id="GPIO0_PCNP" value="no"/>
+               <option id="GPIO0_ICNP" value="no"/>
+               <option id="GPIO1_PCNS" value="no"/>
+               <option id="GPIO1_ICNS" value="no"/>
+               <option id="GPIO1_PCNP" value="no"/>
+               <option id="GPIO1_ICNP" value="no"/>
+               <option id="GPIO2_PCNS" value="no"/>
+               <option id="GPIO2_ICNS" value="no"/>
+               <option id="GPIO2_PCNP" value="no"/>
+               <option id="GPIO2_ICNP" value="no"/>
+               <option id="GPIO3_PCNS" value="no"/>
+               <option id="GPIO3_ICNS" value="no"/>
+               <option id="GPIO3_PCNP" value="no"/>
+               <option id="GPIO3_ICNP" value="no"/>
+               <option id="GPIO4_PCNS" value="no"/>
+               <option id="GPIO4_ICNS" value="no"/>
+               <option id="GPIO4_PCNP" value="no"/>
+               <option id="GPIO4_ICNP" value="no"/>
+               <option id="GPIO5_PCNS" value="no"/>
+               <option id="GPIO5_ICNS" value="no"/>
+               <option id="GPIO5_PCNP" value="no"/>
+               <option id="GPIO5_ICNP" value="no"/>
+               <option id="AIRCR_PRIS" value="no"/>
+               <option id="AIRCR_BFHFNMINS" value="no"/>
+               <option id="AIRCR_SYSRESETREQS" value="no"/>
+               <option id="SCR_SLEEPDEEPS" value="no"/>
+               <option id="SHCSR_SECUREFAULTENA" value="no"/>
+               <option id="CPACR_CP0" value="0"/>
+               <option id="CPACR_CP1" value="0"/>
+               <option id="CPACR_CP2" value="0"/>
+               <option id="CPACR_CP3" value="0"/>
+               <option id="CPACR_CP4" value="0"/>
+               <option id="CPACR_CP5" value="0"/>
+               <option id="CPACR_CP6" value="0"/>
+               <option id="CPACR_CP7" value="0"/>
+               <option id="CPACR_CP10" value="3"/>
+               <option id="CPACR_CP11" value="3"/>
+               <option id="NSACR_CP0" value="yes"/>
+               <option id="NSACR_CP1" value="yes"/>
+               <option id="NSACR_CP2" value="no"/>
+               <option id="NSACR_CP3" value="no"/>
+               <option id="NSACR_CP4" value="no"/>
+               <option id="NSACR_CP5" value="no"/>
+               <option id="NSACR_CP6" value="no"/>
+               <option id="NSACR_CP7" value="no"/>
+               <option id="NSACR_CP10" value="yes"/>
+               <option id="NSACR_CP11" value="yes"/>
+               <option id="CPPWR_SU0" value="no"/>
+               <option id="CPPWR_SUS0" value="no"/>
+               <option id="CPPWR_SU1" value="no"/>
+               <option id="CPPWR_SUS1" value="no"/>
+               <option id="CPPWR_SU2" value="no"/>
+               <option id="CPPWR_SUS2" value="no"/>
+               <option id="CPPWR_SU3" value="no"/>
+               <option id="CPPWR_SUS3" value="no"/>
+               <option id="CPPWR_SU4" value="no"/>
+               <option id="CPPWR_SUS4" value="no"/>
+               <option id="CPPWR_SU5" value="no"/>
+               <option id="CPPWR_SUS5" value="no"/>
+               <option id="CPPWR_SU6" value="no"/>
+               <option id="CPPWR_SUS6" value="no"/>
+               <option id="CPPWR_SU7" value="no"/>
+               <option id="CPPWR_SUS7" value="no"/>
+               <option id="CPPWR_SU10" value="no"/>
+               <option id="CPPWR_SUS10" value="no"/>
+               <option id="CPPWR_SU11" value="no"/>
+               <option id="CPPWR_SUS11" value="no"/>
+               <option id="SEC_GPIO_MASK0_LOCK" value="no"/>
+               <option id="SEC_GPIO_MASK1_LOCK" value="no"/>
+               <option id="SEC_CPU1_INT_MASK0_LOCK" value="no"/>
+               <option id="SEC_CPU1_INT_MASK1_LOCK" value="no"/>
+               <option id="SEC_CPU1_INT_MASK2_LOCK" value="no"/>
+               <option id="SEC_CPU1_INT_MASK3_LOCK" value="no"/>
+               <option id="SEC_CPU1_INT_MASK4_LOCK" value="no"/>
+               <option id="MASTER_SEC_LEVEL_LOCK" value="no"/>
+               <option id="CPU0_LOCK_NS_VTOR" value="no"/>
+               <option id="CPU0_LOCK_NS_MPU" value="no"/>
+               <option id="CPU0_LOCK_S_VTAIRCR" value="no"/>
+               <option id="CPU0_LOCK_S_MPU" value="no"/>
+               <option id="CPU0_LOCK_SAU" value="no"/>
+               <option id="CM33_LOCK_REG_LOCK" value="no"/>
+               <option id="CPU1_LOCK_NS_VTOR" value="no"/>
+               <option id="CPU1_LOCK_NS_MPU" value="no"/>
+               <option id="AHB_MISC_CTRL_REG_IDAU_ALL_NS" value="no"/>
+               <option id="AHB_MISC_CTRL_REG_DISABLE_MASTER_STRICT_MODE" value="yes"/>
+               <option id="AHB_MISC_CTRL_REG_DISABLE_VIOLATION_ABORT" value="no"/>
+               <option id="AHB_MISC_CTRL_REG_ENABLE_NS_PRIV_CHECK" value="no"/>
+               <option id="AHB_MISC_CTRL_REG_ENABLE_S_PRIV_CHECK" value="no"/>
+               <option id="AHB_MISC_CTRL_REG_ENABLE_SECURE_CHECKING" value="yes"/>
+               <option id="AHB_MISC_CTRL_REG_WRITE_LOCK" value="no"/>
+            </global_options>
+            <mpus>
+               <mpu enabled="false" priv_default_map="false" handler_enabled="false" id="s" generate_code_for_disabled_regions="false">
+                  <attributes>
+                     <group index="0" id="0" memory_type="device" device="nGnRE">
+                        <regions_properties>
+                           <region_properties id="inner" cacheable="false" write_back="false" read_allocation="false" write_allocation="false" transientness="false"/>
+                           <region_properties id="outer" cacheable="false" write_back="false" read_allocation="false" write_allocation="false" transientness="false"/>
+                        </regions_properties>
+                     </group>
+                     <group index="1" id="1" memory_type="device" device="nGnRE">
+                        <regions_properties>
+                           <region_properties id="inner" cacheable="false" write_back="false" read_allocation="false" write_allocation="false" transientness="false"/>
+                           <region_properties id="outer" cacheable="false" write_back="false" read_allocation="false" write_allocation="false" transientness="false"/>
+                        </regions_properties>
+                     </group>
+                     <group index="2" id="2" memory_type="device" device="nGnRE">
+                        <regions_properties>
+                           <region_properties id="inner" cacheable="false" write_back="false" read_allocation="false" write_allocation="false" transientness="false"/>
+                           <region_properties id="outer" cacheable="false" write_back="false" read_allocation="false" write_allocation="false" transientness="false"/>
+                        </regions_properties>
+                     </group>
+                     <group index="3" id="3" memory_type="device" device="nGnRE">
+                        <regions_properties>
+                           <region_properties id="inner" cacheable="false" write_back="false" read_allocation="false" write_allocation="false" transientness="false"/>
+                           <region_properties id="outer" cacheable="false" write_back="false" read_allocation="false" write_allocation="false" transientness="false"/>
+                        </regions_properties>
+                     </group>
+                     <group index="4" id="4" memory_type="device" device="nGnRE">
+                        <regions_properties>
+                           <region_properties id="inner" cacheable="false" write_back="false" read_allocation="false" write_allocation="false" transientness="false"/>
+                           <region_properties id="outer" cacheable="false" write_back="false" read_allocation="false" write_allocation="false" transientness="false"/>
+                        </regions_properties>
+                     </group>
+                     <group index="5" id="5" memory_type="device" device="nGnRE">
+                        <regions_properties>
+                           <region_properties id="inner" cacheable="false" write_back="false" read_allocation="false" write_allocation="false" transientness="false"/>
+                           <region_properties id="outer" cacheable="false" write_back="false" read_allocation="false" write_allocation="false" transientness="false"/>
+                        </regions_properties>
+                     </group>
+                     <group index="6" id="6" memory_type="device" device="nGnRE">
+                        <regions_properties>
+                           <region_properties id="inner" cacheable="false" write_back="false" read_allocation="false" write_allocation="false" transientness="false"/>
+                           <region_properties id="outer" cacheable="false" write_back="false" read_allocation="false" write_allocation="false" transientness="false"/>
+                        </regions_properties>
+                     </group>
+                     <group index="7" id="7" memory_type="device" device="nGnRE">
+                        <regions_properties>
+                           <region_properties id="inner" cacheable="false" write_back="false" read_allocation="false" write_allocation="false" transientness="false"/>
+                           <region_properties id="outer" cacheable="false" write_back="false" read_allocation="false" write_allocation="false" transientness="false"/>
+                        </regions_properties>
+                     </group>
+                  </attributes>
+                  <regions>
+                     <region start="0" size="32" security="priv" enabled="false" index="0" executable="false" read_only="false" shareability="non_shareable" attributes_index="0"/>
+                     <region start="0" size="32" security="priv" enabled="false" index="1" executable="false" read_only="false" shareability="non_shareable" attributes_index="0"/>
+                     <region start="0" size="32" security="priv" enabled="false" index="2" executable="false" read_only="false" shareability="non_shareable" attributes_index="0"/>
+                     <region start="0" size="32" security="priv" enabled="false" index="3" executable="false" read_only="false" shareability="non_shareable" attributes_index="0"/>
+                     <region start="0" size="32" security="priv" enabled="false" index="4" executable="false" read_only="false" shareability="non_shareable" attributes_index="0"/>
+                     <region start="0" size="32" security="priv" enabled="false" index="5" executable="false" read_only="false" shareability="non_shareable" attributes_index="0"/>
+                     <region start="0" size="32" security="priv" enabled="false" index="6" executable="false" read_only="false" shareability="non_shareable" attributes_index="0"/>
+                     <region start="0" size="32" security="priv" enabled="false" index="7" executable="false" read_only="false" shareability="non_shareable" attributes_index="0"/>
+                  </regions>
+               </mpu>
+               <mpu enabled="false" priv_default_map="false" handler_enabled="false" id="ns" generate_code_for_disabled_regions="false">
+                  <attributes>
+                     <group index="0" id="0" memory_type="device" device="nGnRE">
+                        <regions_properties>
+                           <region_properties id="inner" cacheable="false" write_back="false" read_allocation="false" write_allocation="false" transientness="false"/>
+                           <region_properties id="outer" cacheable="false" write_back="false" read_allocation="false" write_allocation="false" transientness="false"/>
+                        </regions_properties>
+                     </group>
+                     <group index="1" id="1" memory_type="device" device="nGnRE">
+                        <regions_properties>
+                           <region_properties id="inner" cacheable="false" write_back="false" read_allocation="false" write_allocation="false" transientness="false"/>
+                           <region_properties id="outer" cacheable="false" write_back="false" read_allocation="false" write_allocation="false" transientness="false"/>
+                        </regions_properties>
+                     </group>
+                     <group index="2" id="2" memory_type="device" device="nGnRE">
+                        <regions_properties>
+                           <region_properties id="inner" cacheable="false" write_back="false" read_allocation="false" write_allocation="false" transientness="false"/>
+                           <region_properties id="outer" cacheable="false" write_back="false" read_allocation="false" write_allocation="false" transientness="false"/>
+                        </regions_properties>
+                     </group>
+                     <group index="3" id="3" memory_type="device" device="nGnRE">
+                        <regions_properties>
+                           <region_properties id="inner" cacheable="false" write_back="false" read_allocation="false" write_allocation="false" transientness="false"/>
+                           <region_properties id="outer" cacheable="false" write_back="false" read_allocation="false" write_allocation="false" transientness="false"/>
+                        </regions_properties>
+                     </group>
+                     <group index="4" id="4" memory_type="device" device="nGnRE">
+                        <regions_properties>
+                           <region_properties id="inner" cacheable="false" write_back="false" read_allocation="false" write_allocation="false" transientness="false"/>
+                           <region_properties id="outer" cacheable="false" write_back="false" read_allocation="false" write_allocation="false" transientness="false"/>
+                        </regions_properties>
+                     </group>
+                     <group index="5" id="5" memory_type="device" device="nGnRE">
+                        <regions_properties>
+                           <region_properties id="inner" cacheable="false" write_back="false" read_allocation="false" write_allocation="false" transientness="false"/>
+                           <region_properties id="outer" cacheable="false" write_back="false" read_allocation="false" write_allocation="false" transientness="false"/>
+                        </regions_properties>
+                     </group>
+                     <group index="6" id="6" memory_type="device" device="nGnRE">
+                        <regions_properties>
+                           <region_properties id="inner" cacheable="false" write_back="false" read_allocation="false" write_allocation="false" transientness="false"/>
+                           <region_properties id="outer" cacheable="false" write_back="false" read_allocation="false" write_allocation="false" transientness="false"/>
+                        </regions_properties>
+                     </group>
+                     <group index="7" id="7" memory_type="device" device="nGnRE">
+                        <regions_properties>
+                           <region_properties id="inner" cacheable="false" write_back="false" read_allocation="false" write_allocation="false" transientness="false"/>
+                           <region_properties id="outer" cacheable="false" write_back="false" read_allocation="false" write_allocation="false" transientness="false"/>
+                        </regions_properties>
+                     </group>
+                  </attributes>
+                  <regions>
+                     <region start="0" size="32" security="priv" enabled="false" index="0" executable="false" read_only="false" shareability="non_shareable" attributes_index="0"/>
+                     <region start="0" size="32" security="priv" enabled="false" index="1" executable="false" read_only="false" shareability="non_shareable" attributes_index="0"/>
+                     <region start="0" size="32" security="priv" enabled="false" index="2" executable="false" read_only="false" shareability="non_shareable" attributes_index="0"/>
+                     <region start="0" size="32" security="priv" enabled="false" index="3" executable="false" read_only="false" shareability="non_shareable" attributes_index="0"/>
+                     <region start="0" size="32" security="priv" enabled="false" index="4" executable="false" read_only="false" shareability="non_shareable" attributes_index="0"/>
+                     <region start="0" size="32" security="priv" enabled="false" index="5" executable="false" read_only="false" shareability="non_shareable" attributes_index="0"/>
+                     <region start="0" size="32" security="priv" enabled="false" index="6" executable="false" read_only="false" shareability="non_shareable" attributes_index="0"/>
+                     <region start="0" size="32" security="priv" enabled="false" index="7" executable="false" read_only="false" shareability="non_shareable" attributes_index="0"/>
+                  </regions>
+               </mpu>
+            </mpus>
+            <access_templates>
+               <template id="Template_1" locked="false">
+                  <access read="ALLOW" write="BLOCK" execute="ALLOW" security_level="ns_user"/>
+                  <access read="ALLOW" write="BLOCK" execute="ALLOW" security_level="ns_priv"/>
+                  <access read="ALLOW" write="BLOCK" execute="ALLOW" security_level="s_user"/>
+                  <access read="ALLOW" write="BLOCK" execute="ALLOW" security_level="s_priv"/>
+               </template>
+               <template id="Template_2" locked="false">
+                  <access read="BLOCK" write="BLOCK" execute="BLOCK" security_level="ns_user"/>
+                  <access read="BLOCK" write="BLOCK" execute="BLOCK" security_level="ns_priv"/>
+                  <access read="BLOCK" write="BLOCK" execute="BLOCK" security_level="s_user"/>
+                  <access read="BLOCK" write="BLOCK" execute="BLOCK" security_level="s_priv"/>
+               </template>
+               <template id="Template_3" locked="false">
+                  <access read="BLOCK" write="BLOCK" execute="BLOCK" security_level="ns_user"/>
+                  <access read="BLOCK" write="BLOCK" execute="BLOCK" security_level="ns_priv"/>
+                  <access read="BLOCK" write="BLOCK" execute="BLOCK" security_level="s_user"/>
+                  <access read="BLOCK" write="BLOCK" execute="BLOCK" security_level="s_priv"/>
+               </template>
+               <template id="Template_4" locked="false">
+                  <access read="BLOCK" write="BLOCK" execute="BLOCK" security_level="ns_user"/>
+                  <access read="BLOCK" write="BLOCK" execute="BLOCK" security_level="ns_priv"/>
+                  <access read="BLOCK" write="BLOCK" execute="BLOCK" security_level="s_user"/>
+                  <access read="BLOCK" write="BLOCK" execute="BLOCK" security_level="s_priv"/>
+               </template>
+               <template id="Template_5" locked="false">
+                  <access read="BLOCK" write="BLOCK" execute="BLOCK" security_level="ns_user"/>
+                  <access read="BLOCK" write="BLOCK" execute="BLOCK" security_level="ns_priv"/>
+                  <access read="BLOCK" write="BLOCK" execute="BLOCK" security_level="s_user"/>
+                  <access read="BLOCK" write="BLOCK" execute="BLOCK" security_level="s_priv"/>
+               </template>
+               <template id="Template_6" locked="false">
+                  <access read="BLOCK" write="BLOCK" execute="BLOCK" security_level="ns_user"/>
+                  <access read="BLOCK" write="BLOCK" execute="BLOCK" security_level="ns_priv"/>
+                  <access read="BLOCK" write="BLOCK" execute="BLOCK" security_level="s_user"/>
+                  <access read="BLOCK" write="BLOCK" execute="BLOCK" security_level="s_priv"/>
+               </template>
+               <template id="Template_7" locked="false">
+                  <access read="BLOCK" write="BLOCK" execute="BLOCK" security_level="ns_user"/>
+                  <access read="BLOCK" write="BLOCK" execute="BLOCK" security_level="ns_priv"/>
+                  <access read="BLOCK" write="BLOCK" execute="BLOCK" security_level="s_user"/>
+                  <access read="BLOCK" write="BLOCK" execute="BLOCK" security_level="s_priv"/>
+               </template>
+               <template id="Template_8" locked="false">
+                  <access read="BLOCK" write="BLOCK" execute="BLOCK" security_level="ns_user"/>
+                  <access read="BLOCK" write="BLOCK" execute="BLOCK" security_level="ns_priv"/>
+                  <access read="BLOCK" write="BLOCK" execute="BLOCK" security_level="s_user"/>
+                  <access read="BLOCK" write="BLOCK" execute="BLOCK" security_level="s_priv"/>
+               </template>
+            </access_templates>
+         </functional_group>
+      </tee>
+   </tools>
+</configuration>
